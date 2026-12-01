@@ -1,35 +1,34 @@
-_Updated: Monday, 30 Nov 2026 at 10:33 PM SGT_
+_Updated: Tuesday, 01 Dec 2026 at 10:07 AM SGT_
 
-**81 days out: your engine is Gold-ready (VO2max 58.6), but 31 push-ups and 20 sit-ups are the gap, so volume is the job, not intensity.**
+**80 days to the deadline: your push-ups (31) and sit-ups (20) are the gap to Gold, and an easy day today keeps the volume coming without adding fatigue.**
 
 **What your data says**
-81 days to the IPPT deadline, 82 to the trip. Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km not run yet. Against the unverified working targets (45+ / 50+), sit-ups are furthest behind, so they get the most volume. Targets are estimates, so check the official IPPT table for your age band. Testing before your birthday may put you in the younger, harder band. ACWR is 0.2 (LOW, acute 55 vs chronic 219). Last 7 days: 7.2km over 2 runs and 0 strength sessions. Last 28 days: 28.3km over 9 runs. Resting HR is 61–65 against your ~47 baseline, which is over the +5 bpm back-off line, even though Garmin readiness reads 86 (HRV data is missing). Keep today easy and don't test max reps. Sat/Sun check-ins weren't received, so non-Garmin tasks are unconfirmed, not skipped.
+80 days to the IPPT deadline, 81 to the trip. Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km NOT RUN YET. Sit-ups look like the limiter, but the run is unconfirmed, so we need a 2.4km time trial soon. Garmin gives no ACWR today. Last 7 days: 7.2km over 2 runs, 0 strength sessions. Last 28 days: 28.3km over 9 runs. Resting HR has been 61-65 for a week against your ~47 baseline, which is a flag. Readiness is 86 (HIGH), but sleep and HRV data are missing. Because of the resting HR, no max-rep tests and no quality work this week. If the baseline is outdated, tell me and I'll recalibrate. Garmin's HM prediction (1:50:23) runs optimistic, so I'm buffering it. Mon's gym, GTG and sit-ups are unconfirmed. I'm dropping the upper-body gym rather than stacking it.
 
 **Today's session**
-- [RUN] 21:12, 4.01km, 29.1min, avg HR 117: DONE ✅. Well under the 135 cap. No more running today.
-- Light upper-body gym, RPE 6, 3+ reps in reserve: DB bench 3x8, row 3x10, overhead press 3x8, 90s rest.
-- Push-up GTG: 5 sets of 8, never to failure. Sit-ups: 4x10, 60s rest. Plank 3x30s.
-- Purpose: build muscular endurance in your weakest stations without adding fatigue while resting HR is elevated.
+- Easy run 4-5km, HR cap 135 bpm (walk-break if it drifts in the heat).
+- Core: 3 x 40s plank, 3 x 30s side plank per side, 3 x 10 Pallof press per side, 60s rest.
+- Purpose: aerobic base and trunk endurance for sit-ups, at low systemic cost.
 
 **3-Day Plan**
-- Today (Monday, 30 November 2026): Run DONE ✅. Light upper-body gym, push-up GTG, sit-up volume.
-- Tomorrow (Tuesday, 1 December 2026): Easy run 4–5km at HR ≤135, then core (planks, side planks, Pallof).
-- Day after (Wednesday, 2 December 2026): Gym legs + glutes (snowboard), then balance + knee care. Drop to mobility only if resting HR is still above 55.
+- Today (Tuesday, 01 December 2026): Easy run 4-5km at HR ≤135, then core
+- Tomorrow (Wednesday, 02 December 2026): Gym legs + glutes (snowboard focus), then balance + knee care
+- Day after (Thursday, 03 December 2026): Submax rep ladders (push-ups and sit-ups, no failure), then mobility 10 min
 
 **Snowboard Prep**
-- Wed: goblet squats 3x10, split squats 3x8/leg, hip thrusts 3x10, calf raises.
-- Wed: light step-downs and single-leg balance, keeping the medial knee happy (~2x/week).
-- After each run: 5 min of ankle and hip mobility.
+- Wed: goblet squat 3x10, Bulgarian split squat 3x8, hip thrust 3x10, wall sit 3x40s. Keep it moderate (RPE 7) given the elevated resting HR.
+- Wed: light step-downs 2x10 and single-leg balance 3x30s per side to protect the knee.
+- Thu: ankle, hip and wrist mobility, 10 min.
 
 **Fuel**
-Yesterday burned 2016 kcal; the run so far burned 223 kcal. Target ~2400 kcal today (maintenance, no deficit), with ~100g protein.
-- Breakfast: kaya toast set — ~450 kcal
-- Lunch: chicken rice — ~600 kcal
+Yesterday burned 2212 kcal. Today's target is ~2400 kcal (run day, no deficit), with ~95g protein.
+- Breakfast: kaya toast set + soy milk — ~550 kcal
+- Lunch: economy rice 1 meat 2 veg — ~600 kcal
 - Snack: banana + yogurt — ~255 kcal
-- Dinner: economy rice 1-meat-2-veg — ~600 kcal
-- Evening: 2 eggs on toast + soy milk + kopi — ~495 kcal
+- Dinner: chicken rice — ~600 kcal
+- Evening: Milo dinosaur — ~350 kcal
 
-Total ≈ 2400 kcal. Today's run burn is about one bowl of wanton mee, roughly half of it.
+Total ≈ 2355 kcal. Today's run burns about 350 kcal, roughly one Milo dinosaur.
 
 **Coach's take**
-A 58.6 VO2max means the 2.4km is your banked station. Steady GTG and sit-up volume over the next 12 weeks can close the rep gap.
+Your aerobic engine is strong, and 80 days of steady submax volume is enough to close a push-up and sit-up gap, so keep the effort easy today.
