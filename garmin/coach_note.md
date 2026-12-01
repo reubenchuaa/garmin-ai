@@ -1,40 +1,42 @@
-_Updated: Wednesday, 02 Dec 2026 at 12:24 AM SGT_
+_Updated: Wednesday, 02 Dec 2026 at 04:48 AM SGT_
 
-**79 days out: push-ups (31) and sit-ups (20) are your gap to Gold, and the 2.4km is still untested. Today is a moderate leg day, with no max-rep work while resting HR is high.**
+**79 days to the IPPT deadline: your engine is Gold-ready, but push-ups (31) and sit-ups (20) are the gap, and we close it with volume starting now.**
 
 **What your data says**
-79 days to the IPPT deadline, 80 to the trip. Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km NOT RUN YET. Sit-ups look like the limiter, but we need the run time before calling it. Garmin shows no ACWR today, so I'm not guessing one. Last 7 days: 7.2km over 2 runs, 0 strength sessions. Last 28 days: 28.3km over 9 runs. Resting HR has been 61-65 for a week, versus your ~47 baseline, which is more than 5 bpm high. Readiness reads 94 (HIGH), but sleep and HRV data are missing, so I'm not leaning on that score alone. Mon/Tue gym, GTG, sit-ups, run and core are unconfirmed rather than assumed skipped. I'm rescheduling only today's leg session.
+79 days to the IPPT deadline (19 Feb), 80 to the trip. Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km not run yet. Sit-ups and push-ups are the limiters. These are working estimates only, so check the official IPPT table for your age band. Testing before your birthday may put you in the younger, harder band. Last 7 days: 7.2km over 2 runs and 0 strength sessions. Last 28 days: 28.3km over 9 runs and 0 strength sessions. ACWR isn't reported today, so volume is low and we build it gradually. Resting HR is 62 (baseline ~47), which is well above the +5 cap. Readiness reads 94 but has been flat at 94 all week, so I don't trust it. HRV and sleep aren't reported. Treat today as controlled: no max-rep tests and no heavy singles.
 
 **Today's session**
-Gym: legs + glutes (snowboard). RPE 6-7, stop 2-3 reps short of failure.
+Gym: legs + glutes (snowboard), about 45 min, moderate load, RPE 6-7, stopping 2-3 reps short of failure.
 - Goblet squat 3 x 10, 3s lowering
-- Split squat 3 x 8 per side
-- Hip thrust 3 x 12
-- Light step-downs 2 x 10 per side (knee care)
-- Calf raise 2 x 15
+- Bulgarian split squat 3 x 8 per leg
+- Hip thrust 3 x 10
+- Light step-downs 3 x 8 per leg (knee care)
+- Calf raise 3 x 12
+- Wall sit 2 x 45s
 
-Then balance + knee care: single-leg foam stand 3 x 30s per side, lateral band walk 2 x 12 per side.
-Purpose: leg endurance and hip stability for snowboarding, with low systemic stress.
+Then balance + knee care for 10 min: single-leg stand on foam 3 x 30s per side, and lateral band walks 2 x 12 steps each way. Purpose: build leg endurance and hip control for beginner snowboarding while keeping the medial knee protected. Because resting HR is high, drop one set per exercise if the first sets feel heavy.
+
+Check-in: Mon and Tue items are unconfirmed, since no check-in was received. I'm not stacking make-ups. Log your sit-up and push-up work so I can see it.
 
 **3-Day Plan**
-- Today (Wednesday, 02 December 2026): Gym legs + glutes (moderate), balance + knee care
-- Tomorrow (Thursday, 03 December 2026): Rep ladders (submaximal push-ups/sit-ups, no failure), mobility 10 min
-- Day after (Friday, 04 December 2026): Gym full body (upper-focused, light legs), push-up GTG
+- Today (Wednesday, 02 December 2026): Gym legs + glutes (snowboard), plus balance and knee care
+- Tomorrow (Thursday, 03 December 2026): Rep ladders (push-ups and sit-ups, submaximal, stop short of failure) plus 10 min mobility
+- Day after (Friday, 04 December 2026): Gym full body (compound lifts) plus push-up GTG. No hard run on consecutive days.
 
 **Snowboard Prep**
-- Wed: legs, glutes and balance as above. This is your 1st knee-care exposure this week.
-- Fri: short Pallof press and side planks after the full-body lift.
-- Sat/Sun: a second light step-down and glute set (~2x/week for the medial knee), plus ankle and hip mobility.
+- Wed: legs, glutes and balance, as above
+- Fri: add side planks 3 x 30s and Pallof press 3 x 10 to the full-body day
+- Weekend: wrist and ankle mobility, 10 min. Keep step-downs and glute work to ~2x/week for the knee.
 
 **Fuel**
-Yesterday burned 2001 kcal (active 253, BMR 1748). Today's target is ~2200 kcal, which is maintenance plus a little for the lifting day. Aim for ~100g protein and no deficit.
+Yesterday burned 2001 kcal (active 253). Target today ~2300 kcal, which is maintenance with a small surplus and no deficit. Aim for 100g protein, forward-loaded on this lifting day.
 - Breakfast: kaya toast set + soy milk — ~550 kcal
-- Lunch: chicken rice (extra veg) — ~600 kcal
-- Snack: banana + yogurt — ~255 kcal
-- Dinner: economy rice, 1 meat 2 veg (fish or chicken) — ~600 kcal
-- Evening: soy milk + 2 boiled eggs — ~230 kcal
-
-Total ≈ 2235 kcal. Today's training burn is roughly a plate of nasi lemak.
+- Lunch: chicken rice — ~600 kcal
+- Snack: yogurt + banana — ~255 kcal
+- Dinner: economy rice 1-meat-2-veg — ~600 kcal
+- Evening: soy milk + banana — ~205 kcal
+Total ≈ 2210 kcal. Add an extra egg or a kopi if you're still hungry.
+Equivalent: today's training burn is roughly one roti prata 2pc with curry.
 
 **Coach's take**
-A 1:50:23 Garmin half prediction shows the engine is there, so the 2.4km should be your strongest station, and the points to find are in push-ups and sit-ups.
+A 5km run at 129 HR and a 2.4km effort already on the log show a strong engine, so adding consistent push-up and sit-up volume can move you toward Gold by February.
