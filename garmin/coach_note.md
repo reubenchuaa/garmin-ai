@@ -1,4 +1,4 @@
-_Updated: Wednesday, 02 Dec 2026 at 04:48 AM SGT_
+_Updated: Wednesday, 02 Dec 2026 at 07:49 PM SGT_
 
 **79 days to the IPPT deadline: your engine is Gold-ready, but push-ups (31) and sit-ups (20) are the gap, and we close it with volume starting now.**
 
