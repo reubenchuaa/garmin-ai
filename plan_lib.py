@@ -81,11 +81,6 @@ def render(data, ctx, today=None):
 <div class="box" id="planbox">
   <div id="plan-head" style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap"></div>
   <div id="plan-today" style="margin-top:10px"></div>
-  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px">
-    <button id="plan-send" style="background:#3b82f6;color:#fff;border:0;border-radius:8px;padding:9px 14px;font-size:.85rem;font-weight:600;cursor:pointer">Send check-in to coach</button>
-    <span id="plan-sent" style="font-size:.75rem;color:#64748b"></span>
-  </div>
-  <div style="font-size:.7rem;color:#475569;margin-top:8px">Garmin runs and gym sessions tick themselves. Tick the rest as you go, then tap Send once a day (opens a GitHub page &mdash; tap Submit). Tomorrow's coach note uses it.</div>
 </div>
 <div class="sec">Next 7 Days</div>
 <div class="box" id="plan-week" style="font-size:.82rem;line-height:1.5"></div>
@@ -93,48 +88,22 @@ def render(data, ctx, today=None):
 (function(){
 var PLAN=""" + blob(P) + """, DONE=""" + blob(D) + """, REPO='""" + REPO + """';
 function sg(off){return new Date(Date.now()+8*3600*1000+off*86400000).toISOString().slice(0,10);}
-var today=sg(0), key='ckv1_'+today, sentKey='cksent_'+today, local=[];
-try{local=JSON.parse(localStorage.getItem(key)||'[]');}catch(e){}
-function save(){try{localStorage.setItem(key,JSON.stringify(local));}catch(e){}}
-var info=PLAN[today], dn=DONE[today]||{auto:[],server:[]};
+var today=sg(0);
+var info=PLAN[today];
 var head=document.getElementById('plan-head'), box=document.getElementById('plan-today');
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function isDone(id){return dn.auto.indexOf(id)>-1||dn.server.indexOf(id)>-1||local.indexOf(id)>-1;}
-var openSet={};
 function stepsHtml(t){if(!t.steps||!t.steps.length)return '';
-  return '<details data-sid="'+esc(t.id)+'"'+(openSet[t.id]?' open':'')+' style="margin:6px 0 0 30px"><summary style="cursor:pointer;font-size:.78rem;color:#60a5fa">How to do it</summary><ol style="margin:6px 0 0 18px;padding:0;font-size:.78rem;color:#cbd5e1;line-height:1.55">'
+  return '<details data-sid="'+esc(t.id)+'" style="margin:6px 0 0 30px"><summary style="cursor:pointer;font-size:.78rem;color:#60a5fa">How to do it</summary><ol style="margin:6px 0 0 18px;padding:0;font-size:.78rem;color:#cbd5e1;line-height:1.55">'
    +t.steps.map(function(x){return '<li style="margin-bottom:4px">'+esc(x)+'</li>';}).join('')+'</ol></details>';}
 function draw(){
-  if(!info||!info.tasks.length){head.innerHTML='<b>'+(info?esc(info.dow):'Today')+'</b><span style="font-size:.75rem;color:#94a3b8">No checklist today</span>';box.innerHTML='';return;}
-  var n=0;info.tasks.forEach(function(t){if(isDone(t.id))n++;});
-  head.innerHTML='<span style="font-weight:700;font-size:1rem">'+esc(info.dow)+'</span><span style="font-size:.75rem;color:#94a3b8">'+esc(info.phase)+' &middot; '+n+'/'+info.tasks.length+' done</span>';
+  if(!info||!info.tasks.length){head.innerHTML='<b>'+(info?esc(info.dow):'Today')+'</b><span style="font-size:.75rem;color:#94a3b8">Nothing planned</span>';box.innerHTML='';return;}
+  head.innerHTML='<span style="font-weight:700;font-size:1rem">'+esc(info.dow)+'</span><span style="font-size:.75rem;color:#94a3b8">'+esc(info.phase)+'</span>';
   box.innerHTML=info.tasks.map(function(t){
-    var auto=dn.auto.indexOf(t.id)>-1, on=isDone(t.id);
-    return '<div style="padding:9px 0;border-top:1px solid #1e293b"><label style="display:flex;gap:10px;cursor:'+(auto?'default':'pointer')+'">'
-      +'<input type="checkbox" data-id="'+esc(t.id)+'" '+(on?'checked ':'')+(auto?'disabled ':'')+'style="width:20px;height:20px;margin-top:2px;accent-color:#10b981;flex:none">'
-      +'<span><span style="font-weight:600;color:'+(on?'#64748b':'#e2e8f0')+';'+(on?'text-decoration:line-through':'')+'">'+esc(t.label)+(auto?' <span style="font-size:.7rem;color:#10b981">&#10003; Garmin</span>':'')+'</span>'
-      +'<span style="display:block;font-size:.76rem;color:#94a3b8">'+esc(t.detail)+'</span></span></label>'+stepsHtml(t)+'</div>';
+    return '<div style="padding:9px 0;border-top:1px solid #1e293b"><span style="font-weight:600;color:#e2e8f0">'+esc(t.label)+'</span>'
+      +'<span style="display:block;font-size:.76rem;color:#94a3b8">'+esc(t.detail)+'</span>'+stepsHtml(t).replace('margin:6px 0 0 30px','margin:6px 0 0 0')+'</div>';
   }).join('');
-  Array.prototype.forEach.call(box.querySelectorAll('details'),function(el){
-    el.ontoggle=function(){openSet[el.getAttribute('data-sid')]=el.open;};
-  });
-  Array.prototype.forEach.call(box.querySelectorAll('input'),function(el){
-    el.onchange=function(){var id=el.getAttribute('data-id'),i=local.indexOf(id);
-      if(el.checked&&i<0)local.push(id); if(!el.checked&&i>-1)local.splice(i,1); save(); draw();};
-  });
 }
 draw();
-var sent=document.getElementById('plan-sent');
-try{if(localStorage.getItem(sentKey))sent.textContent='Sent ✓ (the coach reads it on its next run)';}catch(e){}
-document.getElementById('plan-send').onclick=function(){
-  if(!info)return;
-  var ids=info.tasks.filter(function(t){return isDone(t.id);}).map(function(t){return t.id;});
-  if(!ids.length){alert('Tick at least one task first.');return;}
-  var body=JSON.stringify({date:today,done:ids,v:1});
-  window.open('https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent('checkin '+today)+'&body='+encodeURIComponent(body),'_blank');
-  try{localStorage.setItem(sentKey,'1');}catch(e){}
-  sent.textContent='Opened GitHub — tap "Submit new issue" to finish.';
-};
 var wk=document.getElementById('plan-week'),h='';
 for(var o=1;o<=7;o++){var d=sg(o),p=PLAN[d];if(!p)continue;
   h+='<div style="padding:7px 0;border-top:1px solid #1e293b"><b>'+esc(p.dow)+'</b> <span style="color:#64748b;font-size:.72rem">'+esc(p.phase)+'</span><br><span style="color:#cbd5e1">'
@@ -152,19 +121,6 @@ def coach_block(data, ctx, today=None):
     checkins = _load("garmin/checkins.json", {})
     acts = data.get("activities", [])
     out = []
-    for off in (-2, -1):
-        d = today + timedelta(days=off)
-        ph, ts = tasks_for(d, ctx, plan)
-        if not ts:
-            continue
-        auto = set(auto_done(d, ts, acts)); manual = set(_checkin_done(d, checkins))
-        done = [t["label"] for t in ts if t["id"] in auto or t["id"] in manual]
-        missed = [t["label"] for t in ts if t["id"] not in auto and t["id"] not in manual]
-        reported = d.isoformat() in checkins
-        out.append(f"{d.strftime('%a %d %b')} ({ph}): done {len(done)}/{len(ts)}"
-                   + (f" [{', '.join(done)}]" if done else "")
-                   + (f"; NOT DONE: {', '.join(missed)}" if missed else "")
-                   + ("" if reported else " (no manual check-in received, so non-Garmin tasks may be unreported rather than skipped)"))
     for off, name in ((0, "TODAY"), (1, "Tomorrow"), (2, "Day after")):
         d = today + timedelta(days=off)
         ph, ts = tasks_for(d, ctx, plan)
