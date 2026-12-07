@@ -314,6 +314,43 @@ def js_arr(lst):
     return "[" + ",".join("null" if v is None else str(v) for v in lst) + "]"
 
 
+def marathon_estimate_html(data, context):
+    """Garmin marathon prediction plus buffered estimates. Buffers are judgement calls and shrink with longer runs."""
+    def mins(t):
+        try:
+            h, m, sec = [int(x) for x in t.split(":")]
+            return h * 60 + m + sec / 60
+        except Exception:
+            return None
+    def hms(m):
+        v = int(round(m))
+        return f"{v//60}:{v%60:02d}"
+    pts = [(d, mins(p.get("race_pred_marathon"))) for d, p in sorted(data.get("performance", {}).items())]
+    pts = [(d, v) for d, v in pts if v][-90:]
+    if not pts:
+        return ""
+    today = datetime.now(timezone(timedelta(hours=8))).date()
+    cutoff = (today - timedelta(days=56)).isoformat()
+    longest = max([a.get("distance", 0) / 1000 for a in data.get("activities", [])
+                   if "running" in a.get("activityType", {}).get("typeKey", "") and (a.get("startTimeLocal") or "")[:10] >= cutoff], default=0)
+    real, cons = (1.03, 1.06) if longest >= 29 else (1.05, 1.10) if longest >= 21 else (1.08, 1.15)
+    now = pts[-1][1]
+    gap = now * real - 240
+    verdict = f"Realistic is {int(round(gap))} min slower than sub 4:00." if gap > 0 else "Realistic is inside sub 4:00."
+    card = lambda lbl, val, sub, col: f'<div class="card"><div class="lbl">{lbl}</div><div class="val" style="font-size:1.3rem;color:{col}">{val}</div><div class="sub2">{sub}</div></div>'
+    lab = json.dumps([d[5:] for d, _ in pts])
+    series = lambda label, k, col: json.dumps({"label": label, "data": [round(v * k, 1) for _, v in pts], "borderColor": col, "pointRadius": 0, "tension": 0.3})
+    goal = json.dumps({"label": "Goal 4:00", "data": [240] * len(pts), "borderColor": "#10b981", "borderDash": [5, 4], "pointRadius": 0})
+    sets = ",".join([series("Garmin (optimistic)", 1, "#f59e0b"), series("Realistic", real, "#3b82f6"), series("Conservative", cons, "#ef4444"), goal])
+    return ('<div class="sec">Full Marathon Estimate</div><div class="cards">'
+            + card("Garmin", hms(now), "optimistic", "#f59e0b")
+            + card("Realistic", hms(now * real), f"+{round((real-1)*100)}% buffer", "#3b82f6")
+            + card("Conservative", hms(now * cons), f"+{round((cons-1)*100)}% buffer", "#ef4444")
+            + card("Goal", "4:00", "5:41/km", "#10b981")
+            + f'</div><div class="box" style="margin-top:8px"><div style="font-size:.75rem;color:#94a3b8;margin-bottom:8px">{verdict} Longest run in the last 8 weeks: {longest:.1f} km. Buffers shrink at 21 km and 29 km; they are estimates, not measured.</div><canvas id="fmpred" height="90"></canvas></div>'
+            + "<script>new Chart(document.getElementById('fmpred'),{type:'line',data:{labels:" + lab + ",datasets:[" + sets + "]},options:{plugins:{legend:{labels:{color:'#94a3b8'}},tooltip:{callbacks:{label:function(c){var v=Math.round(c.parsed.y);return c.dataset.label+': '+Math.floor(v/60)+':'+('0'+v%60).slice(-2);}}}},scales:{x:{ticks:{color:'#64748b',maxTicksLimit:8}},y:{ticks:{color:'#64748b',callback:function(v){v=Math.round(v);return Math.floor(v/60)+':'+('0'+v%60).slice(-2);}}}}}});</script>")
+
+
 def generate_html(data, context, coaching_text):
     today = date.today()
     race_date = date.fromisoformat(context.get("race_date", "2027-02-19"))
@@ -699,6 +736,7 @@ tr:last-child td{{border-bottom:none}}
 </div>
 
 {plan_html}
+{marathon_estimate_html(data, context)}
 <div class="sec">Daily Coach</div>
 <div class="coach-card">
   {coach_html}
