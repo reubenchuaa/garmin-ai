@@ -314,7 +314,7 @@ validate_coach_note() {
 }
 
 # --- Preflight: check Claude is logged in before attempting anything ---
-if ! "$CLAUDE" --version > /dev/null 2>&1 || "$CLAUDE" --dangerously-skip-permissions -p "ping" 2>&1 | grep -qi "not logged in\|login\|auth"; then
+if ! "$CLAUDE" --version > /dev/null 2>&1 || perl -e 'alarm 60; exec @ARGV' "$CLAUDE" --dangerously-skip-permissions -p "ping" 2>&1 | grep -qi "not logged in\|login\|auth"; then
   echo "  [coach] ERROR: Claude CLI not logged in — skipping coach note update entirely"
   # Do NOT re-stamp the existing note; leave it unchanged so the stale timestamp is obvious
   $PYTHON generate_dashboard.py 2>/dev/null
