@@ -62,6 +62,43 @@ def _checkin_done(d, checkins):
     return list((checkins.get(d.isoformat()) or {}).get("done", []))
 
 
+def _library(plan):
+    lib = {}
+    for days in plan.get("phases", {}).values():
+        for ts in days.values():
+            for t in ts:
+                lib.setdefault(t["id"], t)
+    return lib
+
+
+def adaptive_days(plan, today):
+    """Coach-written plan (garmin/adaptive_plan.json), validated. {} if missing, stale or malformed."""
+    try:
+        raw = _load("garmin/adaptive_plan.json", {})
+        if not 0 <= (today - date.fromisoformat(raw["generated"])).days <= 1:
+            return {}
+        lib, out = _library(plan), {}
+        for ds, items in raw["days"].items():
+            tasks = []
+            for it in items[:4]:
+                base = lib.get(str(it.get("id")), {})
+                label = str(it.get("label") or base.get("label") or "")[:70]
+                if not label:
+                    continue
+                t = {"id": str(it.get("id", ""))[:40], "label": ("\u2705 " if it.get("done") is True else "") + label,
+                     "detail": str(it.get("detail") or "")[:220], "kind": base.get("kind", "manual")}
+                # library how-to only when the session is unchanged, so steps never contradict the new distance
+                if label == base.get("label"):
+                    t["steps"] = base.get("steps", [])
+                    t["detail"] = t["detail"] or base.get("detail", "")
+                tasks.append(t)
+            if tasks:
+                out[ds] = tasks
+        return out
+    except Exception:
+        return {}
+
+
 def render(data, ctx, today=None):
     """HTML + JS block for the dashboard. Day is chosen client-side (SGT) so it never shows a stale 'today'."""
     today = today or sg_today()
@@ -69,9 +106,11 @@ def render(data, ctx, today=None):
     checkins = _load("garmin/checkins.json", {})
     acts = data.get("activities", [])
     P, D = {}, {}
+    adapted = adaptive_days(plan, today)
     for off in range(-1, 9):
         d = today + timedelta(days=off)
         ph, ts = tasks_for(d, ctx, plan)
+        ts = adapted.get(d.isoformat(), ts)
         P[d.isoformat()] = {"phase": ph or "", "dow": d.strftime("%a %d %b"), "tasks": ts}
         if off <= 0:
             D[d.isoformat()] = {"auto": auto_done(d, ts, acts), "server": _checkin_done(d, checkins)}
@@ -121,10 +160,10 @@ def coach_block(data, ctx, today=None):
     checkins = _load("garmin/checkins.json", {})
     acts = data.get("activities", [])
     out = []
-    for off, name in ((0, "TODAY"), (1, "Tomorrow"), (2, "Day after")):
+    for off in range(0, 8):
         d = today + timedelta(days=off)
         ph, ts = tasks_for(d, ctx, plan)
-        out.append(f"{name} {d.strftime('%a %d %b')} planned checklist ({ph}): " + "; ".join(f"{t['label']}" for t in ts))
+        out.append(f"{d.isoformat()} {d.strftime('%a')} ({ph}): " + "; ".join(f"{t['id']}={t['label']}" for t in ts))
     return " | ".join(out)
 
 

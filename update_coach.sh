@@ -228,6 +228,8 @@ PLANNED SESSIONS (weekly template shown on his dashboard): $CHECKIN_INFO
 - The template is a GUIDE. Judge what was actually done from Garmin activities: if he swapped days or already did a session early, do not repeat it; move the displaced session sensibly. Only change intensity if readiness/HRV/resting HR says so.
 - There are no tick boxes. Never call a gym, push-up or sit-up item missed just because Garmin does not show it.
 
+ADAPTIVE PLAN FILE: also write garmin/adaptive_plan.json (valid JSON only) with today and the next 7 days, adapted to what he ACTUALLY did and his recovery. Format: {\"generated\":\"YYYY-MM-DD\",\"days\":{\"YYYY-MM-DD\":[{\"id\":\"easy_run\",\"label\":\"Easy run 4-5 km\",\"detail\":\"one line\",\"done\":false}]}}. generated is today. Use ids from the template; keep the template label exactly when the session is unchanged. 1-3 items per day. Mark done:true only for sessions Garmin shows were done. If he did a session early, remove it from the later day and move the displaced one; never stack missed work; keep running volume rules and at least 1 rest day a week. It must agree with the 3-Day Plan.
+
 RULES:
 - Safety first — never risk injury. If data supports it, push him.
 - If ACWR < 0.8: flag it, prescribe a controlled volume increase. If ACWR > 1.3: flag it, prescribe easier work or rest.
@@ -282,7 +284,7 @@ One motivating sentence grounded in what the data shows is possible.
 
 FUEL DATA (use for the Fuel section): $FUEL_INFO
 
-Under 380 words. Write ONLY the markdown to garmin/coach_note.md. No commentary, no explanation — just the note content.
+Under 380 words. The note itself goes to garmin/coach_note.md as markdown only (the JSON goes in its own file). No commentary, no explanation — just the note content.
 "
 
 # --- Helper: validate a coach note file ---
@@ -378,4 +380,4 @@ $PYTHON push_workout.py 2>/dev/null || echo "  [workout] Push skipped or failed"
 $PYTHON generate_dashboard.py 2>/dev/null
 
 # --- Commit and push (with locking, conflict resolution, retries) ---
-/bin/bash "$REPO/git_safe_push.sh" "coach: $(date '+%Y-%m-%d %H:%M')" garmin/coach_note.md docs/index.html garmin/data.json context.json
+/bin/bash "$REPO/git_safe_push.sh" "coach: $(date '+%Y-%m-%d %H:%M')" garmin/coach_note.md docs/index.html garmin/data.json context.json garmin/adaptive_plan.json
