@@ -1,9 +1,9 @@
-_Updated: Monday, 07 Dec 2026 at 08:15 PM SGT_
+_Updated: Monday, 07 Dec 2026 at 11:46 PM SGT_
 
 **Run banked ✅, but sit-ups are your biggest logged gap on the road to Gold.**
 
 **What your data says**
-73 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. Today's **5.56km in 29.9 min ✅** averaged HR 149, above your 135 easy cap. ACWR is **0.9 (optimal)**; readiness fell from 94 this morning to **52** after the run. Resting HR reads **65 vs ~47 baseline** (62–66 over seven days), so no more hard work today. No usable sleep or HRV reading: wear the watch overnight.
+73 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. Today's **5.56km in 29.9 min ✅** averaged HR 149, above your 135 easy cap. ACWR is **0.9 (optimal)**; readiness fell from 94 this morning to **52** after the run. Resting HR reads **65 vs ~47 baseline** (62–66 over seven days), so no more hard work today. No sleep or HRV data: wear the watch overnight.
 
 **Today's session**
 Running is done. Lift easy at RPE 5–6, or rest if you feel unwell.
