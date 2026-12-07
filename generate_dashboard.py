@@ -665,8 +665,8 @@ tr:last-child td{{border-bottom:none}}
   <h1>🏃 {context.get('athlete_name','Reuben')} · Training Dashboard</h1>
   <div class="sub">{context.get('race_name','Race')} · {context.get('target_time','')}</div>
   <div class="pills">
-    <span class="pill pill-blue">🥇 {days_to_race} days to IPPT deadline (19 Feb)</span>
-    <span class="pill pill-green">🏂 Snowboarding in {days_to_race + 1} days</span>
+    <span class="pill pill-blue">🏃 {days_to_race} days to BYD Marathon (est. 5 Dec 2027)</span>
+    <span class="pill pill-green">{('🥇 ' + str((today.fromisoformat(context['ippt_deadline']) - today).days) + ' days to IPPT cutoff (18 Feb)') if today.isoformat() <= context.get('ippt_deadline', '') else '🥇 IPPT window closed'}</span>
     <span class="pill pill-green">Synced {datetime.now(timezone(timedelta(hours=8))).strftime('%d %b %Y %I:%M %p')} SGT</span>
   </div>
 </div>

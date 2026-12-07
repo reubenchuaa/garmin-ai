@@ -947,6 +947,1285 @@
      ]
     }
    ]
+  },
+  "Marathon Base": {
+   "0": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 6 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "detail": "3 x 30s plank, 3 x 30s side plank per side, 2 x 10 leg raises (leg raise station).",
+     "kind": "manual",
+     "steps": [
+      "Plank: forearms down, body in one straight line, squeeze glutes and abs, ribs pulled down. 3 x 30 s.",
+      "Side plank: stacked feet, hips lifted, straight line from head to feet. 3 x 30 s each side.",
+      "Leg raises (leg raise station): back flat against the pad, raise legs to hip height, lower slowly over 3 s, no swinging. 2 x 10.",
+      "Rest 45 s between sets. Total about 10 minutes.",
+      "If the lower back arches or aches on leg raises, bend your knees."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "upper_gym",
+     "label": "Gym: upper body",
+     "detail": "Flat/incline dumbbell press 3x8-10, seated row 3x10, shoulder press 2x10, pull-ups on the rig 3 x (max-2), cable pushdown or face pull 2x12.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the rower, then 10 easy push-ups.",
+      "Flat or incline dumbbell press: 3 x 8 to 10. Shoulder blades pulled back and down, elbows about 45 degrees from your body. Rest 90 s.",
+      "Seated row: 3 x 10, squeeze your shoulder blades together and pause for 1 s.",
+      "Shoulder press machine: 2 x 10.",
+      "Pull-ups on the rig: 3 sets of (your max minus 2). If you can't do one yet, jump up and lower yourself slowly for 4 seconds, 5 reps.",
+      "Cable pushdown or face pull (dual adjustable pulley): 2 x 12.",
+      "Total about 45 minutes. This builds the pushing strength that carries over to your push-up score."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 6-8 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ],
+   "4": [
+    {
+     "id": "legs_gym",
+     "label": "Gym: legs + glutes",
+     "detail": "Smith or barbell squat 3x8-10, linear leg press 3x12, dumbbell split squat 3x8 per leg, glute machine 2x12, adductor 2x12, calf raise 2x15. Stop 1-2 reps short of failure.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the air bike or bike, then 1 light set of squats.",
+      "Smith machine or barbell squat: 3 x 8 to 10. Feet shoulder-width, heels flat, knees track over toes, go down to about parallel. Rest 2 minutes. First time, use a light weight to learn the movement.",
+      "Linear leg press: 3 x 12. Feet mid-platform, don't lock your knees at the top. Rest 90 s.",
+      "Dumbbell split squat: 3 x 8 per leg. Back knee drops toward the floor, front foot stays flat. Rest 60 s.",
+      "Glute machine: 2 x 12, squeeze at the top for 1 s.",
+      "Adductor machine: 2 x 12, slow and controlled.",
+      "Calf raise (Smith machine or a step): 2 x 15, full range.",
+      "Choose weights so you stop with 1 to 2 reps left in the tank. Total about 50 minutes.",
+      "Why: strong legs hold your form late in a marathon and carry you on the Dolomites."
+     ]
+    },
+    {
+     "id": "balance",
+     "label": "Balance + knee care",
+     "detail": "2 x 45s single-leg stand per side (foam pad if you have one), 2 x 10 step-downs per leg.",
+     "kind": "manual",
+     "steps": [
+      "Single-leg stand: stand on one leg, slight knee bend, eyes open. 2 x 45 s each side. Easier: touch a wall. Harder: eyes closed or stand on a folded towel.",
+      "Step-downs: stand on a bench or step, slowly lower the other heel to the floor over 3 s, tap lightly, push back up. 2 x 10 per leg.",
+      "Keep the knee of the standing leg lined up over your 2nd toe, never caving inward. This protects your medial knee niggle and trains the control you need when landing on a snowboard.",
+      "Takes about 8 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "long_run",
+     "label": "Long run 12-20 km",
+     "detail": "Easy effort. Fuel and drink during anything over 75 minutes.",
+     "kind": "run",
+     "steps": [
+      "Start slower than feels necessary; stay mostly under HR 145.",
+      "Over 75 minutes: take 30 to 60 g of carbs per hour and sip water often.",
+      "Run early to avoid the heat.",
+      "Stop if the medial knee niggle returns.",
+      "Follow the coach note for this week's exact distance."
+     ],
+     "min_km": 9.0
+    }
+   ],
+   "6": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    }
+   ]
+  },
+  "Marathon Base 2": {
+   "0": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 6 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "detail": "3 x 30s plank, 3 x 30s side plank per side, 2 x 10 leg raises (leg raise station).",
+     "kind": "manual",
+     "steps": [
+      "Plank: forearms down, body in one straight line, squeeze glutes and abs, ribs pulled down. 3 x 30 s.",
+      "Side plank: stacked feet, hips lifted, straight line from head to feet. 3 x 30 s each side.",
+      "Leg raises (leg raise station): back flat against the pad, raise legs to hip height, lower slowly over 3 s, no swinging. 2 x 10.",
+      "Rest 45 s between sets. Total about 10 minutes.",
+      "If the lower back arches or aches on leg raises, bend your knees."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "upper_gym",
+     "label": "Gym: upper body",
+     "detail": "Flat/incline dumbbell press 3x8-10, seated row 3x10, shoulder press 2x10, pull-ups on the rig 3 x (max-2), cable pushdown or face pull 2x12.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the rower, then 10 easy push-ups.",
+      "Flat or incline dumbbell press: 3 x 8 to 10. Shoulder blades pulled back and down, elbows about 45 degrees from your body. Rest 90 s.",
+      "Seated row: 3 x 10, squeeze your shoulder blades together and pause for 1 s.",
+      "Shoulder press machine: 2 x 10.",
+      "Pull-ups on the rig: 3 sets of (your max minus 2). If you can't do one yet, jump up and lower yourself slowly for 4 seconds, 5 reps.",
+      "Cable pushdown or face pull (dual adjustable pulley): 2 x 12.",
+      "Total about 45 minutes. This builds the pushing strength that carries over to your push-up score."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 6-8 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ],
+   "4": [
+    {
+     "id": "legs_gym",
+     "label": "Gym: legs + glutes",
+     "detail": "Smith or barbell squat 3x8-10, linear leg press 3x12, dumbbell split squat 3x8 per leg, glute machine 2x12, adductor 2x12, calf raise 2x15. Stop 1-2 reps short of failure.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the air bike or bike, then 1 light set of squats.",
+      "Smith machine or barbell squat: 3 x 8 to 10. Feet shoulder-width, heels flat, knees track over toes, go down to about parallel. Rest 2 minutes. First time, use a light weight to learn the movement.",
+      "Linear leg press: 3 x 12. Feet mid-platform, don't lock your knees at the top. Rest 90 s.",
+      "Dumbbell split squat: 3 x 8 per leg. Back knee drops toward the floor, front foot stays flat. Rest 60 s.",
+      "Glute machine: 2 x 12, squeeze at the top for 1 s.",
+      "Adductor machine: 2 x 12, slow and controlled.",
+      "Calf raise (Smith machine or a step): 2 x 15, full range.",
+      "Choose weights so you stop with 1 to 2 reps left in the tank. Total about 50 minutes.",
+      "Why: strong legs hold your form late in a marathon and carry you on the Dolomites."
+     ]
+    },
+    {
+     "id": "balance",
+     "label": "Balance + knee care",
+     "detail": "2 x 45s single-leg stand per side (foam pad if you have one), 2 x 10 step-downs per leg.",
+     "kind": "manual",
+     "steps": [
+      "Single-leg stand: stand on one leg, slight knee bend, eyes open. 2 x 45 s each side. Easier: touch a wall. Harder: eyes closed or stand on a folded towel.",
+      "Step-downs: stand on a bench or step, slowly lower the other heel to the floor over 3 s, tap lightly, push back up. 2 x 10 per leg.",
+      "Keep the knee of the standing leg lined up over your 2nd toe, never caving inward. This protects your medial knee niggle and trains the control you need when landing on a snowboard.",
+      "Takes about 8 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "long_run",
+     "label": "Long run 12-20 km",
+     "detail": "Easy effort. Fuel and drink during anything over 75 minutes.",
+     "kind": "run",
+     "steps": [
+      "Start slower than feels necessary; stay mostly under HR 145.",
+      "Over 75 minutes: take 30 to 60 g of carbs per hour and sip water often.",
+      "Run early to avoid the heat.",
+      "Stop if the medial knee niggle returns.",
+      "Follow the coach note for this week's exact distance."
+     ],
+     "min_km": 9.0
+    }
+   ],
+   "6": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    }
+   ]
+  },
+  "Marathon Build": {
+   "0": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mp_run",
+     "label": "Marathon pace: 6-10 km",
+     "detail": "Goal pace 5:41/km, with warm-up and cool-down.",
+     "kind": "run",
+     "steps": [
+      "Warm up 2 km easy.",
+      "6-10 km at about 5:41/km. In heat, go by effort and expect it to feel harder.",
+      "Cool down 1 km easy."
+     ],
+     "min_km": 6.0
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "detail": "3 x 30s plank, 3 x 30s side plank per side, 2 x 10 leg raises (leg raise station).",
+     "kind": "manual",
+     "steps": [
+      "Plank: forearms down, body in one straight line, squeeze glutes and abs, ribs pulled down. 3 x 30 s.",
+      "Side plank: stacked feet, hips lifted, straight line from head to feet. 3 x 30 s each side.",
+      "Leg raises (leg raise station): back flat against the pad, raise legs to hip height, lower slowly over 3 s, no swinging. 2 x 10.",
+      "Rest 45 s between sets. Total about 10 minutes.",
+      "If the lower back arches or aches on leg raises, bend your knees."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "upper_gym",
+     "label": "Gym: upper body",
+     "detail": "Flat/incline dumbbell press 3x8-10, seated row 3x10, shoulder press 2x10, pull-ups on the rig 3 x (max-2), cable pushdown or face pull 2x12.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the rower, then 10 easy push-ups.",
+      "Flat or incline dumbbell press: 3 x 8 to 10. Shoulder blades pulled back and down, elbows about 45 degrees from your body. Rest 90 s.",
+      "Seated row: 3 x 10, squeeze your shoulder blades together and pause for 1 s.",
+      "Shoulder press machine: 2 x 10.",
+      "Pull-ups on the rig: 3 sets of (your max minus 2). If you can't do one yet, jump up and lower yourself slowly for 4 seconds, 5 reps.",
+      "Cable pushdown or face pull (dual adjustable pulley): 2 x 12.",
+      "Total about 45 minutes. This builds the pushing strength that carries over to your push-up score."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 8 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ],
+   "4": [
+    {
+     "id": "legs_gym",
+     "label": "Gym: legs + glutes",
+     "detail": "Smith or barbell squat 3x8-10, linear leg press 3x12, dumbbell split squat 3x8 per leg, glute machine 2x12, adductor 2x12, calf raise 2x15. Stop 1-2 reps short of failure.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the air bike or bike, then 1 light set of squats.",
+      "Smith machine or barbell squat: 3 x 8 to 10. Feet shoulder-width, heels flat, knees track over toes, go down to about parallel. Rest 2 minutes. First time, use a light weight to learn the movement.",
+      "Linear leg press: 3 x 12. Feet mid-platform, don't lock your knees at the top. Rest 90 s.",
+      "Dumbbell split squat: 3 x 8 per leg. Back knee drops toward the floor, front foot stays flat. Rest 60 s.",
+      "Glute machine: 2 x 12, squeeze at the top for 1 s.",
+      "Adductor machine: 2 x 12, slow and controlled.",
+      "Calf raise (Smith machine or a step): 2 x 15, full range.",
+      "Choose weights so you stop with 1 to 2 reps left in the tank. Total about 50 minutes.",
+      "Why: strong legs hold your form late in a marathon and carry you on the Dolomites."
+     ]
+    },
+    {
+     "id": "balance",
+     "label": "Balance + knee care",
+     "detail": "2 x 45s single-leg stand per side (foam pad if you have one), 2 x 10 step-downs per leg.",
+     "kind": "manual",
+     "steps": [
+      "Single-leg stand: stand on one leg, slight knee bend, eyes open. 2 x 45 s each side. Easier: touch a wall. Harder: eyes closed or stand on a folded towel.",
+      "Step-downs: stand on a bench or step, slowly lower the other heel to the floor over 3 s, tap lightly, push back up. 2 x 10 per leg.",
+      "Keep the knee of the standing leg lined up over your 2nd toe, never caving inward. This protects your medial knee niggle and trains the control you need when landing on a snowboard.",
+      "Takes about 8 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "long_run",
+     "label": "Long run 18-28 km",
+     "detail": "Easy effort. Fuel and drink during anything over 75 minutes.",
+     "kind": "run",
+     "steps": [
+      "Start slower than feels necessary; stay mostly under HR 145.",
+      "Over 75 minutes: take 30 to 60 g of carbs per hour and sip water often.",
+      "Run early to avoid the heat.",
+      "Stop if the medial knee niggle returns.",
+      "Follow the coach note for this week's exact distance."
+     ],
+     "min_km": 9.0
+    }
+   ],
+   "6": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 5 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Marathon Peak": {
+   "0": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mp_run",
+     "label": "Marathon pace: 10-14 km",
+     "detail": "Goal pace 5:41/km, with warm-up and cool-down.",
+     "kind": "run",
+     "steps": [
+      "Warm up 2 km easy.",
+      "10-14 km at about 5:41/km. In heat, go by effort and expect it to feel harder.",
+      "Cool down 1 km easy."
+     ],
+     "min_km": 6.0
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "detail": "3 x 30s plank, 3 x 30s side plank per side, 2 x 10 leg raises (leg raise station).",
+     "kind": "manual",
+     "steps": [
+      "Plank: forearms down, body in one straight line, squeeze glutes and abs, ribs pulled down. 3 x 30 s.",
+      "Side plank: stacked feet, hips lifted, straight line from head to feet. 3 x 30 s each side.",
+      "Leg raises (leg raise station): back flat against the pad, raise legs to hip height, lower slowly over 3 s, no swinging. 2 x 10.",
+      "Rest 45 s between sets. Total about 10 minutes.",
+      "If the lower back arches or aches on leg raises, bend your knees."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "upper_gym",
+     "label": "Gym: upper body",
+     "detail": "Flat/incline dumbbell press 3x8-10, seated row 3x10, shoulder press 2x10, pull-ups on the rig 3 x (max-2), cable pushdown or face pull 2x12.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the rower, then 10 easy push-ups.",
+      "Flat or incline dumbbell press: 3 x 8 to 10. Shoulder blades pulled back and down, elbows about 45 degrees from your body. Rest 90 s.",
+      "Seated row: 3 x 10, squeeze your shoulder blades together and pause for 1 s.",
+      "Shoulder press machine: 2 x 10.",
+      "Pull-ups on the rig: 3 sets of (your max minus 2). If you can't do one yet, jump up and lower yourself slowly for 4 seconds, 5 reps.",
+      "Cable pushdown or face pull (dual adjustable pulley): 2 x 12.",
+      "Total about 45 minutes. This builds the pushing strength that carries over to your push-up score."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 8-10 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ],
+   "4": [
+    {
+     "id": "legs_gym",
+     "label": "Gym: legs + glutes",
+     "detail": "Smith or barbell squat 3x8-10, linear leg press 3x12, dumbbell split squat 3x8 per leg, glute machine 2x12, adductor 2x12, calf raise 2x15. Stop 1-2 reps short of failure.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the air bike or bike, then 1 light set of squats.",
+      "Smith machine or barbell squat: 3 x 8 to 10. Feet shoulder-width, heels flat, knees track over toes, go down to about parallel. Rest 2 minutes. First time, use a light weight to learn the movement.",
+      "Linear leg press: 3 x 12. Feet mid-platform, don't lock your knees at the top. Rest 90 s.",
+      "Dumbbell split squat: 3 x 8 per leg. Back knee drops toward the floor, front foot stays flat. Rest 60 s.",
+      "Glute machine: 2 x 12, squeeze at the top for 1 s.",
+      "Adductor machine: 2 x 12, slow and controlled.",
+      "Calf raise (Smith machine or a step): 2 x 15, full range.",
+      "Choose weights so you stop with 1 to 2 reps left in the tank. Total about 50 minutes.",
+      "Why: strong legs hold your form late in a marathon and carry you on the Dolomites."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "long_run",
+     "label": "Long run 28-32 km",
+     "detail": "Easy effort. Fuel and drink during anything over 75 minutes.",
+     "kind": "run",
+     "steps": [
+      "Start slower than feels necessary; stay mostly under HR 145.",
+      "Over 75 minutes: take 30 to 60 g of carbs per hour and sip water often.",
+      "Run early to avoid the heat.",
+      "Stop if the medial knee niggle returns.",
+      "Follow the coach note for this week's exact distance."
+     ],
+     "min_km": 9.0
+    }
+   ],
+   "6": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 5 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Marathon Taper": {
+   "0": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    },
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mp_run",
+     "label": "Marathon pace: 5 km",
+     "detail": "Goal pace 5:41/km, with warm-up and cool-down.",
+     "kind": "run",
+     "steps": [
+      "Warm up 2 km easy.",
+      "5 km at about 5:41/km. In heat, go by effort and expect it to feel harder.",
+      "Cool down 1 km easy."
+     ],
+     "min_km": 6.0
+    },
+    {
+     "id": "core",
+     "label": "Core",
+     "detail": "3 x 30s plank, 3 x 30s side plank per side, 2 x 10 leg raises (leg raise station).",
+     "kind": "manual",
+     "steps": [
+      "Plank: forearms down, body in one straight line, squeeze glutes and abs, ribs pulled down. 3 x 30 s.",
+      "Side plank: stacked feet, hips lifted, straight line from head to feet. 3 x 30 s each side.",
+      "Leg raises (leg raise station): back flat against the pad, raise legs to hip height, lower slowly over 3 s, no swinging. 2 x 10.",
+      "Rest 45 s between sets. Total about 10 minutes.",
+      "If the lower back arches or aches on leg raises, bend your knees."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "upper_gym",
+     "label": "Gym: upper body",
+     "detail": "Flat/incline dumbbell press 3x8-10, seated row 3x10, shoulder press 2x10, pull-ups on the rig 3 x (max-2), cable pushdown or face pull 2x12.",
+     "kind": "strength",
+     "steps": [
+      "Warm-up: 5 minutes easy on the rower, then 10 easy push-ups.",
+      "Flat or incline dumbbell press: 3 x 8 to 10. Shoulder blades pulled back and down, elbows about 45 degrees from your body. Rest 90 s.",
+      "Seated row: 3 x 10, squeeze your shoulder blades together and pause for 1 s.",
+      "Shoulder press machine: 2 x 10.",
+      "Pull-ups on the rig: 3 sets of (your max minus 2). If you can't do one yet, jump up and lower yourself slowly for 4 seconds, 5 reps.",
+      "Cable pushdown or face pull (dual adjustable pulley): 2 x 12.",
+      "Total about 45 minutes. This builds the pushing strength that carries over to your push-up score."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 6 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ],
+   "4": [
+    {
+     "id": "rest",
+     "label": "Rest day",
+     "detail": "Sleep 7-9h, eat enough protein, easy walk. Recovery is when the gains happen.",
+     "kind": "manual",
+     "steps": [
+      "No training. Sleep 7 to 9 hours.",
+      "Eat protein at every meal (about 90 to 110 g for the day) and enough total food. Rest days are when muscle is built.",
+      "An easy 20 to 30 minute walk is fine.",
+      "If your resting HR is still more than 5 bpm above your usual (about 47), keep it fully easy."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "long_run",
+     "label": "Long run 12-20 km",
+     "detail": "Easy effort. Fuel and drink during anything over 75 minutes.",
+     "kind": "run",
+     "steps": [
+      "Start slower than feels necessary; stay mostly under HR 145.",
+      "Over 75 minutes: take 30 to 60 g of carbs per hour and sip water often.",
+      "Run early to avoid the heat.",
+      "Stop if the medial knee niggle returns.",
+      "Follow the coach note for this week's exact distance."
+     ],
+     "min_km": 9.0
+    }
+   ],
+   "6": [
+    {
+     "id": "easy_run",
+     "label": "Easy run 4 km",
+     "detail": "HR 135 or under. Slow down rather than let HR creep.",
+     "kind": "run",
+     "steps": [
+      "Run at a pace where you can speak in full sentences, HR 135 or under.",
+      "Walk 30 s if HR climbs in the heat.",
+      "Finish with a 5-minute walk."
+     ],
+     "min_km": 4.0
+    }
+   ]
+  },
+  "Japan Trip": {
+   "0": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "4": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "6": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Good Friday Retreat": {
+   "0": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "4": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "6": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Arrow Legacy Camp": {
+   "0": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "4": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "6": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Dolomites AV1": {
+   "0": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "1": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "2": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "3": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "4": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "5": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ],
+   "6": [
+    {
+     "id": "mobility",
+     "label": "Mobility 10 min",
+     "detail": "Hips, ankles, thoracic spine, wrists. Easy and slow.",
+     "kind": "manual",
+     "steps": [
+      "Cat-cow: on hands and knees, round then arch your back slowly. 10 reps (spine).",
+      "90/90 hip switches: sit with both knees bent at 90 degrees, rotate your knees side to side without using your hands. 8 per side (hips).",
+      "World's greatest stretch: lunge forward, put the inside hand on the floor, rotate the other arm up to the ceiling. 5 per side, pause 2 s at the top (hips + upper back).",
+      "Deep squat hold: sink into a full squat, hold a rack or post for balance, push the knees out. 3 x 30 s (hips + ankles).",
+      "Ankle rocks: half-kneeling, drive the front knee forward over the toes with the heel down. 10 per side (ankles, important for snowboard landings).",
+      "Open books: lie on your side, knees stacked, rotate the top arm open and follow it with your eyes. 8 per side (upper back).",
+      "Wrists: circles 10 each way, then press your palms flat (fingers forward, then fingers back) and hold 20 s each. Protects you for push-ups and snowboard falls.",
+      "Go slow, breathe out on the stretch, nothing should hurt. Total about 10 minutes."
+     ]
+    }
+   ]
+  },
+  "Race Day": {
+   "0": [],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": []
   }
  },
  "default": [

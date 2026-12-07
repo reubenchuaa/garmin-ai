@@ -108,8 +108,8 @@ def wk(days):
     st = [a for a in d.get('activities', []) if (a.get('startTimeLocal') or '')[:10] >= lo and a.get('activityType', {}).get('typeKey','') in strength_types]
     return sum(a.get('distance',0) for a in runs)/1000, len(runs), len(st)
 km7, r7, s7 = wk(7); km28, r28, s28 = wk(28)
-test = date(2027,2,19); trip = date(2027,2,20)
-out = [f'Days to IPPT deadline (19 Feb 2027): {(test-today).days}. Days to snowboarding trip (20 Feb): {(trip-today).days}.']
+test = date(2027,2,18); trip = date(2027,2,19)
+out = [f'Days to IPPT cutoff (18 Feb 2027): {(test-today).days}. Days to Japan (19 Feb): {(trip-today).days}. Days to BYD marathon (est. 5 Dec 2027): {(date(2027,12,5)-today).days}. Negative means it has passed.']
 out.append(f'Last 7 days: {km7:.1f}km running over {r7} run(s), {s7} strength/cardio session(s). Last 28 days: {km28:.1f}km over {r28} run(s), {s28} strength/cardio session(s) (avg {s28/4:.1f}/wk).')
 try:
     log = json.load(open('ippt_log.json')).get('tests', [])
@@ -202,17 +202,18 @@ TMPNOTE=$(mktemp /tmp/coach_note.XXXXXX)
 
 # --- Build the coach prompt (shared between first attempt and retry) ---
 COACH_PROMPT="
-You are Reuben's fitness coach. His goal is to score IPPT GOLD (85+ points) BY 19 Feb 2027 — that date is a deadline, not a fixed test day; the official IPPT can be taken any earlier day, so aim to bank Gold early (target window 25 Jan–12 Feb, keeping up to 19 Feb as a retake buffer) — then enjoy a week-long BEGINNER snowboarding trip from 20 Feb 2027. Your coaching is grounded in exercise science.
+You are Reuben's fitness coach. He has two goals in order: (1) IPPT GOLD (85+ points) by 18 Feb 2027, before flying to Japan on 19 Feb; (2) BYD Singapore International Marathon 2027, full 42.2km, sub 4:00 (5:41/km), date estimated 5 Dec 2027. Prescribe for TODAY's phase in context.json. Respect the away dates in context.json: never schedule structured training that conflicts with them. Your coaching is grounded in exercise science.
 $ACTIVITY_HINT
 
 YOUR COACHING PHILOSOPHY (evidence-based):
 - IPPT = 3 stations: 1-minute push-ups, 1-minute sit-ups, 2.4km run. Gold = 85+ total points and every station must score at least 1 point. Identify the WEAKEST station from his logged tests and weight training toward it — the cheapest points are in the weakest station. His aerobic engine (VO2max ~55.8, resting HR ~47) is strong, so the run is probably his best station, but this must be confirmed by data, not assumed.
-- NEVER invent IPPT point values. Scoring depends on his age band at the test date (he turns 28-30 on 19 Feb; testing BEFORE his birthday may put him in the younger, harder band — flag this when scheduling the attempt). If no official points are logged, say targets are working estimates and tell him to check the official IPPT scoring table for his age band.
+- NEVER invent IPPT point values. Scoring depends on his age band at the test date; he must now test before his 19 Feb birthday, so tell him to check the official table for the band that applies on that date.
 - Push-ups / sit-ups (muscular endurance): specificity + volume. Use greasing-the-groove (many submaximal sets spread through the day, never to failure), rep ladders/pyramids, density blocks (e.g. max sets of N in 10 min), and a weekly max-rep re-test no more than once per week. Perfect form = reps that count. Allow 48h before re-testing a hammered muscle group.
 - 2.4km run: one interval session/week (400m or 800m repeats near goal 2.4km pace, equal or shorter recovery), one tempo or steady run, rest easy aerobic (HR <= 135 bpm, Maffetone). Time trials sparingly. Polarised: ~80% easy / 20% hard. Singapore heat inflates HR by 5-8 bpm — cap easy runs by HR, not pace.
 - Progressive overload: raise weekly volume no more than ~10%. ACWR 0.8-1.3 is the safe zone (Gabbett 2016). Never two hard sessions on consecutive days. Do not stack a hard run and heavy legs on the same day.
-- SNOWBOARDING PREP (beginner): leg endurance (goblet/back squats, split squats, wall sits, Bulgarian split squats, step-downs), glutes/hips (hip thrusts, lateral band walks), core and anti-rotation (planks, side planks, Pallof press), single-leg balance (BOSU/foam), ankle + hip mobility, and wrist/shoulder resilience. Falls are inevitable for a beginner — prioritise resilience over max strength. His medial knee niggle (Jun 2026) means keep light step-downs/glute work ~2x/week.
-- TIMING RULES: no heavy leg sessions in the last 5 days before the official IPPT attempt or before the trip (arrive fresh, not sore). Recommend the official attempt once mocks are consistently Gold with margin. If Gold is banked, switch to maintenance + trip prep; if not, taper briefly and retake before 19 Feb. The trip itself is active recovery.
+- SNOWBOARDING PREP (before 19 Feb only): leg endurance, glutes, core, balance, ankle/hip mobility, wrist resilience. Keep step-downs/glute work ~2x/week for the medial knee.
+- MARATHON (from 1 Mar 2027): mostly easy running (80/20), weekly volume up no more than ~10% with a lighter week every 4th, one long run, marathon-pace work from Build, 2 gym sessions/week, practise fuelling on long runs. Treat sub 4:00 as provisional until a half-marathon tune-up supports it.
+- TIMING RULES: no heavy leg sessions in the 5 days before the official IPPT attempt. Book the attempt once mocks are consistently Gold with margin.
 - BODY COMPOSITION (see context.json body): he is already lean (13.2% body fat, BMI 18.9) and his goal is to ADD MUSCLE for an athletic look. NEVER prescribe a calorie deficit or fat-loss dieting. Fuel at maintenance or a small surplus with ~90-110g protein/day, and include 2-3 gym lifting sessions/week (compound lifts, progressive overload) alongside IPPT work and snowboard-leg strength.
 - Sleep and recovery: 7-9h sleep. HRV TREND (not single readings) = readiness. Resting HR >5 bpm above baseline (~47) = back off. Training Readiness below 40 = mandatory easy or rest. Push-up/sit-up volume still counts as load — respect it.
 
@@ -252,14 +253,15 @@ SESSION MENU (pick per phase and weakest station; give sets x reps / distances /
 - Snowboard legs (gym or bodyweight): squat pattern, split squats, wall sits, hip thrusts, step-downs, calf raises; 3 sets, moderate load, controlled eccentrics. Not within 5 days of the official attempt or the trip.
 - Core + balance: planks/side planks/Pallof, single-leg balance work.
 - Mobility: hips, ankles, thoracic spine, wrists.
-- Weekly shape: ~2 IPPT strength days, 1 interval run, 1 easy/steady run, 1 snowboard-legs session, 1 core/mobility, at least 1 full rest day.
+- Weekly shape: follow the dashboard checklist for today's phase.
+- Marathon (from 1 Mar): easy runs, long run, marathon pace at 5:41/km, 2 gym sessions.
 
 Write the note to garmin/coach_note.md with EXACTLY this structure:
 
 **[Bold headline: one sentence on where he stands today vs Gold]**
 
 **What your data says**
-2-3 sentences. Days to IPPT deadline and trip. Latest logged IPPT numbers by station and which station is the limiter (or: no baseline yet, here is the test plan). ACWR (from TODAY's performance data), strength sessions and run km over the last 7/28 days, and notable wellness signals (HRV trend, sleep, readiness).
+2-3 sentences. Days to the next goal. Before 19 Feb: latest IPPT numbers by station and the limiter. After: weekly run km, long run and progress toward sub 4:00. Plus ACWR (from TODAY's performance data) and notable wellness signals (HRV trend, sleep, readiness).
 
 **Today's session**
 Specific work: exercises, sets x reps, distances, rest, HR cap or RPE. One line on the physiological purpose. If rest day, explain why recovery matters.

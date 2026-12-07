@@ -1,14 +1,14 @@
 {
   "athlete_name": "Reuben",
-  "goal": "IPPT GOLD done BY 19 Feb 2027 (birthday deadline, any earlier date is fine) · then week-long snowboarding trip 20-27 Feb 2027",
-  "race_date": "2027-02-19",
-  "race_name": "IPPT Gold (deadline)",
-  "target_time": "Gold (85+ pts)",
+  "goal": "1) IPPT GOLD before flying to Japan on 19 Feb 2027 (latest 18 Feb). 2) BYD Singapore International Marathon 2027, full 42.2km, sub 4:00.",
+  "race_date": "2027-12-05",
+  "race_name": "BYD Singapore International Marathon (date estimated)",
+  "target_time": "Sub 4:00 (5:41/km)",
   "test_date": null,
   "trip": {
-    "name": "Snowboarding trip",
-    "start": "2027-02-20",
-    "end": "2027-02-27",
+    "name": "Japan (snowboarding at Myoko 21-26 Feb)",
+    "start": "2027-02-19",
+    "end": "2027-02-28",
     "level": "beginner (can snowboard slightly)"
   },
   "health_notes": [
@@ -17,16 +17,14 @@
     "VO2max ~55.8 (top 5% for age/gender) and resting HR ~47: aerobic engine is strong, so the 2.4km run is expected to be his best IPPT station. Push-ups and sit-ups (muscular endurance) are the likely limiters — but this is UNTESTED, confirm with the baseline test."
   ],
   "key_context": [
-    "PIVOT (15 Nov 2026): the Sep 2026 half-marathon goal is DONE/dropped. Do NOT reference HM predictions, VDOT race paces, long runs to 16-17km, July mileage targets, or Norway. Running is now in service of the 2.4km IPPT station + general aerobic base only.",
-    "IPPT = 3 stations: 1-min push-ups, 1-min sit-ups, 2.4km run. Gold = 85+ total points (Silver 75-84, Pass 51-74), and each station must score at least 1 point. The 19 Feb date is a DEADLINE, not a fixed test day: he can take the official IPPT any day before it, so aim to bank Gold early and keep 19 Feb as a retake buffer. Age group at the TEST DATE determines the scoring table — he turns 28-30 on 19 Feb, so testing BEFORE his birthday may put him in the younger (harder) age band; flag this when scheduling the attempt. Use the official IPPT scoring table for the right age band; never guess point values — if unsure, say so.",
-    "Baseline: NOT tested recently. Week of 16-22 Nov is a BASELINE TEST WEEK: max push-ups in 1 min, max sit-ups in 1 min, all-out 2.4km (outdoor track/route, record time). Results are logged in ippt_log.json and drive every later prescription.",
-    "Snowboarding prep (beginner): the trip is 20-27 Feb, right after the IPPT deadline, so finish IPPT early and arrive at the trip fresh. Build leg endurance (squats, wall sits, single-leg work, step-downs), core and glute strength, ankle/hip mobility, balance (single-leg, BOSU if available), and wrist/shoulder resilience (push-up work already covers a lot). Falls are inevitable for a beginner — prioritise injury resilience over max strength. Do NOT schedule heavy leg days in the last ~5 days before the official IPPT attempt or the trip; arrive fresh, not sore.",
+    "PIVOT (Dec 2026): after IPPT, the main goal is the BYD full marathon, sub 4:00. Ignore the old Sep 2026 half-marathon and Norway.",
+    "Until 18 Feb IPPT is the priority; running is 2.4km work plus a gentle aerobic base. Marathon training starts 1 Mar.",
+    "IPPT = 3 stations: 1-min push-ups, 1-min sit-ups, 2.4km run. Gold = 85+ total points (Silver 75-84, Pass 51-74), and each station must score at least 1 point. 18 Feb is a DEADLINE (he flies 19 Feb), not a fixed test day: he can take the official IPPT any day before it, so aim to bank Gold early and keep up to 18 Feb as a retake buffer. Age group at the TEST DATE determines the scoring table — he turns 28-30 on 19 Feb, so testing BEFORE his birthday may put him in the younger (harder) age band; flag this when scheduling the attempt. Use the official IPPT scoring table for the right age band; never guess point values — if unsure, say so.",
     "Training-load logic: push-up/sit-up volume is the main driver of IPPT scores — use greasing-the-groove (frequent submaximal sets through the day), density/ladder sessions, and weekly max-rep re-tests. Running: 2.4km-specific work (400m/800m repeats at goal pace, one tempo, easy aerobic runs HR <=135). Keep ~2 hard sessions per week max and never 2 hard days back-to-back.",
     "Gym: Snap Fitness Buangkok (across the road) — available for squats, leg press, core, cable work.",
     "Daily habits: stairs up on return home; push-ups + sit-ups morning routine (now treated as training — count volume).",
     "Shoe rotation: ASICS GEL-KAYANO 31 for easy runs; DYNAFISH XIAONIAN (lightweight) for intervals/time trial/2.4km tests. Xiaonian is already broken in.",
-    "Watch: Garmin logs strength_training / hiit / cardio activities — use them (reps/duration/load) for strength-session tracking. IGNORE walking activities (company project, not training).",
-    "No standing day-of-week constraints currently."
+    "Watch: Garmin logs strength_training / hiit / cardio activities — use them (reps/duration/load) for strength-session tracking. IGNORE walking activities (company project, not training)."
   ],
   "training_phases": [
     {
@@ -57,19 +55,67 @@
       "name": "Taper + Trip Prep",
       "start": "2027-02-08",
       "end": "2027-02-18",
-      "focus": "If Gold is banked: maintenance + trip prep. If not: sharpen for retake. Cut volume 40-50%, NO heavy legs last 5 days before attempt/trip, mobility + sleep"
+      "focus": "Official IPPT by 18 Feb at the latest; no heavy legs in the 5 days before"
     },
     {
-      "name": "IPPT Deadline",
+      "name": "Japan Trip",
       "start": "2027-02-19",
-      "end": "2027-02-19",
-      "focus": "Gold must be done by now (retake buffer). Ideally already banked in late Jan / early Feb."
+      "end": "2027-02-28",
+      "focus": "Snowboard and enjoy; no training required"
     },
     {
-      "name": "Snowboarding Trip",
-      "start": "2027-02-20",
-      "end": "2027-02-27",
-      "focus": "Active recovery — ride, stretch, hydrate"
+      "name": "Marathon Base",
+      "start": "2027-03-01",
+      "end": "2027-03-25",
+      "focus": "3 runs + 2 gym; long run 12 to 16 km"
+    },
+    {
+      "name": "Good Friday Retreat",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "focus": "Rest; optional easy run"
+    },
+    {
+      "name": "Marathon Base 2",
+      "start": "2027-03-29",
+      "end": "2027-06-14",
+      "focus": "Grow weekly volume about 10%; long run to 20 km"
+    },
+    {
+      "name": "Arrow Legacy Camp",
+      "start": "2027-06-15",
+      "end": "2027-06-20",
+      "focus": "Camp is the load; sleep when you can"
+    },
+    {
+      "name": "Marathon Build",
+      "start": "2027-06-21",
+      "end": "2027-09-06",
+      "focus": "4 runs; marathon pace work; long run 18 to 28 km; hill/stair legs for the Dolomites"
+    },
+    {
+      "name": "Dolomites AV1",
+      "start": "2027-09-07",
+      "end": "2027-09-18",
+      "focus": "The hike is the training; no running needed"
+    },
+    {
+      "name": "Marathon Peak",
+      "start": "2027-09-19",
+      "end": "2027-11-14",
+      "focus": "Ease back 1 week, then long runs 28 to 32 km"
+    },
+    {
+      "name": "Marathon Taper",
+      "start": "2027-11-15",
+      "end": "2027-12-04",
+      "focus": "Cut volume, keep some marathon pace, sleep"
+    },
+    {
+      "name": "Race Day",
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "focus": "BYD Marathon (date to be confirmed)"
     }
   ],
   "ippt": {
@@ -93,7 +139,7 @@
     "tempo_range": "155–165",
     "notes": "Singapore heat — expect 5–8 bpm higher than cool-weather equivalent"
   },
-  "ippt_deadline": "2027-02-19",
+  "ippt_deadline": "2027-02-18",
   "gym": {
     "name": "Snap Fitness Buangkok (across the road)",
     "equipment": {
@@ -143,5 +189,32 @@
       "2-3 gym lifting sessions/week, compound lifts + progressive overload, fits IPPT (push-ups/sit-ups) and snowboard legs.",
       "If he says he 'feels fat', respond with the data kindly; do not reinforce restriction."
     ]
+  },
+  "away": [
+    {
+      "name": "Japan",
+      "start": "2027-02-19",
+      "end": "2027-02-28"
+    },
+    {
+      "name": "Good Friday retreat",
+      "start": "2027-03-26",
+      "end": "2027-03-28"
+    },
+    {
+      "name": "Arrow Legacy Camp 2027",
+      "start": "2027-06-15",
+      "end": "2027-06-20"
+    },
+    {
+      "name": "Dolomites Alta Via 1 hike + Italy",
+      "start": "2027-09-07",
+      "end": "2027-09-18"
+    }
+  ],
+  "marathon": {
+    "event": "BYD Singapore International Marathon 2027",
+    "date_note": "5 Dec 2027 is an ESTIMATE (first Sunday of December). Not announced - confirm when published.",
+    "goal": "sub 4:00 = 5:41/km. Provisional: re-check with a half-marathon tune-up around Jul/Aug and an Oct long run."
   }
 }
