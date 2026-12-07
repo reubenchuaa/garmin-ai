@@ -1,41 +1,39 @@
-_Updated: Monday, 07 Dec 2026 at 04:09 PM SGT_
+_Updated: Monday, 07 Dec 2026 at 07:00 PM SGT_
 
-**73 days out, Gold is still in play, but sit-ups and push-ups need volume now.**
+**Run done ✅, but Gold will be won on sit-ups and push-ups: 73 days to build them.**
 
 **What your data says**
-73 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, 20 sit-ups (the limiter so far), 2.4km not run yet. ACWR is **0.2 (LOW)**, so build steadily; resting HR is **65 vs your ~47 baseline**, so no max tests or hard work despite readiness 94. HRV and sleep are missing: wear the watch overnight. Weekend items are unconfirmed.
+73 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (limiter so far)**, 2.4km untested. Today's **5.56km in 29.9 min ✅** averaged HR 149, well above your 135 easy cap. ACWR is **0.9 (optimal)**, but readiness is **52** and resting HR **65 vs ~47 baseline**, so no more hard work or max tests. HRV trend and sleep can't be judged: wear the watch overnight.
 
 **Today's session**
-Upper body, eased to RPE 6. If you feel unwell, rest.
-- Warm-up: 5 min easy row, 10 easy push-ups
+Running is finished. Keep the upper-body work at RPE 6, or rest if you feel unwell.
 - Dumbbell press 3x8, seated row 3x10 (rest 90s)
 - Shoulder press 2x10, face pull 2x12
-- Pull-ups 2 sets, stopping 3 reps short of failure
-- **Push-up GTG:** 5 x 15 through the day
+- **Push-up GTG:** 5 x 15, spread out; stop early if form slips
 - **Sit-ups:** 4 x 12, rest 60s, full reps
 
-*Purpose:* builds muscle and rep endurance without excess fatigue. Record it on your watch.
+*Purpose:* builds muscle and rep endurance while staying short of failure.
 
 **3-Day Plan**
-- Today (Monday, 07 December 2026): Upper-body gym, push-up GTG, sit-ups
-- Tomorrow (Tuesday, 08 December 2026): Easy run 4km (HR ≤135); planks and side planks 3x30s, leg raises 2x10
-- Day after (Wednesday, 09 December 2026): Legs + glutes (squat, leg press, split squats; glutes, adductors, calves; RPE 6), single-leg stands 2x45s, step-downs 2x10/leg
+- Today (Monday, 07 December 2026): Run DONE ✅; upper body, push-up GTG, sit-ups
+- Tomorrow (Tuesday, 08 December 2026): No run. Push-up GTG 4 x 12, planks and side planks 3x30s, hip and ankle mobility
+- Day after (Wednesday, 09 December 2026): Legs + glutes (squat, split squat, hip thrust, calf raise, 3x8–10, RPE 6), step-downs 2x10/leg, single-leg stands 2x45s
 
 **Running Build**
-- Last 7 days: **9.8km**. This week's target: **~13km** (Tue 4, Thu 3, Sat 6). That's a sizeable step up, so keep it easy and cut back if the knee talks.
-- Next long run: **6km, Sat 12 Dec**. If resting HR is 52 or lower, make it your 2.4km baseline (2km warm-up, 2.4km test, 1.6km cool-down). Otherwise run all 6km easy.
+- Last 7 days: **15.3km (3 runs)**. This week (from today): **~14km**: 5.6 done, 3km easy Thu, 6km Sat. Hold HR ≤135, walking if needed.
+- Next long run: **6km, Sat 12 Dec**. Make it your 2.4km baseline only if overnight resting HR is 52 or lower; otherwise run it all easy.
 
-Test officially before your 19 Feb birthday; check the official table for your age band on that date.
+Take the official IPPT before your 19 Feb birthday and check the official table for your age band on that date.
 
 **Fuel**
-Yesterday burned 1857 kcal (active 69). Today: ~2350 kcal, a small surplus for lifting, ~100g protein.
-- Breakfast: kaya toast set with extra eggs — ~450 kcal
+Today's run burned 318 kcal (yesterday's total: 1857). Eat **~2450 kcal** today, a small surplus, with ~100g protein.
+- Breakfast: kaya toast set with eggs — ~450 kcal
 - Lunch: chicken rice, extra chicken — ~650 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice, fish + tofu + veg — ~650 kcal
+- Dinner: economy rice, fish + tofu + veg — ~750 kcal
 - Evening: Milo dinosaur — ~350 kcal
 
-Total ≈ 2355 kcal. Today's lifting burn is roughly two bananas.
+Total ≈ 2455 kcal. Your run burn is just under one Milo dinosaur.
 
 **Coach's take**
-With a VO2max of 58.1, your engine is there; stack clean reps daily to match it.
+A VO2max of 58.3 says the engine is there; now stack clean reps until your stations match it.
