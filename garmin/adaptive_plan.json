@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "days": {
-  "2026-12-07": [
-   {
-    "id": "easy_run",
-    "label": "Run 5.6 km",
-    "detail": "5.56 km in 29.9 min, avg HR 149",
-    "done": true
-   },
-   {
-    "id": "upper_gym",
-    "label": "Gym: upper body",
-    "detail": "RPE 5-6: press, row, shoulder press, face pull; push-up GTG 5x15",
-    "done": false
-   },
-   {
-    "id": "situp_vol",
-    "label": "Sit-up volume",
-    "detail": "4x12, rest 60s, full reps",
-    "done": false
-   }
-  ],
   "2026-12-08": [
    {
     "id": "gtg",
@@ -37,7 +17,7 @@
    {
     "id": "mobility",
     "label": "Mobility 10 min",
-    "detail": "Hips and ankles",
+    "detail": "Hips, ankles, thoracic spine",
     "done": false
    }
   ],
@@ -58,14 +38,14 @@
   "2026-12-10": [
    {
     "id": "easy_run",
-    "label": "Easy run 3-4 km",
-    "detail": "3 km, HR <=135; 2.4km test instead only if overnight resting HR <=52",
+    "label": "Easy run 2 km",
+    "detail": "HR <=135; 2.4km test instead only if overnight resting HR <=52",
     "done": false
    },
    {
     "id": "ladder",
     "label": "Rep ladders",
-    "detail": "Push-up and sit-up ladders, submaximal",
+    "detail": "Push-up and sit-up ladders 2-4-6-8 x2",
     "done": false
    }
   ],
@@ -79,7 +59,7 @@
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "Submaximal sets",
+    "detail": "4x12, submaximal",
     "done": false
    }
   ],
@@ -87,13 +67,13 @@
    {
     "id": "long_run",
     "label": "Long run 6-9 km",
-    "detail": "6 km, HR <=135",
+    "detail": "6 km, HR <=135 (5 km if the 2.4km test was run Thursday)",
     "done": false
    },
    {
     "id": "core",
     "label": "Core",
-    "detail": "Planks and side planks",
+    "detail": "Planks and side planks 3x30s",
     "done": false
    }
   ],
@@ -115,7 +95,7 @@
    {
     "id": "upper_gym",
     "label": "Gym: upper body",
-    "detail": "Compound press and row",
+    "detail": "Compound press and row, 3x8-10",
     "done": false
    },
    {
@@ -128,6 +108,20 @@
     "id": "situp_vol",
     "label": "Sit-up volume",
     "detail": "Submaximal sets, full reps",
+    "done": false
+   }
+  ],
+  "2026-12-15": [
+   {
+    "id": "easy_run",
+    "label": "Easy run 4-5 km",
+    "detail": "4 km, HR <=135",
+    "done": false
+   },
+   {
+    "id": "core",
+    "label": "Core",
+    "detail": "Planks and side planks",
     "done": false
    }
   ]
