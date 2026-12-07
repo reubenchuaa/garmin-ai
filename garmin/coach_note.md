@@ -1,9 +1,9 @@
-_Updated: Tuesday, 08 Dec 2026 at 12:24 AM SGT_
+_Updated: Tuesday, 08 Dec 2026 at 01:33 AM SGT_
 
 **No run today: bank clean reps, because sit-ups look like your biggest gap to Gold.**
 
 **What your data says**
-72 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. ACWR (7 Dec) is **0.9, optimal**; readiness was 52 and resting HR **65 vs ~47 baseline**, so today stays easy (no sleep or HRV data: **wear the watch overnight**).
+72 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. ACWR (7 Dec) is **0.9, optimal**; readiness was 52 and resting HR **65 vs ~47 baseline** (7-day average 64), so today stays easy. No sleep or HRV data: **wear the watch overnight**.
 
 **Today's session**
 - Push-up GTG: 4 x 12 spread through the day, never to failure
