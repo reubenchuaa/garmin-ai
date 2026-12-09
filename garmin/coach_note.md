@@ -1,9 +1,9 @@
-_Updated: Wednesday, 09 Dec 2026 at 11:44 AM SGT_
+_Updated: Wednesday, 09 Dec 2026 at 12:15 PM SGT_
 
 **Controlled legs today: Gold is still open, and sit-ups look like your biggest gap.**
 
 **What your data says**
-71 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. Today's **ACWR is 0.6 (low)**, so build steadily. Readiness is **81**, but resting HR is **67 vs ~47 baseline** and Body Battery shows only **22**: no hard work or max tests. HRV and sleep are missing, so **wear the watch overnight**.
+71 days to the IPPT deadline. Baseline (16 Nov): 31 push-ups, **20 sit-ups (likely limiter)**, 2.4km untested. **ACWR is 0.6 (low)**, so build steadily. Readiness is **81**, but resting HR is **67 vs ~47 baseline** (61–67 since 30 Nov): no hard work or max tests. HRV and sleep are missing, so **wear the watch overnight** to check whether that baseline still holds.
 
 **Today's session**
 Gym, RPE 5–6, 3 reps left in the tank. If you feel flat, do 2 sets:
