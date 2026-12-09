@@ -1,31 +1,35 @@
-_Updated: Wednesday, 09 Dec 2026 at 04:44 PM SGT_
+_Updated: Wednesday, 09 Dec 2026 at 04:56 PM SGT_
 
-**Gold is 71 days out and you're still unmeasured on the run, so this week we build the base and bank the data.**
+**You are 71 days from the 18 Feb IPPT cutoff, and Gold is still unproven: only push-ups (31) and sit-ups (20) are logged, and the 2.4km is unrun.**
 
 **What your data says**
-Only baseline: 31 push-ups, 20 sit-ups (16 Nov), 2.4km not run yet. Sit-ups are the likely limiter, but confirm with the table for your age band on the test date. ACWR is 0.6 (LOW, acute 149 vs chronic 219): room for a controlled volume rise. Training Readiness is 81 (HIGH), no sleep/HRV data came through, so we lean on readiness and load. No strength sessions logged in 28 days, so today fixes that.
+- Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km not run. Sit-ups look like the limiter, so most of the cheap points are there. Check the official table for your age band on the test date.
+- ACWR is 0.6 (LOW; acute 149 vs chronic 219), so a controlled volume rise is right. VO2max is 58.3 and Garmin's HM prediction is 1:50:13.
+- Training Readiness is HIGH. Resting HR is 67 and has run 62-67 all week, well above the ~47 baseline. Treat today's legs as moderate (RPE 5-6) and back off if it climbs further. HRV and sleep data are missing from the feed.
 
 **Today's session**
-Gym: legs + glutes, RPE 5-6, 3 sets moderate load. Squat 3x8, split squat 2x8/leg, hip thrust 3x10, calf raise 2x12, rest 90s. Then balance + knee care: step-downs 2x10/leg, single-leg stands 2x45s. Purpose: build leg muscle and medial-knee resilience while load is low. Keep it submaximal so Thursday's easy run is fresh.
+- Gym, legs + glutes: squat 3x8, split squat 2x8, hip thrust 3x10, calf raise 2x12, RPE 5-6. Stop every set with 2 reps in reserve.
+- Balance + knee care: step-downs 2x10 per leg, single-leg stands 2x45s.
+- Purpose: build leg strength and protect the medial knee without adding fatigue before Thursday's run.
 
 **3-Day Plan**
-- Today (Wednesday, 09 December 2026): Gym legs + glutes; balance + knee care
-- Tomorrow (Thursday, 10 December 2026): Easy run 4 km, HR <=135; submaximal push-up/sit-up ladders, never to failure
-- Day after (Friday, 11 December 2026): Gym full body, RPE 6; push-up GTG, 5-6 sets of 10 spread through the day
+- Today (Wednesday, 09 December 2026): Gym legs + glutes, balance + knee care
+- Tomorrow (Thursday, 10 December 2026): Easy run 4 km at HR ≤135, plus rep ladders (sit-up focus, never to failure)
+- Day after (Friday, 11 December 2026): Gym full body (RPE 6), push-up GTG at 5-6 sets of 10
 
 **Running Build**
-- Last 7 days: 11.3km over 2 runs vs ~14km target this week (~+10%). Thursday 4km plus Saturday 6km gets you there with a third run.
-- Next long run: Saturday, 12 December, 6km at HR <=135.
+- Last 7 days: 11.3 km over 2 runs against a ~13 km target. Thursday's 4 km plus Saturday's 6 km gets you to about 15 km.
+- Next long run: Saturday 12 Dec, 6 km, HR ≤135.
 
 **Fuel**
-Yesterday burned 1987 kcal. Today target ~2300 kcal, maintenance, with ~100g protein (lifting day). No deficit.
-- Breakfast: kaya toast set + soft eggs — ~450 kcal
-- Lunch: chicken rice, extra egg — ~680 kcal
+Yesterday burned 1987 kcal. Aim for ~2200 kcal today (maintenance, no deficit) with 90-110g protein, protein-forward for the gym.
+- Breakfast: kaya toast set + soy milk — ~550 kcal
+- Lunch: chicken rice — ~600 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice 1 meat 2 veg + tofu — ~650 kcal
+- Dinner: economy rice 1 meat 2 veg — ~600 kcal
 - Evening: soy milk — ~100 kcal
-Total ≈ 2135 kcal. Add a second soy milk and a kopi to reach target.
-A typical training burn today is about one char kway teow (740 kcal) plus change.
+- Total ≈ 2105 kcal
+A normal day's activity burn is roughly one kaya toast set.
 
 **Coach's take**
-Garmin already predicts a 1:50 half off your 58.3 VO2max, so the engine is there; add consistent strength and sit-up work and Gold is realistic.
+Your engine is already near 1:50 HM fitness, so sit-ups and run volume are what stand between you and Gold. Stay consistent this week.
