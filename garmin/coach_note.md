@@ -1,4 +1,4 @@
-_Updated: Wednesday, 09 Dec 2026 at 03:53 PM SGT_
+_Updated: Wednesday, 09 Dec 2026 at 04:14 PM SGT_
 
 **71 days to the IPPT cutoff and Gold is still unmeasured: baseline is 31 push-ups, 20 sit-ups, 2.4km not run, so sit-ups are the weakest logged station and the run is unconfirmed.**
 
