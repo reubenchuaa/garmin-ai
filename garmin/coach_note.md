@@ -1,4 +1,4 @@
-_Updated: Wednesday, 09 Dec 2026 at 02:28 PM SGT_
+_Updated: Wednesday, 09 Dec 2026 at 02:36 PM SGT_
 
 **71 days to the 18 Feb cutoff, and Gold is still unproven: your only logged test is 31 push-ups / 20 sit-ups, with the 2.4km not run yet.**
 
