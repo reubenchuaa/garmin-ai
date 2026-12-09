@@ -5,7 +5,7 @@
    {
     "id": "legs_gym",
     "label": "Gym: legs + glutes",
-    "detail": "Squat, split squat, hip thrust 2x8-10, calf raise 2x12, RPE 5-6 (RHR 67, keep light)",
+    "detail": "Squat 3x8, split squat 2x8, hip thrust 3x10, calf raise 2x12, RPE 5-6 (RHR 67, keep light)",
     "done": false
    },
    {
@@ -33,13 +33,13 @@
    {
     "id": "full_gym",
     "label": "Gym: full body",
-    "detail": "Moderate load, keep legs light before long run",
+    "detail": "Moderate compounds, RPE 6",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "4x12, submaximal",
+    "detail": "5-6 sets of 10 spread through the day",
     "done": false
    }
   ],
@@ -47,13 +47,13 @@
    {
     "id": "long_run",
     "label": "Long run 6-9 km",
-    "detail": "6 km, HR <=135 (5 km if the 2.4km test was run Thursday)",
+    "detail": "6 km easy, HR <=135",
     "done": false
    },
    {
     "id": "core",
     "label": "Core",
-    "detail": "Planks and side planks 3x30s",
+    "detail": "Planks, side planks, Pallof 2-3 rounds",
     "done": false
    }
   ],
@@ -67,7 +67,7 @@
    {
     "id": "mobility",
     "label": "Mobility 10 min",
-    "detail": "Hips, ankles, thoracic spine",
+    "detail": "Hips, ankles, thoracic spine, wrists",
     "done": false
    }
   ],
@@ -75,19 +75,19 @@
    {
     "id": "upper_gym",
     "label": "Gym: upper body",
-    "detail": "Compound press and row, 3x8-10",
+    "detail": "Press, row, pull-down, RPE 6-7",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "Submaximal sets",
+    "detail": "5-6 sets of 10",
     "done": false
    },
    {
     "id": "situp_vol",
     "label": "Sit-up volume",
-    "detail": "Submaximal sets, full reps",
+    "detail": "Submaximal sets, never to failure",
     "done": false
    }
   ],
@@ -101,7 +101,7 @@
    {
     "id": "core",
     "label": "Core",
-    "detail": "Planks and side planks",
+    "detail": "Planks, side planks, Pallof",
     "done": false
    }
   ],
@@ -109,7 +109,7 @@
    {
     "id": "legs_gym",
     "label": "Gym: legs + glutes",
-    "detail": "3x8-10, RPE 6",
+    "detail": "Squat, split squat, hip thrust, RPE 6",
     "done": false
    },
    {
