@@ -1,3 +1,5 @@
+_Updated: Wednesday, 09 Dec 2026 at 10:46 AM SGT_
+
 **Controlled legs today: Gold is still open, and sit-ups look like your biggest gap.**
 
 **What your data says**
