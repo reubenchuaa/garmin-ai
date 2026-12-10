@@ -700617,6 +700617,80 @@
           "recoveryTimeChangePhrase": null
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "wellness": {
+        "totalSteps": null,
+        "totalDistanceMeters": null,
+        "averageStressLevel": -1,
+        "maxStressLevel": null,
+        "floorsAscended": 0,
+        "moderateIntensityMinutes": 0,
+        "vigorousIntensityMinutes": 0,
+        "totalKilocalories": 83
+      },
+      "sleep": {
+        "dailySleepDTO": {
+          "id": null,
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-10",
+          "sleepTimeSeconds": null,
+          "napTimeSeconds": null,
+          "sleepWindowConfirmed": null,
+          "sleepWindowConfirmationType": null,
+          "sleepStartTimestampGMT": null,
+          "sleepEndTimestampGMT": null,
+          "sleepStartTimestampLocal": null,
+          "sleepEndTimestampLocal": null,
+          "autoSleepStartTimestampGMT": null,
+          "autoSleepEndTimestampGMT": null,
+          "sleepQualityTypePK": null,
+          "sleepResultTypePK": null,
+          "unmeasurableSleepSeconds": null,
+          "deepSleepSeconds": null,
+          "lightSleepSeconds": null,
+          "remSleepSeconds": null,
+          "awakeSleepSeconds": null,
+          "deviceRemCapable": false,
+          "retro": false,
+          "sleepNeed": {
+            "userProfilePk": 9515677,
+            "calendarDate": "2026-12-10",
+            "deviceId": 3436655159,
+            "timestampGmt": "2026-12-09T02:59:31",
+            "baseline": 480,
+            "actual": 480,
+            "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+            "trainingFeedback": "NO_CHANGE",
+            "sleepHistoryAdjustment": "NO_DATA",
+            "hrvAdjustment": "NO_DATA",
+            "napAdjustment": "NO_CHANGE",
+            "displayedForTheDay": false,
+            "preferredActivityTracker": true
+          },
+          "nextSleepNeed": {
+            "userProfilePk": 9515677,
+            "calendarDate": "2026-12-11",
+            "deviceId": 3436655159,
+            "timestampGmt": "2026-12-09T22:53:47",
+            "baseline": 480,
+            "actual": 480,
+            "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
+            "trainingFeedback": "NO_CHANGE",
+            "sleepHistoryAdjustment": "NO_DATA",
+            "hrvAdjustment": "NO_DATA",
+            "napAdjustment": "NO_CHANGE",
+            "displayedForTheDay": false,
+            "preferredActivityTracker": true
+          }
+        },
+        "sleepMovement": null,
+        "remSleepData": null,
+        "sleepLevels": null
+      },
+      "hrv": {},
+      "training_readiness": []
     }
   ],
   "performance": {
@@ -703978,6 +704052,27 @@
       "race_pred_hm": "1:50:20",
       "race_pred_marathon": "4:05:13",
       "avg_respiration": 14.0,
+      "sleep_respiration": null,
+      "avg_spo2": null
+    },
+    "2026-12-10": {
+      "training_status": "RECOVERY_2",
+      "fitness_trend": 2,
+      "acwr": 0.5,
+      "acwr_status": "LOW",
+      "acute_load": 125,
+      "chronic_load": 219,
+      "aerobic_low_load": 264.29654,
+      "aerobic_high_load": 113.11034,
+      "load_balance_feedback": "AEROBIC_HIGH_SHORTAGE",
+      "vo2max_precise": 58.3,
+      "heat_acclimation_pct": 48,
+      "heat_trend": "DEACCLIMATIZING",
+      "race_pred_5k": "22:14",
+      "race_pred_10k": "48:36",
+      "race_pred_hm": "1:50:20",
+      "race_pred_marathon": "4:05:13",
+      "avg_respiration": null,
       "sleep_respiration": null,
       "avg_spo2": null
     }
