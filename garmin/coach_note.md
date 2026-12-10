@@ -1,30 +1,32 @@
-_Updated: Wednesday, 09 Dec 2026 at 07:43 PM SGT_
+_Updated: Wednesday, 09 Dec 2026_
 
 **71 days to the IPPT cutoff and Gold is still unproven: push-ups (31) and sit-ups (20) are the gap, and the 2.4km is untested.**
 
 **What your data says**
-Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km not run yet. Sit-ups are the likely limiter, so they get extra volume. Run a 2.4km time trial within 2 weeks to confirm the weakest station. ACWR is 0.6 (LOW; acute 149 vs chronic 219), so a controlled volume rise is safe. Readiness is 81 (HIGH, recovery cleared). HRV and resting HR are missing from Garmin this week, so I'm leaning on readiness. Your 7 Dec run averaged 149 bpm, above the 135 cap, so keep easy runs truly easy. Check the official IPPT table for the age band that applies on your test date.
+Baseline (16 Nov): 31 push-ups, 20 sit-ups, 2.4km not run yet. Sit-ups are the limiter, then push-ups. Check the official table for your age band on the test date (before your 19 Feb birthday). ACWR is 0.6 (LOW, acute 149 vs chronic 219), so a controlled volume rise is right. Readiness is 81 and was 52-94 this week. Garmin's resting HR reads 62-67 against your ~47 baseline. That is a flag, so no max-rep tests today. Sleep and HRV weren't captured, so I'm leaning on readiness and ACWR.
 
 **Today's session**
-Gym: legs + glutes (RPE 6-7). Squat 3x8, split squat 2x8/leg, hip thrust 3x10, calf raise 2x12. Then Balance + knee care: step-downs 2x10/leg, single-leg stands 2x45s. Purpose: build muscle and leg strength while protecting the medial knee. No official IPPT attempt is near, so heavy legs are fine.
+- Gym legs + glutes, RPE 6 (not 7): squat 3x8, split squat 2x8/leg, hip thrust 3x10, calf raise 2x12. Stop every set with 2 reps left.
+- Balance + knee care: step-downs 2x10/leg, single-leg stands 2x45s.
+- Purpose: build leg muscle and medial-knee resilience without adding hard load while resting HR is elevated.
 
 **3-Day Plan**
-- Today (Wednesday, 09 December 2026): Gym legs + glutes, balance + knee care
-- Tomorrow (Thursday, 10 December 2026): Easy run 3 km at HR <=135, plus submaximal push-up and sit-up ladders (never to failure)
-- Day after (Friday, 11 December 2026): Gym full body, push-up GTG (5-6 sets of ~15 reps spread through the day)
+- Today (Wednesday, 09 December 2026): Gym legs + glutes (RPE 6) + balance/knee care
+- Tomorrow (Thursday, 10 December 2026): Easy run 3 km, HR <=135, plus rep ladders (push-ups and sit-ups, submaximal)
+- Day after (Friday, 11 December 2026): Gym full body + push-up GTG
 
 **Running Build**
-- Last 7 days: 11.3km over 2 runs. This week's target is about 14-15km. You have run 5.6km so far this week.
-- Next long run: Saturday 12 Dec, 6km easy at HR <=135.
+- Last 7 days: 11.3 km over 2 runs. This week's target is about 13-14 km over 3 runs (5.6 km done Mon, then 3 km Thu and 6 km Sat).
+- Next long run: Saturday 12 Dec, 6 km easy, HR <=135.
 
 **Fuel**
-Yesterday burned 1987 kcal (active 199, BMR 1788). Today's target is about 2350 kcal, a gym day at maintenance, with ~100g protein and no deficit.
+Yesterday burned 1987 kcal. Aim for about 2300 kcal today, which is maintenance plus a bit for the lifting. No deficit. Protein ~100 g, forward-loaded after the gym.
 - Breakfast: kaya toast set + soy milk — ~550 kcal
-- Lunch: chicken rice — ~600 kcal
+- Lunch: chicken rice + extra egg — ~700 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice 1-meat-2-veg (pick fish or chicken) — ~600 kcal
-- Evening: Milo dinosaur — ~350 kcal
-Total ≈ 2355 kcal. A 5km easy run burns about one roti prata 2pc with curry (~400 kcal).
+- Dinner: economy rice 1 meat 2 veg — ~600 kcal
+- Evening: soy milk + 2 eggs — ~200 kcal
+Total ≈ 2305 kcal. Today's gym session burns about one bowl of laksa (~700 kcal) once you add the day's activity.
 
 **Coach's take**
-Your VO2max is 58.3 and Garmin predicts a 1:50 half, so the engine is there. Steady sit-up and push-up volume is the cheapest route to Gold, so stay consistent.
+Your VO2max is 58.3 and Garmin's half-marathon predictor reads 1:50:13, so the engine is there. Sit-up and push-up volume are what will turn that into Gold.
