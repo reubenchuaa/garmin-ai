@@ -700621,14 +700621,20 @@
     {
       "date": "2026-12-10",
       "wellness": {
-        "totalSteps": null,
-        "totalDistanceMeters": null,
-        "averageStressLevel": -1,
-        "maxStressLevel": null,
+        "totalSteps": 5686,
+        "totalDistanceMeters": 4372,
+        "averageStressLevel": 24,
+        "maxStressLevel": 84,
+        "bodyBatteryHighestValue": 84,
+        "bodyBatteryLowestValue": 61,
         "floorsAscended": 0,
+        "restingHeartRate": 61,
+        "maxAvgHeartRate": 97,
+        "minAvgHeartRate": 57,
         "moderateIntensityMinutes": 0,
         "vigorousIntensityMinutes": 0,
-        "totalKilocalories": 83
+        "activeKilocalories": 120,
+        "totalKilocalories": 1102
       },
       "sleep": {
         "dailySleepDTO": {
@@ -704104,7 +704110,7 @@
       "race_pred_10k": "48:36",
       "race_pred_hm": "1:50:20",
       "race_pred_marathon": "4:05:13",
-      "avg_respiration": null,
+      "avg_respiration": 13.0,
       "sleep_respiration": null,
       "avg_spo2": null
     }
