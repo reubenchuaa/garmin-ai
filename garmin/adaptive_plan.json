@@ -1,31 +1,17 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "days": {
-  "2026-12-11": [
-   {
-    "id": "full_gym",
-    "label": "Gym: full body",
-    "detail": "Press, row, light leg press, sit-ups, plank; RPE 6",
-    "done": false
-   },
-   {
-    "id": "gtg",
-    "label": "Push-up GTG",
-    "detail": "5 sets of 15 through the day, never to failure",
-    "done": false
-   }
-  ],
   "2026-12-12": [
    {
     "id": "long_run",
-    "label": "Long run 6-9 km",
-    "detail": "6 km easy, HR <=135; rest if feeling flat or ill",
+    "label": "Easy run 3 km",
+    "detail": "HR <=135; shortened after last night's 5 km; skip if unwell",
     "done": false
    },
    {
     "id": "core",
     "label": "Core",
-    "detail": "Planks, side planks, Pallof press",
+    "detail": "Sit-ups 4x10, planks, side planks, Pallof press",
     "done": false
    }
   ],
@@ -47,7 +33,7 @@
    {
     "id": "upper_gym",
     "label": "Gym: upper body",
-    "detail": "Push/pull compounds, RPE 6-7",
+    "detail": "Push/pull compounds, RPE 6-7; RPE 5 if resting HR still high",
     "done": false
    },
    {
@@ -95,7 +81,7 @@
    {
     "id": "easy_run",
     "label": "Easy run 3-4 km",
-    "detail": "3 km, HR <=135",
+    "detail": "3.5 km, HR <=135",
     "done": false
    },
    {
@@ -109,13 +95,27 @@
    {
     "id": "full_gym",
     "label": "Gym: full body",
-    "detail": "Compound lifts, RPE 6-7",
+    "detail": "Compound lifts, RPE 6, keep legs light before long run",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
     "detail": "5 sets of 15 through the day, never to failure",
+    "done": false
+   }
+  ],
+  "2026-12-19": [
+   {
+    "id": "long_run",
+    "label": "Long run 6-9 km",
+    "detail": "6.5 km easy, HR <=135",
+    "done": false
+   },
+   {
+    "id": "core",
+    "label": "Core",
+    "detail": "Planks, side planks, Pallof press",
     "done": false
    }
   ]
