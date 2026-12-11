@@ -898,3 +898,33 @@ Markdown notes written: 4 files
   [auth] WARNING: Claude refresh token expires in -39 days — please run: claude /login
   [git] Stale lock detected (72999s old), removing
   [git] Stale lock detected (7598s old), removing
+Auto-merging docs/index.html
+Merge made by the 'ort' strategy.
+ garmin/data.json              | 64 ++++++++++++++++++++++++++++++++++---------
+ garmin/data.json.bak          | 64 ++++++++++++++++++++++++++++++++++---------
+ garmin/wellness_2026-12-10.md | 12 ++++----
+ 3 files changed, 108 insertions(+), 32 deletions(-)
+[main ad2b7cff] reconcile: regenerate dashboard
+ 1 file changed, 13 insertions(+), 13 deletions(-)
+
+Fetching data for: 2026-12-09 → 2026-12-11
+
+  Wellness: wellness_2026-12-09.md
+  Wellness: wellness_2026-12-10.md
+  Wellness: wellness_2026-12-11.md
+  Training status: RECOVERY_2, ACWR: 0.4
+  Race predictions — HM: 1:50:26
+
+All data saved to garmin/data.json
+Markdown notes written: 3 files
+  [auth] Token OK — refresh token valid for 26 more days
+  [coach] Claude attempt 1 exited with code 1
+  [coach] Validation FAIL: 3-Day Plan 'Today' line does not contain 11 December 2026
+  [coach] Attempt 1 failed validation — retrying with stricter prompt...
+  [coach] Attempt 2 passed validation
+  [coach] Note finalised (    1966 bytes)
+No runnable sessions found in plan
+No workout to push
+Using Claude coach note...
+Generating dashboard...
+Dashboard written → /Users/amandakoh/garmin-ai/docs/index.html
