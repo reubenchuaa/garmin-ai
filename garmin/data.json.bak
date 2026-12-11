@@ -700621,14 +700621,20 @@
     {
       "date": "2026-12-10",
       "wellness": {
-        "totalSteps": null,
-        "totalDistanceMeters": null,
-        "averageStressLevel": -1,
-        "maxStressLevel": null,
-        "floorsAscended": 0,
+        "totalSteps": 9406,
+        "totalDistanceMeters": 7237,
+        "averageStressLevel": 28,
+        "maxStressLevel": 84,
+        "bodyBatteryHighestValue": 84,
+        "bodyBatteryLowestValue": 36,
+        "floorsAscended": 4,
+        "restingHeartRate": 61,
+        "maxAvgHeartRate": 97,
+        "minAvgHeartRate": 57,
         "moderateIntensityMinutes": 0,
         "vigorousIntensityMinutes": 0,
-        "totalKilocalories": 83
+        "activeKilocalories": 184,
+        "totalKilocalories": 1972
       },
       "sleep": {
         "dailySleepDTO": {
@@ -700673,7 +700679,7 @@
             "userProfilePk": 9515677,
             "calendarDate": "2026-12-11",
             "deviceId": 3436655159,
-            "timestampGmt": "2026-12-09T22:53:47",
+            "timestampGmt": "2026-12-10T01:17:06",
             "baseline": 480,
             "actual": 480,
             "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
@@ -700690,7 +700696,39 @@
         "sleepLevels": null
       },
       "hrv": {},
-      "training_readiness": []
+      "training_readiness": [
+        {
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-10",
+          "timestamp": "2026-12-10T01:17:06.0",
+          "timestampLocal": "2026-12-10T09:17:06.0",
+          "deviceId": 3436655159,
+          "level": "HIGH",
+          "feedbackLong": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
+          "feedbackShort": "WELL_RECOVERED",
+          "score": 85,
+          "sleepScore": null,
+          "sleepScoreFactorPercent": 0,
+          "sleepScoreFactorFeedback": "NONE",
+          "recoveryTime": 1,
+          "recoveryTimeFactorPercent": 99,
+          "recoveryTimeFactorFeedback": "GOOD",
+          "acwrFactorPercent": 100,
+          "acwrFactorFeedback": "VERY_GOOD",
+          "acuteLoad": 125,
+          "stressHistoryFactorPercent": 0,
+          "stressHistoryFactorFeedback": "NONE",
+          "hrvFactorPercent": 0,
+          "hrvFactorFeedback": "NONE",
+          "hrvWeeklyAverage": 511,
+          "sleepHistoryFactorPercent": 0,
+          "sleepHistoryFactorFeedback": "NONE",
+          "validSleep": false,
+          "inputContext": "AFTER_WAKEUP_RESET",
+          "primaryActivityTracker": true,
+          "recoveryTimeChangePhrase": null
+        }
+      ]
     }
   ],
   "performance": {
@@ -704068,11 +704106,11 @@
       "vo2max_precise": 58.3,
       "heat_acclimation_pct": 48,
       "heat_trend": "DEACCLIMATIZING",
-      "race_pred_5k": "22:14",
-      "race_pred_10k": "48:36",
-      "race_pred_hm": "1:50:20",
-      "race_pred_marathon": "4:05:13",
-      "avg_respiration": null,
+      "race_pred_5k": "22:17",
+      "race_pred_10k": "48:39",
+      "race_pred_hm": "1:50:26",
+      "race_pred_marathon": "4:05:23",
+      "avg_respiration": 14.0,
       "sleep_respiration": null,
       "avg_spo2": null
     }
