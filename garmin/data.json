@@ -701105,14 +701105,19 @@
     {
       "date": "2026-12-12",
       "wellness": {
-        "totalSteps": null,
-        "totalDistanceMeters": null,
+        "totalSteps": 53,
+        "totalDistanceMeters": 41,
         "averageStressLevel": -1,
         "maxStressLevel": null,
+        "bodyBatteryHighestValue": 75,
+        "bodyBatteryLowestValue": 75,
         "floorsAscended": 0,
+        "maxAvgHeartRate": 94,
+        "minAvgHeartRate": 94,
         "moderateIntensityMinutes": 0,
         "vigorousIntensityMinutes": 0,
-        "totalKilocalories": 697
+        "activeKilocalories": 3,
+        "totalKilocalories": 892
       },
       "sleep": {
         "dailySleepDTO": {
