@@ -1,4 +1,4 @@
-_Updated: Saturday, 12 Dec 2026 at 01:08 AM SGT_
+_Updated: Saturday, 12 Dec 2026 at 11:33 AM SGT_
 
 **68 days to the IPPT cutoff: Gold is still to be earned, and sit-ups (20) and an untested 2.4km are the gaps to close.**
 
