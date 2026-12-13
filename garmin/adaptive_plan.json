@@ -1,51 +1,37 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "days": {
-  "2026-12-13": [
-   {
-    "id": "rest",
-    "label": "Rest day",
-    "detail": "Full recovery; resting HR elevated",
-    "done": false
-   },
-   {
-    "id": "mobility",
-    "label": "Mobility 10 min",
-    "detail": "Hips, ankles, thoracic spine, wrists",
-    "done": false
-   }
-  ],
   "2026-12-14": [
    {
     "id": "upper_gym",
     "label": "Gym: upper body",
-    "detail": "Push, pull, 3 sets moderate load, protein-forward",
+    "detail": "Push, pull, 3 sets moderate load, 2 reps in reserve",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "5-6 sets of 10-12 spread through the day, never to failure",
+    "detail": "5 sets of 10 spread through the day, never to failure",
     "done": false
    },
    {
     "id": "situp_vol",
     "label": "Sit-up volume",
-    "detail": "5x12, stop 2 reps short of failure",
+    "detail": "4x10 perfect form, stop 2 reps short",
     "done": false
    }
   ],
   "2026-12-15": [
    {
     "id": "easy_run",
-    "label": "Easy run 4 km",
-    "detail": "HR <=135, Maffetone cap",
+    "label": "Easy run 4-5 km",
+    "detail": "HR <=135, cap by HR not pace",
     "done": false
    },
    {
     "id": "core",
     "label": "Core",
-    "detail": "Sit-ups 4x10, planks, side planks, Pallof press",
+    "detail": "Planks, side planks, Pallof press",
     "done": false
    }
   ],
@@ -59,7 +45,7 @@
    {
     "id": "balance",
     "label": "Balance + knee care",
-    "detail": "Light step-downs for medial knee",
+    "detail": "Light step-downs, single-leg balance",
     "done": false
    }
   ],
@@ -67,13 +53,13 @@
    {
     "id": "easy_run",
     "label": "Easy run 3-4 km",
-    "detail": "HR <=135, about 3.5 km",
+    "detail": "HR <=135",
     "done": false
    },
    {
     "id": "ladder",
     "label": "Rep ladders",
-    "detail": "Push-up/sit-up ladders, submaximal, no max test",
+    "detail": "Push-up and sit-up ladders, submaximal",
     "done": false
    }
   ],
@@ -81,13 +67,13 @@
    {
     "id": "full_gym",
     "label": "Gym: full body",
-    "detail": "Compound lifts, moderate load, keep legs light before Saturday",
+    "detail": "Compound lifts, moderate load",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "Submaximal sets through the day",
+    "detail": "5 sets of 10 through the day, never to failure",
     "done": false
    }
   ],
@@ -95,7 +81,7 @@
    {
     "id": "long_run",
     "label": "Long run 6-9 km",
-    "detail": "About 6 km, HR <=135",
+    "detail": "6.5 km at HR <=135",
     "done": false
    },
    {
@@ -116,6 +102,20 @@
     "id": "mobility",
     "label": "Mobility 10 min",
     "detail": "Hips, ankles, thoracic spine, wrists",
+    "done": false
+   }
+  ],
+  "2026-12-21": [
+   {
+    "id": "upper_gym",
+    "label": "Gym: upper body",
+    "detail": "Push, pull, 3 sets moderate load",
+    "done": false
+   },
+   {
+    "id": "gtg",
+    "label": "Push-up GTG",
+    "detail": "5-6 sets of 10-12 through the day, never to failure",
     "done": false
    }
   ]
