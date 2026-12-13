@@ -5,7 +5,7 @@
    {
     "id": "rest",
     "label": "Rest day",
-    "detail": "Full recovery",
+    "detail": "Full recovery; resting HR elevated",
     "done": false
    },
    {
@@ -19,33 +19,33 @@
    {
     "id": "upper_gym",
     "label": "Gym: upper body",
-    "detail": "Compound lifts RPE 7, progressive overload",
+    "detail": "Push, pull, 3 sets moderate load, protein-forward",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "5 sets of 10 through the day, never to failure",
+    "detail": "5-6 sets of 10-12 spread through the day, never to failure",
     "done": false
    },
    {
     "id": "situp_vol",
     "label": "Sit-up volume",
-    "detail": "5 x 12, stop 2 reps short of failure",
+    "detail": "5x12, stop 2 reps short of failure",
     "done": false
    }
   ],
   "2026-12-15": [
    {
     "id": "easy_run",
-    "label": "Easy run 4-5 km",
-    "detail": "4 km, HR <=135",
+    "label": "Easy run 4 km",
+    "detail": "HR <=135, Maffetone cap",
     "done": false
    },
    {
     "id": "core",
     "label": "Core",
-    "detail": "Planks, side planks, Pallof press",
+    "detail": "Sit-ups 4x10, planks, side planks, Pallof press",
     "done": false
    }
   ],
@@ -53,13 +53,13 @@
    {
     "id": "legs_gym",
     "label": "Gym: legs + glutes",
-    "detail": "Squat 3x8, split squat 2x8/leg, hip thrust 3x10, calf raise 2x12",
+    "detail": "Squat pattern, split squats, hip thrusts, 3 sets moderate",
     "done": false
    },
    {
     "id": "balance",
     "label": "Balance + knee care",
-    "detail": "Step-downs 2x10/leg, single-leg stands 2x45s",
+    "detail": "Light step-downs for medial knee",
     "done": false
    }
   ],
@@ -67,13 +67,13 @@
    {
     "id": "easy_run",
     "label": "Easy run 3-4 km",
-    "detail": "3 km, HR <=135",
+    "detail": "HR <=135, about 3.5 km",
     "done": false
    },
    {
     "id": "ladder",
     "label": "Rep ladders",
-    "detail": "Push-up and sit-up ladders, submaximal",
+    "detail": "Push-up/sit-up ladders, submaximal, no max test",
     "done": false
    }
   ],
@@ -81,13 +81,13 @@
    {
     "id": "full_gym",
     "label": "Gym: full body",
-    "detail": "Compound lifts RPE 6, keep legs light before long run",
+    "detail": "Compound lifts, moderate load, keep legs light before Saturday",
     "done": false
    },
    {
     "id": "gtg",
     "label": "Push-up GTG",
-    "detail": "5 sets of 12 through the day, never to failure",
+    "detail": "Submaximal sets through the day",
     "done": false
    }
   ],
@@ -95,7 +95,7 @@
    {
     "id": "long_run",
     "label": "Long run 6-9 km",
-    "detail": "6 km easy, HR <=135",
+    "detail": "About 6 km, HR <=135",
     "done": false
    },
    {
