@@ -1,7 +1,7 @@
 # Garmin AI Coach — Project Reference
 
 ## Current goals (Dec 2026, overrides older sections below)
-IPPT Gold by 18 Feb 2027, then BYD full marathon sub 4:00 (date est. 5 Dec 2027, unannounced). Phases, away dates: `context.json`. Daily checklist: `plan.json` (one entry per phase name).
+BYD full marathon sub 4:00 only (date est. 5 Dec 2027). IPPT removed 14 Dec 2026. Phases: `context.json`; weekly template: `plan.json`.
 
 ## What this is
 Automated running coach for Reuben (reubenchuahl@gmail.com). Syncs Garmin data, generates a science-backed daily coach note via Claude CLI, pushes workouts to Garmin watch, and publishes a dashboard to GitHub Pages.

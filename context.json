@@ -1,6 +1,6 @@
 {
   "athlete_name": "Reuben",
-  "goal": "1) IPPT GOLD before flying to Japan on 19 Feb 2027 (latest 18 Feb). 2) BYD Singapore International Marathon 2027, full 42.2km, sub 4:00.",
+  "goal": "BYD Singapore International Marathon 2027, full 42.2km, sub 4:00.",
   "race_date": "2027-12-05",
   "race_name": "BYD Singapore International Marathon (date estimated)",
   "target_time": "Sub 4:00 (5:41/km)",
@@ -17,46 +17,17 @@
     "VO2max ~55.8 (top 5% for age/gender) and resting HR ~47: aerobic engine is strong, so the 2.4km run is expected to be his best IPPT station. Push-ups and sit-ups (muscular endurance) are the likely limiters — but this is UNTESTED, confirm with the baseline test."
   ],
   "key_context": [
-    "PIVOT (Dec 2026): after IPPT, the main goal is the BYD full marathon, sub 4:00. Ignore the old Sep 2026 half-marathon and Norway.",
-    "Until 18 Feb IPPT is the priority; running is 2.4km work plus a gentle aerobic base. Marathon prep STARTED 7 Dec 2026: 3 runs a week incl. a long run, built gradually.",
-    "IPPT = 3 stations: 1-min push-ups, 1-min sit-ups, 2.4km run. Gold = 85+ total points (Silver 75-84, Pass 51-74), and each station must score at least 1 point. 18 Feb is a DEADLINE (he flies 19 Feb), not a fixed test day: he can take the official IPPT any day before it, so aim to bank Gold early and keep up to 18 Feb as a retake buffer. Age group at the TEST DATE determines the scoring table — he turns 28-30 on 19 Feb, so testing BEFORE his birthday may put him in the younger (harder) age band; flag this when scheduling the attempt. Use the official IPPT scoring table for the right age band; never guess point values — if unsure, say so.",
-    "Training-load logic: push-up/sit-up volume is the main driver of IPPT scores — use greasing-the-groove (frequent submaximal sets through the day), density/ladder sessions, and weekly max-rep re-tests. Running: 2.4km-specific work (400m/800m repeats at goal pace, one tempo, easy aerobic runs HR <=135). Keep ~2 hard sessions per week max and never 2 hard days back-to-back.",
+    "Only goal: BYD full marathon, sub 4:00. IPPT was dropped from this coach on 14 Dec 2026; do not mention it.",
     "Gym: Snap Fitness Buangkok (across the road) — available for squats, leg press, core, cable work.",
-    "Daily habits: stairs up on return home; push-ups + sit-ups morning routine (now treated as training — count volume).",
-    "Shoe rotation: ASICS GEL-KAYANO 31 for easy runs; DYNAFISH XIAONIAN (lightweight) for intervals/time trial/2.4km tests. Xiaonian is already broken in.",
-    "Watch: Garmin logs strength_training / hiit / cardio activities — use them (reps/duration/load) for strength-session tracking. IGNORE walking activities (company project, not training).",
-    "Snowboarding is now low priority: no dedicated snowboard prep. Running comes first alongside IPPT."
+    "Shoe rotation: ASICS GEL-KAYANO 31 for easy runs; DYNAFISH XIAONIAN (lightweight) for intervals/time trial and time trials. Xiaonian is already broken in.",
+    "Watch: Garmin logs strength_training / hiit / cardio activities — use them (reps/duration/load) for strength-session tracking. IGNORE walking activities (company project, not training)."
   ],
   "training_phases": [
     {
-      "name": "Baseline Test",
+      "name": "Early Base",
       "start": "2026-11-16",
-      "end": "2026-11-22",
-      "focus": "Max push-ups, max sit-ups, all-out 2.4km; easy movement otherwise"
-    },
-    {
-      "name": "Base Build",
-      "start": "2026-11-23",
-      "end": "2026-12-20",
-      "focus": "Push/sit-up volume + 3 runs a week (start ~13 km, up ~10% a week); long run 6 to 9 km"
-    },
-    {
-      "name": "Strength-Endurance",
-      "start": "2026-12-21",
-      "end": "2027-01-24",
-      "focus": "Rep ladders, 400m repeats, long run 8 to 12 km"
-    },
-    {
-      "name": "IPPT Peak",
-      "start": "2027-01-25",
-      "end": "2027-02-07",
-      "focus": "Mock IPPT weekly, 2.4km pace work, keep 3 runs; official attempt from ~25 Jan"
-    },
-    {
-      "name": "Taper + Trip Prep",
-      "start": "2027-02-08",
       "end": "2027-02-18",
-      "focus": "Official IPPT by 18 Feb at the latest; no heavy legs in the 5 days before"
+      "focus": "3 runs + 2 gym a week; up ~10% a week; long run 6 to 12 km"
     },
     {
       "name": "Japan Trip",
@@ -119,28 +90,11 @@
       "focus": "BYD Marathon (date to be confirmed)"
     }
   ],
-  "ippt": {
-    "target": "Gold (85+ pts)",
-    "stations": [
-      "pushups_1min",
-      "situps_1min",
-      "run_2400m"
-    ],
-    "log_file": "ippt_log.json",
-    "working_targets_UNVERIFIED": {
-      "note": "Rough placeholders until confirmed against the official age-band table. Do NOT present as official scoring.",
-      "pushups_1min": "45+",
-      "situps_1min": "50+",
-      "run_2400m": "<= 10:30"
-    },
-    "official_attempt_window": "25 Jan - 12 Feb 2027 (earlier if mocks are consistently Gold with margin); keep 19 Feb as the fallback for a retake"
-  },
   "hr_zones": {
     "easy_max": 135,
     "tempo_range": "155–165",
     "notes": "Singapore heat — expect 5–8 bpm higher than cool-weather equivalent"
   },
-  "ippt_deadline": "2027-02-18",
   "gym": {
     "name": "Snap Fitness Buangkok (across the road)",
     "equipment": {
@@ -187,7 +141,7 @@
     "rules": [
       "NEVER prescribe a calorie deficit or fat-loss diet. BMI 18.9 is near underweight.",
       "Eat at least maintenance, small surplus (+200-300 kcal) on lifting/hard days; protein ~90-110g/day (1.6-2g/kg).",
-      "2-3 gym lifting sessions/week, compound lifts + progressive overload, fits IPPT (push-ups/sit-ups) and snowboard legs.",
+      "2-3 gym lifting sessions/week, compound lifts + progressive overload, fits marathon strength.",
       "If he says he 'feels fat', respond with the data kindly; do not reinforce restriction."
     ]
   },

@@ -305,7 +305,7 @@ def get_coaching(data, context):
     for i in range(3):
         lines.append(day_plan(i))
     lines.append("")
-    lines.append(f"*{days_to_race} days to IPPT deadline · Phase: {phase_name}*")
+    lines.append(f"*{days_to_race} days to race · Phase: {phase_name}*")
 
     return "\n".join(lines)
 
@@ -703,7 +703,6 @@ tr:last-child td{{border-bottom:none}}
   <div class="sub">{context.get('race_name','Race')} · {context.get('target_time','')}</div>
   <div class="pills">
     <span class="pill pill-blue">🏃 {days_to_race} days to BYD Marathon (est. 5 Dec 2027)</span>
-    <span class="pill pill-green">{('🥇 ' + str((today.fromisoformat(context['ippt_deadline']) - today).days) + ' days to IPPT cutoff (18 Feb)') if today.isoformat() <= context.get('ippt_deadline', '') else '🥇 IPPT window closed'}</span>
     <span class="pill pill-green">Synced {datetime.now(timezone(timedelta(hours=8))).strftime('%d %b %Y %I:%M %p')} SGT</span>
   </div>
 </div>
@@ -728,7 +727,6 @@ tr:last-child td{{border-bottom:none}}
     <div class="card"><div class="lbl">Distance</div><div class="val">{distance_str}</div><div class="sub2">km run today</div></div>
     <div class="card"><div class="lbl">Floors</div><div class="val">{floors_str}</div><div class="sub2">ascended</div></div>
     <div class="card"><div class="lbl">Training Load</div><div class="val" style="font-size:1.1rem;color:{acwr_color}">{acwr_s}</div><div class="sub2">ACWR · {acwr_status}</div></div>
-    <div class="card"><div class="lbl">IPPT Latest</div><div class="val" style="font-size:1.1rem;color:#f59e0b">{ippt_card_val}</div><div class="sub2">{ippt_card_sub}</div></div>
     <div class="card"><div class="lbl">VO2 Max</div><div class="val">{vo2_s}</div><div class="sub2">ml/kg/min</div></div>
     <div class="card"><div class="lbl">Heat Adapt</div><div class="val">{heat_s}</div><div class="sub2">acclimatised</div></div>
     <div class="card"><div class="lbl">Status</div><div class="val" style="font-size:0.85rem;padding-top:4px">{training_status}</div><div class="sub2">Garmin</div></div>
@@ -755,7 +753,6 @@ tr:last-child td{{border-bottom:none}}
 <div class="box"><h3>Stress (avg)</h3><canvas id="stress" height="75"></canvas></div>
 <div class="box"><h3>Sleep (hours)</h3><canvas id="sleep" height="75"></canvas></div>
 <div class="box"><h3>HRV (overnight avg)</h3><canvas id="hrv" height="75"></canvas></div>
-<div class="box"><h3>IPPT Progress (push-ups &amp; sit-ups: left · 2.4km min: right)</h3><canvas id="hmpred" height="75"></canvas></div>
 <div class="box"><h3>Monthly Running Mileage (km)</h3><canvas id="mileage" height="75"></canvas></div>
 
 <div class="sec">Recent Activities</div>
@@ -818,15 +815,6 @@ CHART_JS_PLACEHOLDER
         '"type":"line","data":{"labels":LB,"datasets":['
         '{"label":"HRV","data":' + chart_hrv + ',"borderColor":"#14b8a6","backgroundColor":"rgba(20,184,166,.1)","fill":true,"tension":.35,"pointRadius":3}'
         ']},"options":opt()});\n'
-        "new Chart(document.getElementById('hmpred'),{"
-        '"type":"line","data":{"labels":' + chart_ippt_labels + ',"datasets":['
-        '{"label":"Push-ups","data":' + chart_ippt_pu + ',"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","tension":.3,"pointRadius":4,"yAxisID":"y"},'
-        '{"label":"Sit-ups","data":' + chart_ippt_su + ',"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","tension":.3,"pointRadius":4,"yAxisID":"y"},'
-        '{"label":"2.4km (min)","data":' + chart_ippt_run + ',"borderColor":"#f59e0b","borderDash":[5,3],"tension":.3,"pointRadius":4,"yAxisID":"y1"}'
-        ']},"options":{"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},'
-        '"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},'
-        '"y":{"position":"left","ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"beginAtZero":true},'
-        '"y1":{"position":"right","reverse":true,"ticks":{"color":"#f59e0b","font":{"size":10}},"grid":{"drawOnChartArea":false}}}}});\n'
         "new Chart(document.getElementById('mileage'),{"
         '"type":"bar","data":{"labels":' + chart_mile_labels + ',"datasets":['
         '{"label":"km","data":' + chart_mile_values + ',"backgroundColor":"rgba(59,130,246,.6)","borderColor":"#3b82f6","borderWidth":1,"borderRadius":4}'
