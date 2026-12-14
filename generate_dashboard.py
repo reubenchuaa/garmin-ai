@@ -351,6 +351,9 @@ def marathon_estimate_html(data, context):
             + "<script>new Chart(document.getElementById('fmpred'),{type:'line',data:{labels:" + lab + ",datasets:[" + sets + "]},options:{plugins:{legend:{labels:{color:'#94a3b8'}},tooltip:{callbacks:{label:function(c){var v=Math.round(c.parsed.y);return c.dataset.label+': '+Math.floor(v/60)+':'+('0'+v%60).slice(-2);}}}},scales:{x:{ticks:{color:'#64748b',maxTicksLimit:8}},y:{ticks:{color:'#64748b',callback:function(v){v=Math.round(v);return Math.floor(v/60)+':'+('0'+v%60).slice(-2);}}}}}});</script>")
 
 
+NEXT7 = '<div class="sec">Next 7 Days</div>'
+
+
 def generate_html(data, context, coaching_text):
     today = date.today()
     race_date = date.fromisoformat(context.get("race_date", "2027-02-19"))
@@ -733,12 +736,13 @@ tr:last-child td{{border-bottom:none}}
   </div>
 </div>
 
-{plan_html}
-{marathon_estimate_html(data, context)}
+{plan_html.partition(NEXT7)[0]}
 <div class="sec">Daily Coach</div>
 <div class="coach-card">
   {coach_html}
 </div>
+{''.join(plan_html.partition(NEXT7)[1:])}
+{marathon_estimate_html(data, context)}
 
 <div class="sec">Latest Run Review</div>
 {run_review_html if run_review_html else '<div class="box" style="color:#475569;font-size:0.85rem">No recent run data yet.</div>'}
