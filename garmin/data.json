@@ -46291,6 +46291,396 @@
       "autoCalcCalories": false,
       "elevationCorrected": false,
       "atpActivity": false
+    },
+    {
+      "activityId": 25403363192,
+      "activityName": "Singapore Walking",
+      "startTimeLocal": "2026-12-15 20:42:51",
+      "startTimeGMT": "2026-12-15 12:42:51",
+      "activityType": {
+        "typeId": 9,
+        "typeKey": "walking",
+        "parentTypeId": 17,
+        "isHidden": false,
+        "usesConnectedGps": true,
+        "restricted": false,
+        "trimmable": true
+      },
+      "eventType": {
+        "typeId": 9,
+        "typeKey": "uncategorized",
+        "sortOrder": 10
+      },
+      "isFavorite": false,
+      "isPR": false,
+      "isAutoCalcCalories": false,
+      "isParent": false,
+      "distance": 5558.56982421875,
+      "duration": 4362.0341796875,
+      "elapsedDuration": 4489.85595703125,
+      "movingDuration": 4064.0,
+      "elevationGain": 19.0,
+      "elevationLoss": 27.0,
+      "averageSpeed": 1.27400004863739,
+      "maxSpeed": 2.322999954223633,
+      "startLatitude": 1.3500660192221403,
+      "startLongitude": 103.87371992692351,
+      "hasPolyline": true,
+      "hasImages": false,
+      "ownerId": 9515677,
+      "ownerDisplayName": "ReubenChua",
+      "ownerFullName": "Reuben",
+      "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prth.png",
+      "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prfr.png",
+      "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prof.png",
+      "calories": 287.0,
+      "bmrCalories": 90.0,
+      "averageHR": 100.0,
+      "maxHR": 130.0,
+      "averageRunningCadenceInStepsPerMinute": 91.875,
+      "maxRunningCadenceInStepsPerMinute": 250.0,
+      "steps": 8100,
+      "userRoles": [
+        "SCOPE_ATP_READ",
+        "SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+        "SCOPE_GCX_KID_WRITE",
+        "SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+        "SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+        "SCOPE_COMMUNITY_COURSE_WRITE",
+        "SCOPE_GCX_KID_ADMIN_READ",
+        "SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+        "SCOPE_ACTIVITY_DETECTION_READ",
+        "SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+        "SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+        "SCOPE_CONNECT_READ",
+        "SCOPE_GCX_PET_READ",
+        "SCOPE_GOLF_API_READ",
+        "SCOPE_GCX_PET_WRITE",
+        "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+        "SCOPE_DIVE_API_WRITE",
+        "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
+        "SCOPE_DIVE_API_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_READ",
+        "SCOPE_CONNECT_WRITE",
+        "SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+        "SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+        "SCOPE_MESSAGE_GENERATION_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+        "SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+        "SCOPE_GCX_PET_ADMIN_READ",
+        "SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+        "SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+        "SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+        "SCOPE_ATP_WRITE",
+        "SCOPE_GCX_KID_READ",
+        "ROLE_CONNECTUSER",
+        "ROLE_FITNESS_USER",
+        "ROLE_WELLNESS_USER",
+        "ROLE_OUTDOOR_USER",
+        "ROLE_CONNECT_2_USER",
+        "ROLE_GARMIN_USER",
+        "ROLE_GCM_USER",
+        "ROLE_GCW_USER"
+      ],
+      "privacy": {
+        "typeId": 2,
+        "typeKey": "private"
+      },
+      "userPro": false,
+      "hasVideo": false,
+      "isPurposeful": false,
+      "timeZoneId": 135,
+      "beginTimestamp": 1797338571000,
+      "sportTypeId": 11,
+      "aerobicTrainingEffect": 1.399999976158142,
+      "anaerobicTrainingEffect": 0.0,
+      "avgStrideLength": 83.49960016102608,
+      "vO2MaxValue": 55.0,
+      "deviceId": 3436655159,
+      "minElevation": 9.399999618530273,
+      "maxElevation": 47.79999923706055,
+      "avgElevation": 15.605731321988111,
+      "maxDoubleCadence": 250.0,
+      "isElevationCorrected": false,
+      "isDecoDive": false,
+      "summarizedDiveInfo": {
+        "summarizedDiveGases": []
+      },
+      "maxVerticalSpeed": 1.2000007629394531,
+      "manufacturer": "GARMIN",
+      "locationName": "Singapore",
+      "lapCount": 6,
+      "endLatitude": 1.384342135861516,
+      "endLongitude": 103.89329737052321,
+      "isAtpActivity": false,
+      "waterEstimated": 766.0,
+      "trainingEffectLabel": "RECOVERY",
+      "activityTrainingLoad": 14.172760009765625,
+      "minActivityLapDuration": 432.5050048828125,
+      "aerobicTrainingEffectMessage": "RECOVERY_5",
+      "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+      "splitSummaries": [],
+      "hasSplits": false,
+      "hasIntensityIntervals": false,
+      "isManualActivity": false,
+      "moderateIntensityMinutes": 11,
+      "vigorousIntensityMinutes": 1,
+      "differenceBodyBattery": -2,
+      "hasHeatMap": false,
+      "hrTimeInZone_1": 3823.984,
+      "hrTimeInZone_2": 177.0,
+      "hrTimeInZone_3": 0.0,
+      "hrTimeInZone_4": 0.0,
+      "hrTimeInZone_5": 0.0,
+      "endTimeGMT": "2026-12-15 13:57:40",
+      "qualifyingDive": false,
+      "activityUUID": "8f8eaae0-9e80-4686-a7c6-43dd028e5fce",
+      "pr": false,
+      "favorite": false,
+      "purposeful": false,
+      "parent": false,
+      "decoDive": false,
+      "manualActivity": false,
+      "autoCalcCalories": false,
+      "elevationCorrected": false,
+      "atpActivity": false
+    },
+    {
+      "activityId": 25402606085,
+      "activityName": "Singapore Running",
+      "startTimeLocal": "2026-12-15 19:43:36",
+      "startTimeGMT": "2026-12-15 11:43:36",
+      "activityType": {
+        "typeId": 1,
+        "typeKey": "running",
+        "parentTypeId": 17,
+        "isHidden": false,
+        "usesConnectedGps": true,
+        "restricted": false,
+        "trimmable": true
+      },
+      "eventType": {
+        "typeId": 9,
+        "typeKey": "uncategorized",
+        "sortOrder": 10
+      },
+      "isFavorite": false,
+      "isPR": false,
+      "isAutoCalcCalories": false,
+      "isParent": false,
+      "distance": 5519.85986328125,
+      "duration": 1888.3170166015625,
+      "elapsedDuration": 2477.97607421875,
+      "movingDuration": 1864.0,
+      "elevationGain": 24.0,
+      "elevationLoss": 14.0,
+      "averageSpeed": 2.9230000972747803,
+      "maxSpeed": 3.99399995803833,
+      "startLatitude": 1.3843556307256222,
+      "startLongitude": 103.89336719177663,
+      "hasPolyline": true,
+      "hasImages": false,
+      "ownerId": 9515677,
+      "ownerDisplayName": "ReubenChua",
+      "ownerFullName": "Reuben",
+      "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prth.png",
+      "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prfr.png",
+      "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/a7af1051-adf2-4622-9295-1ea154f44920-prof.png",
+      "calories": 306.0,
+      "bmrCalories": 39.0,
+      "averageHR": 140.0,
+      "maxHR": 167.0,
+      "averageRunningCadenceInStepsPerMinute": 171.859375,
+      "maxRunningCadenceInStepsPerMinute": 192.0,
+      "steps": 5490,
+      "userRoles": [
+        "SCOPE_ATP_READ",
+        "SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+        "SCOPE_GCX_KID_WRITE",
+        "SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+        "SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+        "SCOPE_COMMUNITY_COURSE_WRITE",
+        "SCOPE_GCX_KID_ADMIN_READ",
+        "SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+        "SCOPE_ACTIVITY_DETECTION_READ",
+        "SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+        "SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+        "SCOPE_CONNECT_READ",
+        "SCOPE_GCX_PET_READ",
+        "SCOPE_GOLF_API_READ",
+        "SCOPE_GCX_PET_WRITE",
+        "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+        "SCOPE_DIVE_API_WRITE",
+        "SCOPE_DI_OAUTH_2_DEVICE_WRITE",
+        "SCOPE_DIVE_API_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_READ",
+        "SCOPE_CONNECT_WRITE",
+        "SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+        "SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+        "SCOPE_MESSAGE_GENERATION_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+        "SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+        "SCOPE_GCX_PET_ADMIN_READ",
+        "SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+        "SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+        "SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+        "SCOPE_ATP_WRITE",
+        "SCOPE_GCX_KID_READ",
+        "ROLE_CONNECTUSER",
+        "ROLE_FITNESS_USER",
+        "ROLE_WELLNESS_USER",
+        "ROLE_OUTDOOR_USER",
+        "ROLE_CONNECT_2_USER",
+        "ROLE_GARMIN_USER",
+        "ROLE_GCM_USER",
+        "ROLE_GCW_USER"
+      ],
+      "privacy": {
+        "typeId": 2,
+        "typeKey": "private"
+      },
+      "userPro": false,
+      "hasVideo": false,
+      "isPurposeful": false,
+      "timeZoneId": 135,
+      "beginTimestamp": 1797335016000,
+      "sportTypeId": 1,
+      "avgPower": 223.0,
+      "maxPower": 325.0,
+      "aerobicTrainingEffect": 3.299999952316284,
+      "anaerobicTrainingEffect": 0.20000000298023224,
+      "normPower": 223.0,
+      "avgVerticalOscillation": 8.490000152587891,
+      "avgGroundContactTime": 250.8000030517578,
+      "avgStrideLength": 99.10999755859376,
+      "vO2MaxValue": 56.0,
+      "avgVerticalRatio": 8.59000015258789,
+      "deviceId": 3436655159,
+      "minElevation": 9.399999618530273,
+      "maxElevation": 27.399999618530273,
+      "avgElevation": 15.593114447290615,
+      "maxDoubleCadence": 192.0,
+      "isElevationCorrected": false,
+      "isDecoDive": false,
+      "summarizedDiveInfo": {
+        "summarizedDiveGases": []
+      },
+      "maxVerticalSpeed": 0.39999961853027344,
+      "manufacturer": "GARMIN",
+      "locationName": "Singapore",
+      "lapCount": 6,
+      "endLatitude": 1.3506133574992418,
+      "endLongitude": 103.8730901107192,
+      "isAtpActivity": false,
+      "waterEstimated": 524.0,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 91.64151000976562,
+      "minActivityLapDuration": 159.156005859375,
+      "aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+      "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+      "splitSummaries": [
+        {
+          "noOfSplits": 17,
+          "totalAscent": 0.0,
+          "duration": 25.9689998626709,
+          "splitType": "RWD_STAND",
+          "maxElevationGain": 0.0,
+          "averageElevationGain": 0.0,
+          "maxDistance": 8,
+          "maxDistanceWithPrecision": 8.600000381469727,
+          "distance": 53.150001525878906,
+          "averageSpeed": 2.046999931335449,
+          "maxSpeed": 0.0,
+          "elevationLoss": 0.0,
+          "avgStepFrequency": 0.0
+        },
+        {
+          "noOfSplits": 1,
+          "totalAscent": 24.0,
+          "duration": 1888.3170166015625,
+          "splitType": "INTERVAL_ACTIVE",
+          "maxElevationGain": 24.0,
+          "averageElevationGain": 24.0,
+          "maxDistance": 5519,
+          "maxDistanceWithPrecision": 5519.85986328125,
+          "distance": 5519.85986328125,
+          "averageSpeed": 2.9230000972747803,
+          "maxSpeed": 3.99399995803833,
+          "elevationLoss": 14.0,
+          "avgStepFrequency": 171.84375,
+          "avgStepLength": 0.9910999755859377,
+          "verticalRatio": 8.59000015258789,
+          "verticalOscillation": 8.490000152587891,
+          "avgGroundContactTime": 250.8000030517578
+        },
+        {
+          "noOfSplits": 11,
+          "totalAscent": 24.0,
+          "duration": 1854.9239501953125,
+          "splitType": "RWD_RUN",
+          "maxElevationGain": 16.0,
+          "averageElevationGain": 2.0,
+          "maxDistance": 1461,
+          "maxDistanceWithPrecision": 1461.81005859375,
+          "distance": 5446.6298828125,
+          "averageSpeed": 2.936000108718872,
+          "maxSpeed": 3.99399995803833,
+          "elevationLoss": 14.0,
+          "avgStepFrequency": 175.171875,
+          "avgStepLength": 0.9910999755859377,
+          "verticalRatio": 8.59000015258789,
+          "verticalOscillation": 8.490000152587891,
+          "avgGroundContactTime": 250.8000030517578
+        },
+        {
+          "noOfSplits": 11,
+          "totalAscent": 0.0,
+          "duration": 7.409999847412109,
+          "splitType": "RWD_WALK",
+          "maxElevationGain": 0.0,
+          "averageElevationGain": 0.0,
+          "maxDistance": 6,
+          "maxDistanceWithPrecision": 6.25,
+          "distance": 20.079999923706055,
+          "averageSpeed": 2.7100000381469727,
+          "maxSpeed": 2.1459999084472656,
+          "elevationLoss": 0.0,
+          "avgStepFrequency": 0.0
+        }
+      ],
+      "hasSplits": true,
+      "hasIntensityIntervals": false,
+      "isManualActivity": false,
+      "moderateIntensityMinutes": 1,
+      "vigorousIntensityMinutes": 37,
+      "avgGradeAdjustedSpeed": 2.8989999294281,
+      "differenceBodyBattery": -8,
+      "hasHeatMap": false,
+      "fastestSplit_1000": 353.4590148925781,
+      "fastestSplit_1609": 616.468994140625,
+      "fastestSplit_5000": 2169.5439453125,
+      "hrTimeInZone_1": 32.17,
+      "hrTimeInZone_2": 312.509,
+      "hrTimeInZone_3": 1246.88,
+      "hrTimeInZone_4": 285.991,
+      "hrTimeInZone_5": 0.0,
+      "powerTimeInZone_1": 1370.214,
+      "powerTimeInZone_2": 379.677,
+      "powerTimeInZone_3": 53.993,
+      "powerTimeInZone_4": 11.0,
+      "powerTimeInZone_5": 0.0,
+      "endTimeGMT": "2026-12-15 12:24:53",
+      "qualifyingDive": false,
+      "activityUUID": "ae614b5c-80e3-4fa5-9f27-d1e65685096d",
+      "pr": false,
+      "favorite": false,
+      "purposeful": false,
+      "parent": false,
+      "decoDive": false,
+      "manualActivity": false,
+      "autoCalcCalories": false,
+      "elevationCorrected": false,
+      "atpActivity": false
     }
   ],
   "wellness": [
@@ -701431,20 +701821,112 @@
     {
       "date": "2026-12-13",
       "wellness": {
+        "userProfileId": 9515677,
+        "totalKilocalories": 2242.0,
+        "activeKilocalories": 454.0,
+        "bmrKilocalories": 1788.0,
+        "wellnessKilocalories": 2242.0,
+        "burnedKilocalories": null,
+        "consumedKilocalories": null,
+        "remainingKilocalories": null,
         "totalSteps": 20643,
+        "netCalorieGoal": null,
         "totalDistanceMeters": 15872,
-        "averageStressLevel": 26,
-        "maxStressLevel": 99,
-        "bodyBatteryHighestValue": 93,
-        "bodyBatteryLowestValue": 38,
-        "floorsAscended": 26,
-        "restingHeartRate": 60,
-        "maxAvgHeartRate": 125,
-        "minAvgHeartRate": 52,
+        "wellnessDistanceMeters": 15872,
+        "wellnessActiveKilocalories": 454.0,
+        "netRemainingKilocalories": 454.0,
+        "userDailySummaryId": 9515677,
+        "calendarDate": "2026-12-13",
+        "rule": {
+          "typeId": 2,
+          "typeKey": "private"
+        },
+        "uuid": "f1d07f705cba45b5bfdeba55355b984c",
+        "dailyStepGoal": 9570,
+        "wellnessStartTimeGmt": "2026-12-12T16:00:00.0",
+        "wellnessStartTimeLocal": "2026-12-13T00:00:00.0",
+        "wellnessEndTimeGmt": "2026-12-13T16:00:00.0",
+        "wellnessEndTimeLocal": "2026-12-14T00:00:00.0",
+        "durationInMilliseconds": 86400000,
+        "wellnessDescription": null,
+        "highlyActiveSeconds": 2231,
+        "activeSeconds": 8094,
+        "sedentarySeconds": 76075,
+        "sleepingSeconds": 0,
+        "includesWellnessData": true,
+        "includesActivityData": false,
+        "includesCalorieConsumedData": false,
+        "privacyProtected": false,
         "moderateIntensityMinutes": 2,
         "vigorousIntensityMinutes": 1,
-        "activeKilocalories": 454,
-        "totalKilocalories": 2242
+        "floorsAscendedInMeters": 86.335,
+        "floorsDescendedInMeters": 27.51,
+        "floorsAscended": 28.32513,
+        "floorsDescended": 9.02559,
+        "intensityMinutesGoal": 150,
+        "userFloorsAscendedGoal": 10,
+        "minHeartRate": 52,
+        "maxHeartRate": 125,
+        "restingHeartRate": 60,
+        "lastSevenDaysAvgRestingHeartRate": 65,
+        "source": "GARMIN",
+        "averageStressLevel": 26,
+        "maxStressLevel": 99,
+        "stressDuration": 7260,
+        "restStressDuration": 11580,
+        "activityStressDuration": 14400,
+        "uncategorizedStressDuration": 53040,
+        "totalStressDuration": 86280,
+        "lowStressDuration": 5700,
+        "mediumStressDuration": 1260,
+        "highStressDuration": 300,
+        "stressPercentage": 8.41,
+        "restStressPercentage": 13.42,
+        "activityStressPercentage": 16.69,
+        "uncategorizedStressPercentage": 61.47,
+        "lowStressPercentage": 6.61,
+        "mediumStressPercentage": 1.46,
+        "highStressPercentage": 0.35,
+        "stressQualifier": "CALM_AWAKE",
+        "measurableAwakeDuration": 33240,
+        "measurableAsleepDuration": 0,
+        "lastSyncTimestampGMT": null,
+        "minAvgHeartRate": 52,
+        "maxAvgHeartRate": 125,
+        "bodyBatteryChargedValue": 2,
+        "bodyBatteryDrainedValue": 57,
+        "bodyBatteryHighestValue": 93,
+        "bodyBatteryLowestValue": 38,
+        "bodyBatteryMostRecentValue": 38,
+        "bodyBatteryDuringSleep": null,
+        "bodyBatteryAtWakeTime": null,
+        "bodyBatteryVersion": 3.0,
+        "abnormalHeartRateAlertsCount": null,
+        "averageSpo2": null,
+        "lowestSpo2": null,
+        "latestSpo2": null,
+        "latestSpo2ReadingTimeGmt": null,
+        "latestSpo2ReadingTimeLocal": null,
+        "averageMonitoringEnvironmentAltitude": 43.0,
+        "restingCaloriesFromActivity": null,
+        "bodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-13T14:30:32",
+          "bodyBatteryLevel": "HIGH",
+          "feedbackShortType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_ACTIVE_AND_EXERCISE",
+          "feedbackLongType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_ACTIVE_AND_EXERCISE"
+        },
+        "endOfDayBodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-12T18:00:13",
+          "bodyBatteryLevel": "HIGH",
+          "feedbackShortType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_INACTIVE",
+          "feedbackLongType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_INACTIVE"
+        },
+        "avgWakingRespirationValue": 14.0,
+        "highestRespirationValue": 20.0,
+        "lowestRespirationValue": 8.0,
+        "latestRespirationValue": 11.0,
+        "latestRespirationTimeGMT": "2026-12-13T12:44:00.0",
+        "respirationAlgorithmVersion": 200
       },
       "sleep": {
         "dailySleepDTO": {
@@ -701543,20 +702025,128 @@
     {
       "date": "2026-12-14",
       "wellness": {
+        "userProfileId": 9515677,
+        "totalKilocalories": 2339.0,
+        "activeKilocalories": 551.0,
+        "bmrKilocalories": 1788.0,
+        "wellnessKilocalories": 2339.0,
+        "burnedKilocalories": null,
+        "consumedKilocalories": null,
+        "remainingKilocalories": null,
         "totalSteps": 16982,
+        "netCalorieGoal": null,
         "totalDistanceMeters": 14693,
-        "averageStressLevel": 35,
-        "maxStressLevel": 96,
-        "bodyBatteryHighestValue": 93,
-        "bodyBatteryLowestValue": 37,
-        "floorsAscended": 11,
-        "restingHeartRate": 62,
-        "maxAvgHeartRate": 142,
-        "minAvgHeartRate": 55,
+        "wellnessDistanceMeters": 14693,
+        "wellnessActiveKilocalories": 551.0,
+        "netRemainingKilocalories": 551.0,
+        "userDailySummaryId": 9515677,
+        "calendarDate": "2026-12-14",
+        "rule": {
+          "typeId": 2,
+          "typeKey": "private"
+        },
+        "uuid": "1a592d3dcc4f498e916308652786e83f",
+        "dailyStepGoal": 9570,
+        "wellnessStartTimeGmt": "2026-12-13T16:00:00.0",
+        "wellnessStartTimeLocal": "2026-12-14T00:00:00.0",
+        "wellnessEndTimeGmt": "2026-12-14T16:00:00.0",
+        "wellnessEndTimeLocal": "2026-12-15T00:00:00.0",
+        "durationInMilliseconds": 86400000,
+        "wellnessDescription": null,
+        "highlyActiveSeconds": 4136,
+        "activeSeconds": 3809,
+        "sedentarySeconds": 78455,
+        "sleepingSeconds": 0,
+        "includesWellnessData": true,
+        "includesActivityData": true,
+        "includesCalorieConsumedData": false,
+        "privacyProtected": false,
         "moderateIntensityMinutes": 15,
         "vigorousIntensityMinutes": 35,
-        "activeKilocalories": 551,
-        "totalKilocalories": 2339
+        "floorsAscendedInMeters": 38.808,
+        "floorsDescendedInMeters": 42.433,
+        "floorsAscended": 12.73228,
+        "floorsDescended": 13.92159,
+        "intensityMinutesGoal": 150,
+        "userFloorsAscendedGoal": 10,
+        "minHeartRate": 53,
+        "maxHeartRate": 143,
+        "restingHeartRate": 62,
+        "lastSevenDaysAvgRestingHeartRate": 64,
+        "source": "GARMIN",
+        "averageStressLevel": 35,
+        "maxStressLevel": 96,
+        "stressDuration": 12540,
+        "restStressDuration": 10560,
+        "activityStressDuration": 10500,
+        "uncategorizedStressDuration": 52740,
+        "totalStressDuration": 86340,
+        "lowStressDuration": 7620,
+        "mediumStressDuration": 3480,
+        "highStressDuration": 1440,
+        "stressPercentage": 14.52,
+        "restStressPercentage": 12.23,
+        "activityStressPercentage": 12.16,
+        "uncategorizedStressPercentage": 61.08,
+        "lowStressPercentage": 8.83,
+        "mediumStressPercentage": 4.03,
+        "highStressPercentage": 1.67,
+        "stressQualifier": "CALM_AWAKE",
+        "measurableAwakeDuration": 33600,
+        "measurableAsleepDuration": 0,
+        "lastSyncTimestampGMT": null,
+        "minAvgHeartRate": 55,
+        "maxAvgHeartRate": 142,
+        "bodyBatteryChargedValue": 0,
+        "bodyBatteryDrainedValue": 56,
+        "bodyBatteryHighestValue": 93,
+        "bodyBatteryLowestValue": 37,
+        "bodyBatteryMostRecentValue": 37,
+        "bodyBatteryDuringSleep": null,
+        "bodyBatteryAtWakeTime": null,
+        "bodyBatteryVersion": 3.0,
+        "abnormalHeartRateAlertsCount": null,
+        "averageSpo2": null,
+        "lowestSpo2": null,
+        "latestSpo2": null,
+        "latestSpo2ReadingTimeGmt": null,
+        "latestSpo2ReadingTimeLocal": null,
+        "averageMonitoringEnvironmentAltitude": 42.0,
+        "restingCaloriesFromActivity": 60.0,
+        "bodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-14T14:30:06",
+          "bodyBatteryLevel": "MODERATE",
+          "feedbackShortType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_EXERCISE",
+          "feedbackLongType": "SLEEP_PREPARATION_NOT_STRESS_DATA_AND_EXERCISE"
+        },
+        "endOfDayBodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-13T18:00:33",
+          "bodyBatteryLevel": "HIGH",
+          "feedbackShortType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_ACTIVE_AND_EXERCISE",
+          "feedbackLongType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_ACTIVE_AND_EXERCISE"
+        },
+        "bodyBatteryActivityEventList": [
+          {
+            "eventType": "ACTIVITY",
+            "eventStartTimeGmt": "2026-12-14T09:14:03",
+            "timezoneOffset": 28800000,
+            "durationInMilliseconds": 2880000,
+            "bodyBatteryImpact": -9,
+            "feedbackType": "EXERCISE_TRAINING_EFFECT_2",
+            "shortFeedback": "MAINTAINING_AEROBIC_BASE",
+            "deviceId": 3436655159,
+            "activityName": "Treadmill Running",
+            "activityType": "treadmill_running",
+            "activityId": 25390665182,
+            "eventUpdateTimeGmt": "2026-12-14T10:02:40"
+          }
+        ],
+        "avgWakingRespirationValue": 13.0,
+        "highestRespirationValue": 26.0,
+        "lowestRespirationValue": 6.0,
+        "latestRespirationValue": 11.0,
+        "latestRespirationTimeGMT": "2026-12-14T11:28:00.0",
+        "respirationAlgorithmVersion": 200
       },
       "sleep": {
         "dailySleepDTO": {
@@ -701686,20 +702276,128 @@
     {
       "date": "2026-12-15",
       "wellness": {
-        "totalSteps": 10346,
-        "totalDistanceMeters": 7988,
+        "userProfileId": 9515677,
+        "totalKilocalories": 2340.0,
+        "activeKilocalories": 776.0,
+        "bmrKilocalories": 1564.0,
+        "wellnessKilocalories": 2340.0,
+        "burnedKilocalories": null,
+        "consumedKilocalories": null,
+        "remainingKilocalories": null,
+        "totalSteps": 18948,
+        "netCalorieGoal": null,
+        "totalDistanceMeters": 15960,
+        "wellnessDistanceMeters": 15960,
+        "wellnessActiveKilocalories": 776.0,
+        "netRemainingKilocalories": 776.0,
+        "userDailySummaryId": 9515677,
+        "calendarDate": "2026-12-15",
+        "rule": {
+          "typeId": 2,
+          "typeKey": "private"
+        },
+        "uuid": "2e63e5df4ff74b7dac0d9afebd5563fe",
+        "dailyStepGoal": 9570,
+        "wellnessStartTimeGmt": "2026-12-14T16:00:00.0",
+        "wellnessStartTimeLocal": "2026-12-15T00:00:00.0",
+        "wellnessEndTimeGmt": "2026-12-15T13:00:00.0",
+        "wellnessEndTimeLocal": "2026-12-15T21:00:00.0",
+        "durationInMilliseconds": 75600000,
+        "wellnessDescription": null,
+        "highlyActiveSeconds": 4667,
+        "activeSeconds": 4508,
+        "sedentarySeconds": 66425,
+        "sleepingSeconds": 0,
+        "includesWellnessData": true,
+        "includesActivityData": true,
+        "includesCalorieConsumedData": false,
+        "privacyProtected": false,
+        "moderateIntensityMinutes": 13,
+        "vigorousIntensityMinutes": 54,
+        "floorsAscendedInMeters": 68.954,
+        "floorsDescendedInMeters": 66.161,
+        "floorsAscended": 22.6227,
+        "floorsDescended": 21.70636,
+        "intensityMinutesGoal": 150,
+        "userFloorsAscendedGoal": 10,
+        "minHeartRate": 54,
+        "maxHeartRate": 158,
+        "restingHeartRate": 63,
+        "lastSevenDaysAvgRestingHeartRate": 64,
+        "source": "GARMIN",
         "averageStressLevel": 38,
         "maxStressLevel": 90,
-        "bodyBatteryHighestValue": 90,
-        "bodyBatteryLowestValue": 39,
-        "floorsAscended": 11,
-        "restingHeartRate": 63,
-        "maxAvgHeartRate": 114,
+        "stressDuration": 17100,
+        "restStressDuration": 9000,
+        "activityStressDuration": 13020,
+        "uncategorizedStressDuration": 36120,
+        "totalStressDuration": 75240,
+        "lowStressDuration": 10320,
+        "mediumStressDuration": 5880,
+        "highStressDuration": 900,
+        "stressPercentage": 22.73,
+        "restStressPercentage": 11.96,
+        "activityStressPercentage": 17.3,
+        "uncategorizedStressPercentage": 48.01,
+        "lowStressPercentage": 13.72,
+        "mediumStressPercentage": 7.81,
+        "highStressPercentage": 1.2,
+        "stressQualifier": "BALANCED_AWAKE",
+        "measurableAwakeDuration": 39120,
+        "measurableAsleepDuration": 0,
+        "lastSyncTimestampGMT": "2026-12-15T13:57:53.162",
         "minAvgHeartRate": 56,
-        "moderateIntensityMinutes": 0,
-        "vigorousIntensityMinutes": 0,
-        "activeKilocalories": 233,
-        "totalKilocalories": 1684
+        "maxAvgHeartRate": 155,
+        "bodyBatteryChargedValue": 0,
+        "bodyBatteryDrainedValue": 62,
+        "bodyBatteryHighestValue": 90,
+        "bodyBatteryLowestValue": 28,
+        "bodyBatteryMostRecentValue": 28,
+        "bodyBatteryDuringSleep": null,
+        "bodyBatteryAtWakeTime": null,
+        "bodyBatteryVersion": 3.0,
+        "abnormalHeartRateAlertsCount": null,
+        "averageSpo2": null,
+        "lowestSpo2": null,
+        "latestSpo2": null,
+        "latestSpo2ReadingTimeGmt": null,
+        "latestSpo2ReadingTimeLocal": null,
+        "averageMonitoringEnvironmentAltitude": 34.0,
+        "restingCaloriesFromActivity": 129.0,
+        "bodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-15T12:40:40",
+          "bodyBatteryLevel": "MODERATE",
+          "feedbackShortType": "DAY_BALANCED_AND_INTENSIVE_EXERCISE",
+          "feedbackLongType": "DAY_BALANCED_AND_INTENSIVE_EXERCISE"
+        },
+        "endOfDayBodyBatteryDynamicFeedbackEvent": {
+          "eventTimestampGmt": "2026-12-14T18:00:09",
+          "bodyBatteryLevel": "HIGH",
+          "feedbackShortType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_EXERCISE",
+          "feedbackLongType": "SLEEP_TIME_PASSED_NOT_STRESS_DATA_AND_EXERCISE"
+        },
+        "bodyBatteryActivityEventList": [
+          {
+            "eventType": "ACTIVITY",
+            "eventStartTimeGmt": "2026-12-15T11:43:36",
+            "timezoneOffset": 28800000,
+            "durationInMilliseconds": 2460000,
+            "bodyBatteryImpact": -10,
+            "feedbackType": "EXERCISE_TRAINING_EFFECT_3",
+            "shortFeedback": "IMPROVING_AEROBIC_BASE",
+            "deviceId": 3436655159,
+            "activityName": "Singapore Running",
+            "activityType": "running",
+            "activityId": 25402606085,
+            "eventUpdateTimeGmt": "2026-12-15T12:40:40"
+          }
+        ],
+        "avgWakingRespirationValue": 14.0,
+        "highestRespirationValue": 23.0,
+        "lowestRespirationValue": 7.0,
+        "latestRespirationValue": 11.0,
+        "latestRespirationTimeGMT": "2026-12-15T11:35:00.0",
+        "respirationAlgorithmVersion": 200
       },
       "sleep": {
         "dailySleepDTO": {
@@ -701744,7 +702442,7 @@
             "userProfilePk": 9515677,
             "calendarDate": "2026-12-16",
             "deviceId": 3436655159,
-            "timestampGmt": "2026-12-15T01:34:33",
+            "timestampGmt": "2026-12-15T13:57:47",
             "baseline": 480,
             "actual": 480,
             "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
@@ -701762,6 +702460,99 @@
       },
       "hrv": {},
       "training_readiness": [
+        {
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-15",
+          "timestamp": "2026-12-15T13:57:47.0",
+          "timestampLocal": "2026-12-15T21:57:47.0",
+          "deviceId": 3436655159,
+          "level": "MODERATE",
+          "feedbackLong": "MOD_RT_MOD_SS_UNKNOWN",
+          "feedbackShort": "RECOVERY_IN_PROGRESS",
+          "score": 61,
+          "sleepScore": null,
+          "sleepScoreFactorPercent": 0,
+          "sleepScoreFactorFeedback": "NONE",
+          "recoveryTime": 1462,
+          "recoveryTimeFactorPercent": 61,
+          "recoveryTimeFactorFeedback": "MODERATE",
+          "acwrFactorPercent": 86,
+          "acwrFactorFeedback": "GOOD",
+          "acuteLoad": 246,
+          "stressHistoryFactorPercent": 0,
+          "stressHistoryFactorFeedback": "NONE",
+          "hrvFactorPercent": 0,
+          "hrvFactorFeedback": "NONE",
+          "hrvWeeklyAverage": 511,
+          "sleepHistoryFactorPercent": 0,
+          "sleepHistoryFactorFeedback": "NONE",
+          "validSleep": false,
+          "inputContext": "AFTER_POST_EXERCISE_RESET",
+          "primaryActivityTracker": true,
+          "recoveryTimeChangePhrase": "NEW_EXERCISE"
+        },
+        {
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-15",
+          "timestamp": "2026-12-15T12:40:40.0",
+          "timestampLocal": "2026-12-15T20:40:40.0",
+          "deviceId": 3436655159,
+          "level": "MODERATE",
+          "feedbackLong": "MOD_RT_MOD_SS_UNKNOWN",
+          "feedbackShort": "RECOVERY_IN_PROGRESS",
+          "score": 61,
+          "sleepScore": null,
+          "sleepScoreFactorPercent": 0,
+          "sleepScoreFactorFeedback": "NONE",
+          "recoveryTime": 1538,
+          "recoveryTimeFactorPercent": 58,
+          "recoveryTimeFactorFeedback": "MODERATE",
+          "acwrFactorPercent": 89,
+          "acwrFactorFeedback": "GOOD",
+          "acuteLoad": 228,
+          "stressHistoryFactorPercent": 0,
+          "stressHistoryFactorFeedback": "NONE",
+          "hrvFactorPercent": 0,
+          "hrvFactorFeedback": "NONE",
+          "hrvWeeklyAverage": 511,
+          "sleepHistoryFactorPercent": 0,
+          "sleepHistoryFactorFeedback": "NONE",
+          "validSleep": false,
+          "inputContext": "AFTER_POST_EXERCISE_RESET",
+          "primaryActivityTracker": true,
+          "recoveryTimeChangePhrase": "REACHED_ZERO"
+        },
+        {
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-15",
+          "timestamp": "2026-12-15T12:40:23.0",
+          "timestampLocal": "2026-12-15T20:40:23.0",
+          "deviceId": 3436655159,
+          "level": "MODERATE",
+          "feedbackLong": "MOD_RT_MOD_OR_LOW_SS_UNKNOWN_ACWR_POS",
+          "feedbackShort": "BOOSTED_BY_LIGHTER_TRAINING",
+          "score": 68,
+          "sleepScore": null,
+          "sleepScoreFactorPercent": 0,
+          "sleepScoreFactorFeedback": "NONE",
+          "recoveryTime": 1538,
+          "recoveryTimeFactorPercent": 58,
+          "recoveryTimeFactorFeedback": "MODERATE",
+          "acwrFactorPercent": 100,
+          "acwrFactorFeedback": "VERY_GOOD",
+          "acuteLoad": 111,
+          "stressHistoryFactorPercent": 0,
+          "stressHistoryFactorFeedback": "NONE",
+          "hrvFactorPercent": 0,
+          "hrvFactorFeedback": "NONE",
+          "hrvWeeklyAverage": 511,
+          "sleepHistoryFactorPercent": 0,
+          "sleepHistoryFactorFeedback": "NONE",
+          "validSleep": false,
+          "inputContext": "UPDATE_REALTIME_VARIABLES",
+          "primaryActivityTracker": true,
+          "recoveryTimeChangePhrase": null
+        },
         {
           "userProfilePK": 9515677,
           "calendarDate": "2026-12-15",
@@ -705264,22 +706055,22 @@
       "avg_spo2": null
     },
     "2026-12-15": {
-      "training_status": "RECOVERY_2",
+      "training_status": "MAINTAINING_2",
       "fitness_trend": 2,
-      "acwr": 0.5,
-      "acwr_status": "LOW",
-      "acute_load": 111,
+      "acwr": 1.1,
+      "acwr_status": "OPTIMAL",
+      "acute_load": 246,
       "chronic_load": 219,
-      "aerobic_low_load": 245.81462,
+      "aerobic_low_load": 349.36987,
       "aerobic_high_load": 113.11034,
       "load_balance_feedback": "AEROBIC_HIGH_SHORTAGE",
-      "vo2max_precise": 57.7,
-      "heat_acclimation_pct": 54,
-      "heat_trend": "DEACCLIMATIZING",
-      "race_pred_5k": "22:42",
-      "race_pred_10k": "49:27",
-      "race_pred_hm": "1:52:06",
-      "race_pred_marathon": "4:08:16",
+      "vo2max_precise": 58.0,
+      "heat_acclimation_pct": 77,
+      "heat_trend": "ACCLIMATIZING",
+      "race_pred_5k": "22:32",
+      "race_pred_10k": "49:13",
+      "race_pred_hm": "1:51:44",
+      "race_pred_marathon": "4:07:27",
       "avg_respiration": 14.0,
       "sleep_respiration": null,
       "avg_spo2": null
@@ -705287,4227 +706078,3803 @@
   },
   "latest_route": {
     "name": "Singapore Running",
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "points": [
       [
-        1.339354,
-        103.923091
+        1.384356,
+        103.893367
       ],
       [
-        1.339386,
-        103.923054
+        1.384305,
+        103.893359
       ],
       [
-        1.339411,
-        103.923006
+        1.384238,
+        103.893349
       ],
       [
-        1.339432,
-        103.922954
+        1.384178,
+        103.893344
       ],
       [
-        1.339438,
-        103.922913
+        1.384121,
+        103.893336
       ],
       [
-        1.339448,
-        103.922905
+        1.384065,
+        103.893329
       ],
       [
-        1.339448,
-        103.922887
+        1.384008,
+        103.893331
       ],
       [
-        1.339452,
-        103.922858
+        1.383956,
+        103.893331
       ],
       [
-        1.339456,
-        103.922834
+        1.383904,
+        103.893329
       ],
       [
-        1.339464,
-        103.922798
+        1.383853,
+        103.89332
       ],
       [
-        1.33947,
-        103.922757
+        1.383806,
+        103.893321
       ],
       [
-        1.339475,
-        103.922714
+        1.383751,
+        103.89332
       ],
       [
-        1.33948,
-        103.922671
+        1.383697,
+        103.893313
       ],
       [
-        1.339487,
-        103.922634
+        1.383637,
+        103.893312
       ],
       [
-        1.339491,
-        103.922602
+        1.383579,
+        103.893307
       ],
       [
-        1.339502,
-        103.922569
+        1.383527,
+        103.893313
       ],
       [
-        1.339507,
-        103.922529
+        1.383481,
+        103.893314
       ],
       [
-        1.339515,
-        103.922489
+        1.383426,
+        103.893316
       ],
       [
-        1.339524,
-        103.922448
+        1.383369,
+        103.893316
       ],
       [
-        1.339537,
-        103.922415
+        1.383314,
+        103.893315
       ],
       [
-        1.339542,
-        103.922377
+        1.383261,
+        103.893317
       ],
       [
-        1.339559,
-        103.922343
+        1.383216,
+        103.893306
       ],
       [
-        1.339566,
-        103.922309
+        1.383174,
+        103.89329
       ],
       [
-        1.339572,
-        103.92227
+        1.383121,
+        103.893276
       ],
       [
-        1.339581,
-        103.922233
+        1.383065,
+        103.893257
       ],
       [
-        1.339593,
-        103.922191
+        1.383014,
+        103.893243
       ],
       [
-        1.339609,
-        103.922157
+        1.382959,
+        103.893233
       ],
       [
-        1.339622,
-        103.922116
+        1.382902,
+        103.893228
       ],
       [
-        1.339627,
-        103.922077
+        1.382845,
+        103.893227
       ],
       [
-        1.339637,
-        103.922037
+        1.382794,
+        103.893227
       ],
       [
-        1.339645,
-        103.922
+        1.382739,
+        103.893227
       ],
       [
-        1.339657,
-        103.921956
+        1.382683,
+        103.893226
       ],
       [
-        1.339668,
-        103.921916
+        1.382626,
+        103.893218
       ],
       [
-        1.339679,
-        103.921877
+        1.38258,
+        103.893211
       ],
       [
-        1.339691,
-        103.92184
+        1.382532,
+        103.893204
       ],
       [
-        1.339698,
-        103.921806
+        1.382486,
+        103.893192
       ],
       [
-        1.339715,
-        103.921765
+        1.382436,
+        103.893186
       ],
       [
-        1.339734,
-        103.921728
+        1.382386,
+        103.893178
       ],
       [
-        1.339746,
-        103.921693
+        1.382336,
+        103.893168
       ],
       [
-        1.339765,
-        103.921652
+        1.382294,
+        103.89317
       ],
       [
-        1.339781,
-        103.921618
+        1.382255,
+        103.893167
       ],
       [
-        1.339798,
-        103.921585
+        1.382201,
+        103.893167
       ],
       [
-        1.33982,
-        103.921549
+        1.382147,
+        103.893174
       ],
       [
-        1.339839,
-        103.921515
+        1.382095,
+        103.893166
       ],
       [
-        1.339856,
-        103.921481
+        1.382033,
+        103.893161
       ],
       [
-        1.339874,
-        103.921447
+        1.381965,
+        103.893159
       ],
       [
-        1.339892,
-        103.921412
+        1.381908,
+        103.893161
       ],
       [
-        1.33991,
-        103.921381
+        1.381847,
+        103.893165
       ],
       [
-        1.339935,
-        103.921348
+        1.381792,
+        103.893177
       ],
       [
-        1.339956,
-        103.921314
+        1.381742,
+        103.893185
       ],
       [
-        1.339975,
-        103.921285
+        1.381688,
+        103.893186
       ],
       [
-        1.339998,
-        103.921247
+        1.381632,
+        103.893169
       ],
       [
-        1.340021,
-        103.921216
+        1.381583,
+        103.893159
       ],
       [
-        1.340042,
-        103.921184
+        1.381536,
+        103.893107
       ],
       [
-        1.340067,
-        103.921151
+        1.38148,
+        103.893109
       ],
       [
-        1.340095,
-        103.921117
+        1.381413,
+        103.893131
       ],
       [
-        1.340118,
-        103.921081
+        1.38135,
+        103.893151
       ],
       [
-        1.340142,
-        103.921046
+        1.381288,
+        103.893124
       ],
       [
-        1.340169,
-        103.921011
+        1.381231,
+        103.893113
       ],
       [
-        1.340195,
-        103.920978
+        1.381181,
+        103.893094
       ],
       [
-        1.34022,
-        103.92095
+        1.381137,
+        103.893086
       ],
       [
-        1.340248,
-        103.920914
+        1.381083,
+        103.893084
       ],
       [
-        1.340278,
-        103.920891
+        1.381037,
+        103.893093
       ],
       [
-        1.340306,
-        103.920858
+        1.380979,
+        103.893092
       ],
       [
-        1.340334,
-        103.920832
+        1.380919,
+        103.893086
       ],
       [
-        1.340366,
-        103.920804
+        1.380864,
+        103.893077
       ],
       [
-        1.340392,
-        103.920779
+        1.380817,
+        103.893063
       ],
       [
-        1.340417,
-        103.920756
+        1.380751,
+        103.893066
       ],
       [
-        1.340447,
-        103.920731
+        1.380683,
+        103.893067
       ],
       [
-        1.34048,
-        103.920702
+        1.38062,
+        103.893069
       ],
       [
-        1.340515,
-        103.920676
+        1.380555,
+        103.893074
       ],
       [
-        1.340554,
-        103.920646
+        1.380488,
+        103.893078
       ],
       [
-        1.340588,
-        103.920624
+        1.380426,
+        103.893088
       ],
       [
-        1.340617,
-        103.920603
+        1.380369,
+        103.893107
       ],
       [
-        1.34065,
-        103.920583
+        1.380305,
+        103.893093
       ],
       [
-        1.340689,
-        103.920563
+        1.380254,
+        103.893037
       ],
       [
-        1.340727,
-        103.920545
+        1.380211,
+        103.892988
       ],
       [
-        1.340763,
-        103.920522
+        1.380152,
+        103.892968
       ],
       [
-        1.340796,
-        103.920502
+        1.380094,
+        103.892959
       ],
       [
-        1.340833,
-        103.920481
+        1.380035,
+        103.892961
       ],
       [
-        1.340876,
-        103.920462
+        1.379975,
+        103.892966
       ],
       [
-        1.340919,
-        103.920439
+        1.379929,
+        103.892981
       ],
       [
-        1.340964,
-        103.920413
+        1.379883,
+        103.893013
       ],
       [
-        1.341004,
-        103.920388
+        1.379841,
+        103.893054
       ],
       [
-        1.341045,
-        103.920361
+        1.379799,
+        103.893062
       ],
       [
-        1.34109,
-        103.92034
+        1.379753,
+        103.893041
       ],
       [
-        1.34114,
-        103.920315
+        1.379709,
+        103.89302
       ],
       [
-        1.341188,
-        103.92029
+        1.379666,
+        103.893007
       ],
       [
-        1.341236,
-        103.920262
+        1.379627,
+        103.892999
       ],
       [
-        1.341283,
-        103.920243
+        1.379593,
+        103.893
       ],
       [
-        1.341329,
-        103.920219
+        1.379543,
+        103.893008
       ],
       [
-        1.341372,
-        103.920194
+        1.379488,
+        103.893012
       ],
       [
-        1.341415,
-        103.92018
+        1.379433,
+        103.893021
       ],
       [
-        1.341457,
-        103.920159
+        1.379361,
+        103.893024
       ],
       [
-        1.341501,
-        103.920137
+        1.379307,
+        103.893032
       ],
       [
-        1.341546,
-        103.92012
+        1.379249,
+        103.893042
       ],
       [
-        1.341582,
-        103.920078
+        1.379183,
+        103.893036
       ],
       [
-        1.341584,
-        103.920022
+        1.379118,
+        103.893029
       ],
       [
-        1.341568,
-        103.919965
+        1.379061,
+        103.893024
       ],
       [
-        1.341543,
-        103.919925
+        1.37901,
+        103.893012
       ],
       [
-        1.341524,
-        103.919889
+        1.378953,
+        103.893003
       ],
       [
-        1.341514,
-        103.919849
+        1.378899,
+        103.892992
       ],
       [
-        1.341512,
-        103.919803
+        1.378855,
+        103.89298
       ],
       [
-        1.34151,
-        103.919759
+        1.378796,
+        103.892979
       ],
       [
-        1.341507,
-        103.919718
+        1.378752,
+        103.892988
       ],
       [
-        1.341554,
-        103.919947
+        1.378714,
+        103.893028
       ],
       [
-        1.341565,
-        103.919991
+        1.378674,
+        103.893047
       ],
       [
-        1.341585,
-        103.920038
+        1.378629,
+        103.893064
       ],
       [
-        1.341625,
-        103.92008
+        1.378571,
+        103.893069
       ],
       [
-        1.341689,
-        103.920062
+        1.378518,
+        103.893071
       ],
       [
-        1.341752,
-        103.92003
+        1.378466,
+        103.893074
       ],
       [
-        1.341804,
-        103.92
+        1.37841,
+        103.893069
       ],
       [
-        1.341852,
-        103.919971
+        1.378349,
+        103.893069
       ],
       [
-        1.3419,
-        103.919944
+        1.378293,
+        103.893066
       ],
       [
-        1.341944,
-        103.919919
+        1.378247,
+        103.893043
       ],
       [
-        1.341994,
-        103.919895
+        1.378201,
+        103.893021
       ],
       [
-        1.342044,
-        103.919862
+        1.378165,
+        103.893003
       ],
       [
-        1.342081,
-        103.919836
+        1.378109,
+        103.892981
       ],
       [
-        1.342123,
-        103.919808
+        1.378055,
+        103.892979
       ],
       [
-        1.342166,
-        103.919777
+        1.378003,
+        103.892976
       ],
       [
-        1.342215,
-        103.919738
+        1.377953,
+        103.892982
       ],
       [
-        1.342258,
-        103.919696
+        1.3779,
+        103.892982
       ],
       [
-        1.342305,
-        103.91966
+        1.377844,
+        103.892988
       ],
       [
-        1.342352,
-        103.919636
+        1.377798,
+        103.892994
       ],
       [
-        1.342395,
-        103.919621
+        1.377743,
+        103.892999
       ],
       [
-        1.342434,
-        103.919598
+        1.377692,
+        103.893014
       ],
       [
-        1.342479,
-        103.919582
+        1.377645,
+        103.893012
       ],
       [
-        1.34253,
-        103.919569
+        1.377599,
+        103.893009
       ],
       [
-        1.342569,
-        103.919549
+        1.377548,
+        103.893016
       ],
       [
-        1.342615,
-        103.919524
+        1.377499,
+        103.893016
       ],
       [
-        1.342661,
-        103.919506
+        1.37745,
+        103.893018
       ],
       [
-        1.342696,
-        103.919481
+        1.3774,
+        103.89302
       ],
       [
-        1.342736,
-        103.919459
+        1.377352,
+        103.893017
       ],
       [
-        1.342783,
-        103.919438
+        1.377305,
+        103.893019
       ],
       [
-        1.342825,
-        103.919416
+        1.377248,
+        103.893012
       ],
       [
-        1.342864,
-        103.919396
+        1.377196,
+        103.893011
       ],
       [
-        1.342898,
-        103.919378
+        1.377148,
+        103.893018
       ],
       [
-        1.342943,
-        103.919354
+        1.377104,
+        103.893041
       ],
       [
-        1.342987,
-        103.919334
+        1.377057,
+        103.893058
       ],
       [
-        1.343027,
-        103.919313
+        1.37701,
+        103.893028
       ],
       [
-        1.343071,
-        103.919289
+        1.376979,
+        103.892979
       ],
       [
-        1.343119,
-        103.919277
+        1.376943,
+        103.892951
       ],
       [
-        1.343161,
-        103.91926
+        1.376895,
+        103.89294
       ],
       [
-        1.343199,
-        103.919243
+        1.376838,
+        103.892941
       ],
       [
-        1.34324,
-        103.919232
+        1.376782,
+        103.89295
       ],
       [
-        1.343292,
-        103.919219
+        1.376734,
+        103.892968
       ],
       [
-        1.343343,
-        103.919215
+        1.376692,
+        103.89299
       ],
       [
-        1.343396,
-        103.919209
+        1.376642,
+        103.893014
       ],
       [
-        1.343452,
-        103.919201
+        1.376594,
+        103.893003
       ],
       [
-        1.343506,
-        103.919195
+        1.376545,
+        103.892992
       ],
       [
-        1.343547,
-        103.919199
+        1.3765,
+        103.892976
       ],
       [
-        1.343591,
-        103.919204
+        1.376453,
+        103.892978
       ],
       [
-        1.343637,
-        103.919218
+        1.376399,
+        103.892985
       ],
       [
-        1.343687,
-        103.919232
+        1.376341,
+        103.892996
       ],
       [
-        1.343734,
-        103.919245
+        1.376287,
+        103.892991
       ],
       [
-        1.343781,
-        103.919265
+        1.376233,
+        103.892997
       ],
       [
-        1.343826,
-        103.919282
+        1.37618,
+        103.892999
       ],
       [
-        1.343871,
-        103.919312
+        1.376129,
+        103.893005
       ],
       [
-        1.343917,
-        103.919344
+        1.376086,
+        103.893003
       ],
       [
-        1.343959,
-        103.919369
+        1.376043,
+        103.893
       ],
       [
-        1.343988,
-        103.919392
+        1.375987,
+        103.892999
       ],
       [
-        1.344025,
-        103.919415
+        1.375938,
+        103.892991
       ],
       [
-        1.344057,
-        103.919428
+        1.375887,
+        103.892992
       ],
       [
-        1.344073,
-        103.919445
+        1.375834,
+        103.892985
       ],
       [
-        1.34405,
-        103.919429
+        1.375784,
+        103.892985
       ],
       [
-        1.344012,
-        103.9194
+        1.375732,
+        103.892983
       ],
       [
-        1.343969,
-        103.919371
+        1.375682,
+        103.892984
       ],
       [
-        1.343931,
-        103.919344
+        1.375636,
+        103.892983
       ],
       [
-        1.343891,
-        103.919324
+        1.37559,
+        103.892983
       ],
       [
-        1.34385,
-        103.919308
+        1.375535,
+        103.892987
       ],
       [
-        1.343812,
-        103.919292
+        1.375479,
+        103.892984
       ],
       [
-        1.343773,
-        103.919274
+        1.375425,
+        103.892985
       ],
       [
-        1.343735,
-        103.919261
+        1.375372,
+        103.892985
       ],
       [
-        1.343698,
-        103.91925
+        1.375323,
+        103.892983
       ],
       [
-        1.343653,
-        103.919242
+        1.375277,
+        103.892976
       ],
       [
-        1.343607,
-        103.919233
+        1.375224,
+        103.89297
       ],
       [
-        1.343565,
-        103.919227
+        1.375167,
+        103.892969
       ],
       [
-        1.343523,
-        103.91922
+        1.375119,
+        103.892969
       ],
       [
-        1.343475,
-        103.919215
+        1.375071,
+        103.892972
       ],
       [
-        1.343424,
-        103.919214
+        1.375026,
+        103.892968
       ],
       [
-        1.343379,
-        103.919223
+        1.374975,
+        103.892961
       ],
       [
-        1.343335,
-        103.919225
+        1.374925,
+        103.892954
       ],
       [
-        1.343295,
-        103.919233
+        1.374875,
+        103.892952
       ],
       [
-        1.343251,
-        103.919244
+        1.37483,
+        103.892952
       ],
       [
-        1.343205,
-        103.919254
+        1.374778,
+        103.892954
       ],
       [
-        1.343161,
-        103.919265
+        1.374726,
+        103.892953
       ],
       [
-        1.343121,
-        103.919279
+        1.374671,
+        103.892947
       ],
       [
-        1.343077,
-        103.919299
+        1.374619,
+        103.892946
       ],
       [
-        1.343033,
-        103.919329
+        1.374561,
+        103.89295
       ],
       [
-        1.342989,
-        103.919359
+        1.374511,
+        103.892952
       ],
       [
-        1.342948,
-        103.919377
+        1.374457,
+        103.892945
       ],
       [
-        1.342907,
-        103.91939
+        1.374405,
+        103.892947
       ],
       [
-        1.342873,
-        103.919412
+        1.374358,
+        103.892944
       ],
       [
-        1.342836,
-        103.919435
+        1.374309,
+        103.892941
       ],
       [
-        1.3428,
-        103.919453
+        1.374263,
+        103.892951
       ],
       [
-        1.342759,
-        103.919471
+        1.374217,
+        103.892953
       ],
       [
-        1.342725,
-        103.919491
+        1.374169,
+        103.892949
       ],
       [
-        1.342687,
-        103.91952
+        1.374117,
+        103.892944
       ],
       [
-        1.342641,
-        103.919543
+        1.374065,
+        103.892946
       ],
       [
-        1.342601,
-        103.919566
+        1.374008,
+        103.89295
       ],
       [
-        1.342559,
-        103.919583
+        1.373943,
+        103.892943
       ],
       [
-        1.342523,
-        103.919612
+        1.373888,
+        103.892939
       ],
       [
-        1.34248,
-        103.919635
+        1.373837,
+        103.892942
       ],
       [
-        1.342439,
-        103.919665
+        1.373787,
+        103.89294
       ],
       [
-        1.342401,
-        103.919684
+        1.373733,
+        103.892947
       ],
       [
-        1.342357,
-        103.919698
+        1.373679,
+        103.89296
       ],
       [
-        1.342325,
-        103.919711
+        1.373631,
+        103.892963
       ],
       [
-        1.34229,
-        103.919738
+        1.373585,
+        103.892955
       ],
       [
-        1.342246,
-        103.919764
+        1.373534,
+        103.892956
       ],
       [
-        1.342199,
-        103.919789
+        1.373477,
+        103.892956
       ],
       [
-        1.342162,
-        103.919814
+        1.373426,
+        103.892962
       ],
       [
-        1.342131,
-        103.919846
+        1.373376,
+        103.892959
       ],
       [
-        1.342102,
-        103.919869
+        1.373322,
+        103.892953
       ],
       [
-        1.342068,
-        103.919886
+        1.373282,
+        103.892961
       ],
       [
-        1.342033,
-        103.919902
+        1.37323,
+        103.892957
       ],
       [
-        1.341995,
-        103.91991
+        1.37318,
+        103.892918
       ],
       [
-        1.341956,
-        103.919927
+        1.373119,
+        103.892879
       ],
       [
-        1.341918,
-        103.919947
+        1.373107,
+        103.892842
       ],
       [
-        1.341883,
-        103.919956
+        1.373108,
+        103.892779
       ],
       [
-        1.341844,
-        103.919974
+        1.373113,
+        103.892722
       ],
       [
-        1.341807,
-        103.919998
+        1.373126,
+        103.892669
       ],
       [
-        1.341769,
-        103.920019
+        1.373158,
+        103.892629
       ],
       [
-        1.34173,
-        103.920038
+        1.3732,
+        103.892594
       ],
       [
-        1.341694,
-        103.920059
+        1.373225,
+        103.892544
       ],
       [
-        1.341659,
-        103.920083
+        1.373221,
+        103.892489
       ],
       [
-        1.341617,
-        103.920102
+        1.373201,
+        103.892441
       ],
       [
-        1.341581,
-        103.92012
+        1.373183,
+        103.89239
       ],
       [
-        1.341545,
-        103.920138
+        1.373169,
+        103.89234
       ],
       [
-        1.341508,
-        103.920153
+        1.373161,
+        103.892285
       ],
       [
-        1.341475,
-        103.920166
+        1.373154,
+        103.89223
       ],
       [
-        1.341442,
-        103.92018
+        1.373154,
+        103.892172
       ],
       [
-        1.341404,
-        103.920198
+        1.373151,
+        103.892116
       ],
       [
-        1.341361,
-        103.920218
+        1.37315,
+        103.892064
       ],
       [
-        1.34132,
-        103.920236
+        1.373151,
+        103.892011
       ],
       [
-        1.341275,
-        103.920254
+        1.373148,
+        103.891952
       ],
       [
-        1.341236,
-        103.920283
+        1.373151,
+        103.8919
       ],
       [
-        1.341202,
-        103.920298
+        1.373153,
+        103.891843
       ],
       [
-        1.341155,
-        103.920322
+        1.373153,
+        103.891788
       ],
       [
-        1.341111,
-        103.92034
+        1.373159,
+        103.891738
       ],
       [
-        1.341071,
-        103.92036
+        1.373157,
+        103.891685
       ],
       [
-        1.341036,
-        103.920381
+        1.373155,
+        103.891638
       ],
       [
-        1.341003,
-        103.920402
+        1.373153,
+        103.891591
       ],
       [
-        1.340964,
-        103.920418
+        1.373152,
+        103.891541
       ],
       [
-        1.340929,
-        103.920434
+        1.373155,
+        103.89149
       ],
       [
-        1.340889,
-        103.920453
+        1.373155,
+        103.891436
       ],
       [
-        1.340849,
-        103.920476
+        1.373157,
+        103.89138
       ],
       [
-        1.340812,
-        103.920498
+        1.373151,
+        103.89132
       ],
       [
-        1.34078,
-        103.92051
+        1.373145,
+        103.891264
       ],
       [
-        1.340742,
-        103.920534
+        1.373135,
+        103.891211
       ],
       [
-        1.340703,
-        103.920555
+        1.373113,
+        103.891156
       ],
       [
-        1.340662,
-        103.920579
+        1.373093,
+        103.891101
       ],
       [
-        1.340622,
-        103.920598
+        1.373076,
+        103.891059
       ],
       [
-        1.340586,
-        103.920627
+        1.373054,
+        103.891021
       ],
       [
-        1.340549,
-        103.920655
+        1.373033,
+        103.890986
       ],
       [
-        1.340515,
-        103.920681
+        1.373018,
+        103.890947
       ],
       [
-        1.340477,
-        103.920712
+        1.372992,
+        103.890899
       ],
       [
-        1.340443,
-        103.920739
+        1.372959,
+        103.890862
       ],
       [
-        1.340404,
-        103.920766
+        1.372925,
+        103.890824
       ],
       [
-        1.340373,
-        103.920794
+        1.372887,
+        103.890795
       ],
       [
-        1.340343,
-        103.92083
+        1.372854,
+        103.890765
       ],
       [
-        1.340311,
-        103.920867
+        1.372821,
+        103.890728
       ],
       [
-        1.340276,
-        103.920903
+        1.372775,
+        103.890694
       ],
       [
-        1.340248,
-        103.920941
+        1.372728,
+        103.89066
       ],
       [
-        1.340219,
-        103.920973
+        1.372682,
+        103.890625
       ],
       [
-        1.340189,
-        103.921007
+        1.372646,
+        103.890588
       ],
       [
-        1.340164,
-        103.921042
+        1.372611,
+        103.890551
       ],
       [
-        1.340142,
-        103.921084
+        1.372569,
+        103.890518
       ],
       [
-        1.340117,
-        103.921111
+        1.372532,
+        103.890487
       ],
       [
-        1.340092,
-        103.921147
+        1.372498,
+        103.890458
       ],
       [
-        1.340063,
-        103.921183
+        1.372464,
+        103.89042
       ],
       [
-        1.340036,
-        103.921223
+        1.372427,
+        103.890386
       ],
       [
-        1.340006,
-        103.921259
+        1.372391,
+        103.890352
       ],
       [
-        1.339979,
-        103.921299
+        1.372358,
+        103.890319
       ],
       [
-        1.339956,
-        103.921343
+        1.372321,
+        103.890291
       ],
       [
-        1.339933,
-        103.921389
+        1.372284,
+        103.890258
       ],
       [
-        1.339914,
-        103.921426
+        1.372246,
+        103.890225
       ],
       [
-        1.339893,
-        103.921464
+        1.372208,
+        103.890189
       ],
       [
-        1.339868,
-        103.921504
+        1.372176,
+        103.890153
       ],
       [
-        1.339848,
-        103.921545
+        1.372153,
+        103.890112
       ],
       [
-        1.33983,
-        103.92159
+        1.37213,
+        103.890075
       ],
       [
-        1.339812,
-        103.921627
+        1.372098,
+        103.890039
       ],
       [
-        1.339791,
-        103.921676
+        1.372064,
+        103.89
       ],
       [
-        1.339768,
-        103.921713
+        1.372024,
+        103.889965
       ],
       [
-        1.339747,
-        103.921755
+        1.371983,
+        103.889931
       ],
       [
-        1.339728,
-        103.921803
+        1.371947,
+        103.889901
       ],
       [
-        1.339715,
-        103.921846
+        1.371919,
+        103.889863
       ],
       [
-        1.339701,
-        103.92189
+        1.371888,
+        103.88983
       ],
       [
-        1.339689,
-        103.921936
+        1.37185,
+        103.889793
       ],
       [
-        1.339677,
-        103.921983
+        1.371803,
+        103.889757
       ],
       [
-        1.339665,
-        103.92203
+        1.371768,
+        103.889718
       ],
       [
-        1.33965,
-        103.922077
+        1.37174,
+        103.889675
       ],
       [
-        1.33964,
-        103.922121
+        1.371724,
+        103.889635
       ],
       [
-        1.339629,
-        103.922166
+        1.37169,
+        103.889597
       ],
       [
-        1.339615,
-        103.922212
+        1.371648,
+        103.889566
       ],
       [
-        1.339604,
-        103.922256
+        1.371615,
+        103.889543
       ],
       [
-        1.339591,
-        103.922302
+        1.371543,
+        103.889536
       ],
       [
-        1.339581,
-        103.922346
+        1.37149,
+        103.889499
       ],
       [
-        1.339574,
-        103.922388
+        1.371443,
+        103.889461
       ],
       [
-        1.339567,
-        103.922431
+        1.371394,
+        103.88943
       ],
       [
-        1.339557,
-        103.922474
+        1.371348,
+        103.889402
       ],
       [
-        1.339544,
-        103.922524
+        1.371314,
+        103.889366
       ],
       [
-        1.339526,
-        103.92257
+        1.371284,
+        103.889325
       ],
       [
-        1.339512,
-        103.922614
+        1.371249,
+        103.889285
       ],
       [
-        1.3395,
-        103.922659
+        1.371213,
+        103.889254
       ],
       [
-        1.339492,
-        103.922704
+        1.371172,
+        103.889214
       ],
       [
-        1.339482,
-        103.922747
+        1.371122,
+        103.889187
       ],
       [
-        1.339469,
-        103.922787
+        1.371076,
+        103.88915
       ],
       [
-        1.33946,
-        103.922833
+        1.371031,
+        103.889119
       ],
       [
-        1.339449,
-        103.92288
+        1.370983,
+        103.889089
       ],
       [
-        1.339438,
-        103.922926
+        1.37094,
+        103.88905
       ],
       [
-        1.339426,
-        103.922971
+        1.370931,
+        103.888995
       ],
       [
-        1.339423,
-        103.923011
+        1.370904,
+        103.88895
       ],
       [
-        1.339417,
-        103.923049
+        1.370847,
+        103.888949
       ],
       [
-        1.339407,
-        103.923087
+        1.370799,
+        103.888955
       ],
       [
-        1.339394,
-        103.923126
+        1.370765,
+        103.88897
       ],
       [
-        1.339386,
-        103.923166
+        1.370712,
+        103.888948
       ],
       [
-        1.339377,
-        103.923211
+        1.37066,
+        103.888911
       ],
       [
-        1.339366,
-        103.923251
+        1.370609,
+        103.888871
       ],
       [
-        1.339358,
-        103.923285
+        1.370577,
+        103.888822
       ],
       [
-        1.339344,
-        103.923322
+        1.370552,
+        103.888769
       ],
       [
-        1.339333,
-        103.923366
+        1.370517,
+        103.888724
       ],
       [
-        1.339323,
-        103.923412
+        1.370468,
+        103.888688
       ],
       [
-        1.33931,
-        103.923456
+        1.370419,
+        103.888654
       ],
       [
-        1.339308,
-        103.923496
+        1.370374,
+        103.888623
       ],
       [
-        1.339307,
-        103.923531
+        1.370329,
+        103.888597
       ],
       [
-        1.339294,
-        103.923569
+        1.370286,
+        103.888569
       ],
       [
-        1.339283,
-        103.923613
+        1.370243,
+        103.888542
       ],
       [
-        1.339271,
-        103.923653
+        1.370195,
+        103.888519
       ],
       [
-        1.339264,
-        103.923693
+        1.370149,
+        103.888489
       ],
       [
-        1.339258,
-        103.923731
+        1.3701,
+        103.888458
       ],
       [
-        1.339249,
-        103.923766
+        1.370049,
+        103.888426
       ],
       [
-        1.339233,
-        103.923805
+        1.369999,
+        103.888396
       ],
       [
-        1.339223,
-        103.92385
+        1.369947,
+        103.88837
       ],
       [
-        1.339217,
-        103.923895
+        1.369903,
+        103.888337
       ],
       [
-        1.339209,
-        103.923935
+        1.369857,
+        103.888307
       ],
       [
-        1.339198,
-        103.923976
+        1.369818,
+        103.888275
       ],
       [
-        1.339186,
-        103.924018
+        1.369778,
+        103.888239
       ],
       [
-        1.339177,
-        103.924058
+        1.369744,
+        103.888199
       ],
       [
-        1.339171,
-        103.924104
+        1.369713,
+        103.888159
       ],
       [
-        1.33916,
-        103.924149
+        1.369678,
+        103.888117
       ],
       [
-        1.339153,
-        103.924195
+        1.369641,
+        103.888074
       ],
       [
-        1.339138,
-        103.924233
+        1.369604,
+        103.888025
       ],
       [
-        1.339127,
-        103.924277
+        1.369573,
+        103.887981
       ],
       [
-        1.339118,
-        103.924326
+        1.369544,
+        103.887942
       ],
       [
-        1.339117,
-        103.924379
+        1.369515,
+        103.887894
       ],
       [
-        1.3391,
-        103.924419
+        1.369485,
+        103.88785
       ],
       [
-        1.339088,
-        103.924458
+        1.369447,
+        103.887817
       ],
       [
-        1.339076,
-        103.9245
+        1.369408,
+        103.887794
       ],
       [
-        1.339062,
-        103.924539
+        1.369374,
+        103.887756
       ],
       [
-        1.339052,
-        103.924579
+        1.369335,
+        103.88771
       ],
       [
-        1.339042,
-        103.924629
+        1.369293,
+        103.887667
       ],
       [
-        1.339026,
-        103.924673
+        1.369257,
+        103.887629
       ],
       [
-        1.33901,
-        103.924719
+        1.36923,
+        103.88759
       ],
       [
-        1.338996,
-        103.924757
+        1.369206,
+        103.887545
       ],
       [
-        1.338984,
-        103.924791
+        1.369189,
+        103.887492
       ],
       [
-        1.338977,
-        103.924832
+        1.36916,
+        103.887444
       ],
       [
-        1.338964,
-        103.924874
+        1.369133,
+        103.887405
       ],
       [
-        1.338961,
-        103.924916
+        1.369107,
+        103.887363
       ],
       [
-        1.338951,
-        103.924956
+        1.369073,
+        103.887327
       ],
       [
-        1.338942,
-        103.925003
+        1.369042,
+        103.887293
       ],
       [
-        1.338929,
-        103.925042
+        1.369009,
+        103.88725
       ],
       [
-        1.338921,
-        103.925081
+        1.368979,
+        103.887212
       ],
       [
-        1.338909,
-        103.925124
+        1.368939,
+        103.887177
       ],
       [
-        1.338901,
-        103.925166
+        1.368899,
+        103.887136
       ],
       [
-        1.338896,
-        103.925208
+        1.368858,
+        103.887102
       ],
       [
-        1.338891,
-        103.925249
+        1.368812,
+        103.88707
       ],
       [
-        1.338882,
-        103.925289
+        1.368768,
+        103.887039
       ],
       [
-        1.33887,
-        103.92533
+        1.368725,
+        103.887011
       ],
       [
-        1.33886,
-        103.925373
+        1.368685,
+        103.886982
       ],
       [
-        1.338845,
-        103.925409
+        1.368644,
+        103.886959
       ],
       [
-        1.338835,
-        103.925447
+        1.3686,
+        103.886929
       ],
       [
-        1.338823,
-        103.925488
+        1.368551,
+        103.886904
       ],
       [
-        1.338821,
-        103.925529
+        1.3685,
+        103.886884
       ],
       [
-        1.338819,
-        103.92557
+        1.368448,
+        103.886874
       ],
       [
-        1.338808,
-        103.92561
+        1.368401,
+        103.886855
       ],
       [
-        1.338804,
-        103.925649
+        1.368358,
+        103.886836
       ],
       [
-        1.338802,
-        103.925682
+        1.368312,
+        103.886815
       ],
       [
-        1.338798,
-        103.925718
+        1.368263,
+        103.886805
       ],
       [
-        1.338795,
-        103.925762
+        1.368213,
+        103.886807
       ],
       [
-        1.338796,
-        103.9258
+        1.368172,
+        103.886771
       ],
       [
-        1.338805,
-        103.925832
+        1.368136,
+        103.886729
       ],
       [
-        1.338816,
-        103.925866
+        1.36809,
+        103.886731
       ],
       [
-        1.338821,
-        103.925906
+        1.368054,
+        103.886767
       ],
       [
-        1.338831,
-        103.925949
+        1.368028,
+        103.886815
       ],
       [
-        1.338847,
-        103.925979
+        1.36801,
+        103.886864
       ],
       [
-        1.338862,
-        103.926007
+        1.367997,
+        103.886914
       ],
       [
-        1.33888,
-        103.92605
+        1.367988,
+        103.886963
       ],
       [
-        1.338897,
-        103.926094
+        1.367996,
+        103.887006
       ],
       [
-        1.338913,
-        103.926128
+        1.368004,
+        103.887052
       ],
       [
-        1.338933,
-        103.926162
+        1.368003,
+        103.887102
       ],
       [
-        1.338948,
-        103.926194
+        1.367991,
+        103.887153
       ],
       [
-        1.338968,
-        103.926233
+        1.367965,
+        103.887199
       ],
       [
-        1.338982,
-        103.926273
+        1.367947,
+        103.887244
       ],
       [
-        1.339002,
-        103.926308
+        1.367932,
+        103.887287
       ],
       [
-        1.339021,
-        103.926344
+        1.367913,
+        103.887332
       ],
       [
-        1.339043,
-        103.926376
+        1.367898,
+        103.88738
       ],
       [
-        1.339061,
-        103.92642
+        1.367884,
+        103.887428
       ],
       [
-        1.339078,
-        103.926458
+        1.367868,
+        103.88747
       ],
       [
-        1.339096,
-        103.926498
+        1.367856,
+        103.887516
       ],
       [
-        1.339117,
-        103.926534
+        1.367845,
+        103.887562
       ],
       [
-        1.339139,
-        103.926571
+        1.36784,
+        103.887614
       ],
       [
-        1.339157,
-        103.926607
+        1.367826,
+        103.887668
       ],
       [
-        1.339172,
-        103.92665
+        1.367815,
+        103.887715
       ],
       [
-        1.339191,
-        103.926688
+        1.367804,
+        103.887761
       ],
       [
-        1.339213,
-        103.926718
+        1.367789,
+        103.887807
       ],
       [
-        1.33923,
-        103.926756
+        1.367778,
+        103.887852
       ],
       [
-        1.339247,
-        103.926795
+        1.367769,
+        103.887904
       ],
       [
-        1.339264,
-        103.926833
+        1.36776,
+        103.887957
       ],
       [
-        1.339283,
-        103.926875
+        1.36775,
+        103.888007
       ],
       [
-        1.339304,
-        103.926913
+        1.367737,
+        103.888059
       ],
       [
-        1.339322,
-        103.926947
+        1.367722,
+        103.888105
       ],
       [
-        1.339341,
-        103.926982
+        1.367711,
+        103.888146
       ],
       [
-        1.339356,
-        103.927022
+        1.367704,
+        103.888193
       ],
       [
-        1.339371,
-        103.927065
+        1.3677,
+        103.888247
       ],
       [
-        1.339388,
-        103.927098
+        1.367687,
+        103.888296
       ],
       [
-        1.339408,
-        103.927132
+        1.36768,
+        103.888343
       ],
       [
-        1.339428,
-        103.927168
+        1.367673,
+        103.88839
       ],
       [
-        1.339447,
-        103.927206
+        1.367666,
+        103.88844
       ],
       [
-        1.339467,
-        103.927246
+        1.367651,
+        103.888488
       ],
       [
-        1.339483,
-        103.927286
+        1.36763,
+        103.888531
       ],
       [
-        1.339502,
-        103.927322
+        1.367615,
+        103.888576
       ],
       [
-        1.33952,
-        103.927358
+        1.367602,
+        103.888628
       ],
       [
-        1.339538,
-        103.92739
+        1.367585,
+        103.888681
       ],
       [
-        1.339548,
-        103.927434
+        1.367575,
+        103.888726
       ],
       [
-        1.339552,
-        103.927476
+        1.367562,
+        103.888767
       ],
       [
-        1.339557,
-        103.927514
+        1.367547,
+        103.888818
       ],
       [
-        1.339562,
-        103.927556
+        1.367539,
+        103.888862
       ],
       [
-        1.33955,
-        103.92759
+        1.367523,
+        103.888906
       ],
       [
-        1.339547,
-        103.927631
+        1.367497,
+        103.888947
       ],
       [
-        1.339547,
-        103.927674
+        1.367475,
+        103.888987
       ],
       [
-        1.339551,
-        103.927713
+        1.367461,
+        103.889029
       ],
       [
-        1.339544,
-        103.927755
+        1.367442,
+        103.889072
       ],
       [
-        1.339533,
-        103.927802
+        1.367428,
+        103.889123
       ],
       [
-        1.339531,
-        103.927842
+        1.367413,
+        103.889183
       ],
       [
-        1.339525,
-        103.92788
+        1.367395,
+        103.88924
       ],
       [
-        1.33952,
-        103.927922
+        1.367376,
+        103.889292
       ],
       [
-        1.33951,
-        103.927963
+        1.367352,
+        103.889345
       ],
       [
-        1.339505,
-        103.928004
+        1.367324,
+        103.889394
       ],
       [
-        1.339497,
-        103.928041
+        1.367298,
+        103.889435
       ],
       [
-        1.339487,
-        103.928079
+        1.367278,
+        103.889476
       ],
       [
-        1.339473,
-        103.928113
+        1.367257,
+        103.889518
       ],
       [
-        1.339471,
-        103.928162
+        1.367237,
+        103.88956
       ],
       [
-        1.339458,
-        103.928201
+        1.367213,
+        103.889602
       ],
       [
-        1.339449,
-        103.928238
+        1.367195,
+        103.889645
       ],
       [
-        1.339437,
-        103.928278
+        1.36717,
+        103.88969
       ],
       [
-        1.339422,
-        103.928321
+        1.367147,
+        103.889737
       ],
       [
-        1.339414,
-        103.92836
+        1.36712,
+        103.889781
       ],
       [
-        1.339403,
-        103.9284
+        1.367092,
+        103.889823
       ],
       [
-        1.339394,
-        103.928441
+        1.367072,
+        103.88986
       ],
       [
-        1.33938,
-        103.92848
+        1.367042,
+        103.889903
       ],
       [
-        1.339359,
-        103.928522
+        1.367015,
+        103.88994
       ],
       [
-        1.339353,
-        103.928561
+        1.366984,
+        103.889975
       ],
       [
-        1.339342,
-        103.928599
+        1.366947,
+        103.89001
       ],
       [
-        1.33933,
-        103.928634
+        1.366911,
+        103.890045
       ],
       [
-        1.339314,
-        103.928675
+        1.366876,
+        103.890078
       ],
       [
-        1.339301,
-        103.928716
+        1.366834,
+        103.890108
       ],
       [
-        1.339296,
-        103.928771
+        1.366797,
+        103.890145
       ],
       [
-        1.339285,
-        103.928809
+        1.366759,
+        103.890178
       ],
       [
-        1.339277,
-        103.928845
+        1.366714,
+        103.890216
       ],
       [
-        1.339266,
-        103.928875
+        1.366677,
+        103.890253
       ],
       [
-        1.339246,
-        103.928915
+        1.366643,
+        103.890288
       ],
       [
-        1.339223,
-        103.928952
+        1.366617,
+        103.890326
       ],
       [
-        1.339213,
-        103.928989
+        1.366584,
+        103.890364
       ],
       [
-        1.339199,
-        103.929029
+        1.366548,
+        103.890393
       ],
       [
-        1.339185,
-        103.929066
+        1.366513,
+        103.89043
       ],
       [
-        1.339166,
-        103.929103
+        1.366476,
+        103.890464
       ],
       [
-        1.339152,
-        103.929149
+        1.366439,
+        103.890501
       ],
       [
-        1.339136,
-        103.929192
+        1.366406,
+        103.890536
       ],
       [
-        1.339119,
-        103.929229
+        1.36637,
+        103.890573
       ],
       [
-        1.339109,
-        103.929273
+        1.366333,
+        103.890612
       ],
       [
-        1.339099,
-        103.929315
+        1.366297,
+        103.890649
       ],
       [
-        1.339084,
-        103.929348
+        1.366254,
+        103.890688
       ],
       [
-        1.339069,
-        103.929386
+        1.366213,
+        103.890724
       ],
       [
-        1.339052,
-        103.929429
+        1.366174,
+        103.890762
       ],
       [
-        1.339034,
-        103.929468
+        1.366141,
+        103.890799
       ],
       [
-        1.339019,
-        103.929506
+        1.3661,
+        103.890832
       ],
       [
-        1.339009,
-        103.929552
+        1.366066,
+        103.890869
       ],
       [
-        1.338996,
-        103.929594
+        1.366043,
+        103.890913
       ],
       [
-        1.338984,
-        103.92963
+        1.366004,
+        103.890939
       ],
       [
-        1.338973,
-        103.929667
+        1.365951,
+        103.890933
       ],
       [
-        1.33896,
-        103.929708
+        1.365899,
+        103.890937
       ],
       [
-        1.338942,
-        103.929748
+        1.365842,
+        103.890923
       ],
       [
-        1.338933,
-        103.929783
+        1.365804,
+        103.890877
       ],
       [
-        1.33892,
-        103.929818
+        1.36576,
+        103.890829
       ],
       [
-        1.338908,
-        103.929853
+        1.365714,
+        103.890786
       ],
       [
-        1.338898,
-        103.929895
+        1.365672,
+        103.890749
       ],
       [
-        1.33889,
-        103.929937
+        1.365681,
+        103.890692
       ],
       [
-        1.338881,
-        103.929976
+        1.365677,
+        103.890637
       ],
       [
-        1.338869,
-        103.930012
+        1.365639,
+        103.890595
       ],
       [
-        1.338857,
-        103.930051
+        1.365591,
+        103.890551
       ],
       [
-        1.33884,
-        103.930089
+        1.365542,
+        103.890503
       ],
       [
-        1.338824,
-        103.930127
+        1.365505,
+        103.890464
       ],
       [
-        1.338816,
-        103.930168
+        1.365471,
+        103.890431
       ],
       [
-        1.338807,
-        103.930201
+        1.365434,
+        103.890389
       ],
       [
-        1.338791,
-        103.93024
+        1.365392,
+        103.890349
       ],
       [
-        1.338776,
-        103.93028
+        1.36535,
+        103.890311
       ],
       [
-        1.338766,
-        103.930314
+        1.365306,
+        103.89027
       ],
       [
-        1.33875,
-        103.930351
+        1.365266,
+        103.890234
       ],
       [
-        1.338742,
-        103.930388
+        1.365226,
+        103.89019
       ],
       [
-        1.338736,
-        103.930422
+        1.365181,
+        103.890158
       ],
       [
-        1.338724,
-        103.930464
+        1.365139,
+        103.89012
       ],
       [
-        1.338708,
-        103.930506
+        1.365099,
+        103.890087
       ],
       [
-        1.3387,
-        103.930546
+        1.365053,
+        103.890052
       ],
       [
-        1.338686,
-        103.930581
+        1.365014,
+        103.890013
       ],
       [
-        1.338677,
-        103.93062
+        1.364972,
+        103.88997
       ],
       [
-        1.338663,
-        103.930659
+        1.364932,
+        103.889926
       ],
       [
-        1.338647,
-        103.930695
+        1.364891,
+        103.889885
       ],
       [
-        1.338633,
-        103.930735
+        1.364849,
+        103.889846
       ],
       [
-        1.33862,
-        103.930774
+        1.364808,
+        103.889807
       ],
       [
-        1.338605,
-        103.930812
+        1.364773,
+        103.889761
       ],
       [
-        1.338592,
-        103.930851
+        1.364733,
+        103.88972
       ],
       [
-        1.338584,
-        103.930893
+        1.364696,
+        103.889676
       ],
       [
-        1.338568,
-        103.930933
+        1.364661,
+        103.889633
       ],
       [
-        1.338553,
-        103.930972
+        1.36462,
+        103.889595
       ],
       [
-        1.33854,
-        103.931007
+        1.364583,
+        103.889554
       ],
       [
-        1.338523,
-        103.931049
+        1.364539,
+        103.889515
       ],
       [
-        1.338507,
-        103.931097
+        1.364499,
+        103.88947
       ],
       [
-        1.338496,
-        103.931136
+        1.364457,
+        103.889428
       ],
       [
-        1.338486,
-        103.931179
+        1.364436,
+        103.889378
       ],
       [
-        1.338478,
-        103.931221
+        1.364406,
+        103.889333
       ],
       [
-        1.338473,
-        103.931257
+        1.364375,
+        103.889293
       ],
       [
-        1.338456,
-        103.931294
+        1.364346,
+        103.889253
       ],
       [
-        1.338441,
-        103.931331
+        1.364313,
+        103.889212
       ],
       [
-        1.33842,
-        103.931373
+        1.364278,
+        103.889169
       ],
       [
-        1.338403,
-        103.931413
+        1.364238,
+        103.889132
       ],
       [
-        1.338393,
-        103.931448
+        1.364199,
+        103.889088
       ],
       [
-        1.338385,
-        103.931488
+        1.364156,
+        103.889051
       ],
       [
-        1.338378,
-        103.931528
+        1.364112,
+        103.889021
       ],
       [
-        1.338367,
-        103.931573
+        1.364077,
+        103.888987
       ],
       [
-        1.338348,
-        103.931617
+        1.364049,
+        103.888953
       ],
       [
-        1.338333,
-        103.931665
+        1.364016,
+        103.888919
       ],
       [
-        1.338328,
-        103.931709
+        1.363972,
+        103.88888
       ],
       [
-        1.338315,
-        103.931751
+        1.363934,
+        103.888855
       ],
       [
-        1.338307,
-        103.931789
+        1.363889,
+        103.888815
       ],
       [
-        1.3383,
-        103.931828
+        1.363856,
+        103.888782
       ],
       [
-        1.338293,
-        103.931872
+        1.363823,
+        103.888751
       ],
       [
-        1.338283,
-        103.931912
+        1.363785,
+        103.888718
       ],
       [
-        1.338277,
-        103.931954
+        1.36375,
+        103.888678
       ],
       [
-        1.338264,
-        103.931989
+        1.363714,
+        103.888642
       ],
       [
-        1.338251,
-        103.932032
+        1.363681,
+        103.888601
       ],
       [
-        1.338246,
-        103.932071
+        1.363645,
+        103.888563
       ],
       [
-        1.338245,
-        103.932107
+        1.363613,
+        103.888526
       ],
       [
-        1.33824,
-        103.932147
+        1.363577,
+        103.888488
       ],
       [
-        1.338234,
-        103.932189
+        1.363542,
+        103.888454
       ],
       [
-        1.338232,
-        103.932231
+        1.363507,
+        103.888415
       ],
       [
-        1.338233,
-        103.932268
+        1.363472,
+        103.888378
       ],
       [
-        1.338225,
-        103.932304
+        1.363434,
+        103.888341
       ],
       [
-        1.338228,
-        103.932347
+        1.363398,
+        103.888311
       ],
       [
-        1.338228,
-        103.932383
+        1.363362,
+        103.888273
       ],
       [
-        1.338227,
-        103.93242
+        1.363331,
+        103.888236
       ],
       [
-        1.338239,
-        103.932468
+        1.363299,
+        103.888191
       ],
       [
-        1.33825,
-        103.932514
+        1.363259,
+        103.888154
       ],
       [
-        1.338265,
-        103.932555
+        1.36322,
+        103.888136
       ],
       [
-        1.338277,
-        103.932594
+        1.363184,
+        103.888108
       ],
       [
-        1.338285,
-        103.932633
+        1.363153,
+        103.888066
       ],
       [
-        1.338296,
-        103.932668
+        1.363117,
+        103.888029
       ],
       [
-        1.338306,
-        103.932707
+        1.363081,
+        103.887993
       ],
       [
-        1.338321,
-        103.932752
+        1.363047,
+        103.887955
       ],
       [
-        1.338334,
-        103.932789
+        1.36301,
+        103.887921
       ],
       [
-        1.338354,
-        103.932812
+        1.362977,
+        103.88789
       ],
       [
-        1.338374,
-        103.932837
+        1.362943,
+        103.887841
       ],
       [
-        1.338389,
-        103.932861
+        1.362913,
+        103.887799
       ],
       [
-        1.338411,
-        103.9329
+        1.362891,
+        103.887754
       ],
       [
-        1.338435,
-        103.932933
+        1.36287,
+        103.887715
       ],
       [
-        1.338459,
-        103.932971
+        1.362849,
+        103.887676
       ],
       [
-        1.338483,
-        103.933001
+        1.36282,
+        103.887644
       ],
       [
-        1.338502,
-        103.933026
+        1.362782,
+        103.887615
       ],
       [
-        1.338526,
-        103.933057
+        1.362732,
+        103.887579
       ],
       [
-        1.33856,
-        103.933095
+        1.362684,
+        103.887554
       ],
       [
-        1.338585,
-        103.933135
+        1.362639,
+        103.887526
       ],
       [
-        1.338611,
-        103.933173
+        1.362598,
+        103.887491
       ],
       [
-        1.33864,
-        103.933202
+        1.362559,
+        103.887463
       ],
       [
-        1.338667,
-        103.933232
+        1.362522,
+        103.88743
       ],
       [
-        1.338695,
-        103.933262
+        1.362483,
+        103.887397
       ],
       [
-        1.338724,
-        103.933294
+        1.362448,
+        103.887368
       ],
       [
-        1.338755,
-        103.933317
+        1.362408,
+        103.887333
       ],
       [
-        1.338785,
-        103.933344
+        1.362373,
+        103.887298
       ],
       [
-        1.338821,
-        103.933371
+        1.362334,
+        103.887265
       ],
       [
-        1.338855,
-        103.933392
+        1.362297,
+        103.887229
       ],
       [
-        1.338892,
-        103.93341
+        1.36226,
+        103.887191
       ],
       [
-        1.338933,
-        103.933428
+        1.362218,
+        103.887155
       ],
       [
-        1.338973,
-        103.933437
+        1.362178,
+        103.887117
       ],
       [
-        1.339013,
-        103.933447
+        1.36214,
+        103.887081
       ],
       [
-        1.339056,
-        103.933452
+        1.362104,
+        103.887048
       ],
       [
-        1.339098,
-        103.933459
+        1.362065,
+        103.887005
       ],
       [
-        1.339139,
-        103.933464
+        1.362028,
+        103.88697
       ],
       [
-        1.339176,
-        103.933464
+        1.361997,
+        103.886924
       ],
       [
-        1.339221,
-        103.93347
+        1.36197,
+        103.886885
       ],
       [
-        1.339267,
-        103.933468
+        1.361934,
+        103.886849
       ],
       [
-        1.339309,
-        103.933462
+        1.361903,
+        103.886806
       ],
       [
-        1.339346,
-        103.933446
+        1.361866,
+        103.886773
       ],
       [
-        1.339377,
-        103.933435
+        1.361831,
+        103.886732
       ],
       [
-        1.339414,
-        103.93342
+        1.361798,
+        103.886691
       ],
       [
-        1.339452,
-        103.93341
+        1.361766,
+        103.886642
       ],
       [
-        1.339484,
-        103.933388
+        1.361728,
+        103.886606
       ],
       [
-        1.339517,
-        103.933365
+        1.36169,
+        103.886567
       ],
       [
-        1.339547,
-        103.933333
+        1.361652,
+        103.886529
       ],
       [
-        1.339573,
-        103.933312
+        1.361606,
+        103.886495
       ],
       [
-        1.339598,
-        103.933288
+        1.361557,
+        103.886473
       ],
       [
-        1.33963,
-        103.933257
+        1.361525,
+        103.886431
       ],
       [
-        1.339659,
-        103.933227
+        1.361501,
+        103.886375
       ],
       [
-        1.339691,
-        103.933197
+        1.361471,
+        103.886334
       ],
       [
-        1.339723,
-        103.933165
+        1.361432,
+        103.886299
       ],
       [
-        1.339753,
-        103.933138
+        1.361396,
+        103.886264
       ],
       [
-        1.339789,
-        103.933113
+        1.361365,
+        103.886221
       ],
       [
-        1.339823,
-        103.933095
+        1.361335,
+        103.886174
       ],
       [
-        1.339858,
-        103.933078
+        1.361304,
+        103.886135
       ],
       [
-        1.339897,
-        103.933056
+        1.361267,
+        103.886088
       ],
       [
-        1.339938,
-        103.933039
+        1.361224,
+        103.886037
       ],
       [
-        1.339975,
-        103.933027
+        1.36118,
+        103.886004
       ],
       [
-        1.340016,
-        103.933017
+        1.361164,
+        103.885949
       ],
       [
-        1.340059,
-        103.933017
+        1.361148,
+        103.885904
       ],
       [
-        1.340102,
-        103.933024
+        1.361111,
+        103.885866
       ],
       [
-        1.340148,
-        103.933026
+        1.361074,
+        103.885824
       ],
       [
-        1.340191,
-        103.933032
+        1.361033,
+        103.885783
       ],
       [
-        1.340225,
-        103.933042
+        1.360992,
+        103.885746
       ],
       [
-        1.340264,
-        103.933054
+        1.36095,
+        103.885709
       ],
       [
-        1.340302,
-        103.933066
+        1.360912,
+        103.885676
       ],
       [
-        1.340338,
-        103.933079
+        1.36087,
+        103.885641
       ],
       [
-        1.340373,
-        103.933088
+        1.36083,
+        103.885597
       ],
       [
-        1.340417,
-        103.933097
+        1.360791,
+        103.885543
       ],
       [
-        1.340459,
-        103.933101
+        1.360753,
+        103.885496
       ],
       [
-        1.340496,
-        103.933103
+        1.360722,
+        103.885443
       ],
       [
-        1.340533,
-        103.933102
+        1.360691,
+        103.885397
       ],
       [
-        1.340571,
-        103.933104
+        1.360659,
+        103.885345
       ],
       [
-        1.340609,
-        103.933106
+        1.360645,
+        103.885294
       ],
       [
-        1.340651,
-        103.9331
+        1.360626,
+        103.88525
       ],
       [
-        1.340677,
-        103.933112
+        1.360595,
+        103.885208
       ],
       [
-        1.340669,
-        103.933125
+        1.36055,
+        103.885164
       ],
       [
-        1.340639,
-        103.933124
+        1.360509,
+        103.88512
       ],
       [
-        1.340609,
-        103.933132
+        1.360466,
+        103.885083
       ],
       [
-        1.34057,
-        103.933132
+        1.360421,
+        103.885048
       ],
       [
-        1.340535,
-        103.933121
+        1.360376,
+        103.885019
       ],
       [
-        1.340511,
-        103.933111
+        1.360335,
+        103.884983
       ],
       [
-        1.340495,
-        103.93311
+        1.3603,
+        103.884941
       ],
       [
-        1.340467,
-        103.933109
+        1.360268,
+        103.884902
       ],
       [
-        1.340431,
-        103.933104
+        1.360234,
+        103.884864
       ],
       [
-        1.340403,
-        103.933099
+        1.36021,
+        103.88482
       ],
       [
-        1.340371,
-        103.933087
+        1.3602,
+        103.884776
       ],
       [
-        1.340332,
-        103.933075
+        1.360193,
+        103.884731
       ],
       [
-        1.340298,
-        103.933062
+        1.360191,
+        103.884695
       ],
       [
-        1.34026,
-        103.93305
+        1.360159,
+        103.884665
       ],
       [
-        1.340219,
-        103.933043
+        1.360121,
+        103.884647
       ],
       [
-        1.340181,
-        103.933034
+        1.360067,
+        103.884649
       ],
       [
-        1.340137,
-        103.933028
+        1.360015,
+        103.884646
       ],
       [
-        1.340101,
-        103.933025
+        1.359972,
+        103.884623
       ],
       [
-        1.340067,
-        103.933026
+        1.359937,
+        103.884602
       ],
       [
-        1.340041,
-        103.933036
+        1.359892,
+        103.884575
       ],
       [
-        1.340017,
-        103.933034
+        1.359848,
+        103.884543
       ],
       [
-        1.339987,
-        103.93304
+        1.359809,
+        103.884513
       ],
       [
-        1.339952,
-        103.933048
+        1.359774,
+        103.884479
       ],
       [
-        1.339916,
-        103.933064
+        1.359739,
+        103.88444
       ],
       [
-        1.339882,
-        103.933088
+        1.3597,
+        103.884404
       ],
       [
-        1.33985,
-        103.933109
+        1.359662,
+        103.884365
       ],
       [
-        1.339821,
-        103.933128
+        1.359636,
+        103.884322
       ],
       [
-        1.339794,
-        103.93315
+        1.359611,
+        103.884279
       ],
       [
-        1.339773,
-        103.933172
+        1.359586,
+        103.884233
       ],
       [
-        1.339739,
-        103.933196
+        1.35956,
+        103.884192
       ],
       [
-        1.339707,
-        103.933217
+        1.359534,
+        103.884153
       ],
       [
-        1.339679,
-        103.933243
+        1.359507,
+        103.884119
       ],
       [
-        1.339653,
-        103.933267
+        1.35948,
+        103.884083
       ],
       [
-        1.33963,
-        103.933293
+        1.359443,
+        103.884048
       ],
       [
-        1.339604,
-        103.933315
+        1.359401,
+        103.884013
       ],
       [
-        1.339574,
-        103.933344
+        1.359363,
+        103.883973
       ],
       [
-        1.339544,
-        103.933368
+        1.35933,
+        103.883935
       ],
       [
-        1.339514,
-        103.93339
+        1.3593,
+        103.883891
       ],
       [
-        1.339483,
-        103.933413
+        1.359272,
+        103.883852
       ],
       [
-        1.339447,
-        103.933432
+        1.359241,
+        103.883807
       ],
       [
-        1.33941,
-        103.933448
+        1.359216,
+        103.883762
       ],
       [
-        1.339362,
-        103.933458
+        1.359191,
+        103.883719
       ],
       [
-        1.33932,
-        103.933463
+        1.359162,
+        103.883687
       ],
       [
-        1.339278,
-        103.933469
+        1.359124,
+        103.883646
       ],
       [
-        1.33924,
-        103.93347
+        1.359091,
+        103.883602
       ],
       [
-        1.339202,
-        103.93347
+        1.359065,
+        103.883551
       ],
       [
-        1.339162,
-        103.933473
+        1.359038,
+        103.883505
       ],
       [
-        1.339127,
-        103.933471
+        1.359008,
+        103.883463
       ],
       [
-        1.339093,
-        103.933471
+        1.358975,
+        103.883424
       ],
       [
-        1.33906,
-        103.933463
+        1.358942,
+        103.883386
       ],
       [
-        1.339019,
-        103.933448
+        1.358903,
+        103.883355
       ],
       [
-        1.338978,
-        103.933435
+        1.35887,
+        103.883325
       ],
       [
-        1.338943,
-        103.93342
+        1.358837,
+        103.883292
       ],
       [
-        1.338904,
-        103.933407
+        1.358791,
+        103.883278
       ],
       [
-        1.338869,
-        103.933398
+        1.358749,
+        103.883248
       ],
       [
-        1.338838,
-        103.933381
+        1.358723,
+        103.883211
       ],
       [
-        1.338805,
-        103.933353
+        1.35872,
+        103.883165
       ],
       [
-        1.338774,
-        103.933323
+        1.358731,
+        103.883126
       ],
       [
-        1.338743,
-        103.933297
+        1.35871,
+        103.883085
       ],
       [
-        1.338717,
-        103.933267
+        1.358678,
+        103.883052
       ],
       [
-        1.338688,
-        103.933236
+        1.358647,
+        103.883049
       ],
       [
-        1.338661,
-        103.933207
+        1.358609,
+        103.883033
       ],
       [
-        1.338632,
-        103.933179
+        1.358568,
+        103.883008
       ],
       [
-        1.338604,
-        103.933149
+        1.358534,
+        103.882968
       ],
       [
-        1.338576,
-        103.933117
+        1.358502,
+        103.882922
       ],
       [
-        1.338547,
-        103.933094
+        1.358467,
+        103.882886
       ],
       [
-        1.338521,
-        103.933061
+        1.35844,
+        103.88286
       ],
       [
-        1.338499,
-        103.933031
+        1.358405,
+        103.882822
       ],
       [
-        1.338477,
-        103.932999
+        1.358362,
+        103.882784
       ],
       [
-        1.338452,
-        103.932969
+        1.358317,
+        103.882747
       ],
       [
-        1.338434,
-        103.932932
+        1.358278,
+        103.882712
       ],
       [
-        1.338414,
-        103.932897
+        1.358243,
+        103.88268
       ],
       [
-        1.338388,
-        103.932869
+        1.35821,
+        103.882642
       ],
       [
-        1.338361,
-        103.932837
+        1.358183,
+        103.882605
       ],
       [
-        1.338343,
-        103.932805
+        1.35815,
+        103.882572
       ],
       [
-        1.338326,
-        103.932773
+        1.358114,
+        103.882538
       ],
       [
-        1.338314,
-        103.932738
+        1.358083,
+        103.882498
       ],
       [
-        1.338296,
-        103.932704
+        1.358053,
+        103.882458
       ],
       [
-        1.33828,
-        103.932668
+        1.358017,
+        103.882421
       ],
       [
-        1.338267,
-        103.932633
+        1.357972,
+        103.882436
       ],
       [
-        1.338259,
-        103.932596
+        1.357944,
+        103.882472
       ],
       [
-        1.338248,
-        103.932561
+        1.357903,
+        103.882488
       ],
       [
-        1.338239,
-        103.932521
+        1.357873,
+        103.882455
       ],
       [
-        1.338227,
-        103.93248
+        1.357845,
+        103.882418
       ],
       [
-        1.338219,
-        103.932441
+        1.357816,
+        103.882382
       ],
       [
-        1.338213,
-        103.932401
+        1.357785,
+        103.882348
       ],
       [
-        1.338209,
-        103.932365
+        1.357755,
+        103.882311
       ],
       [
-        1.33821,
-        103.932325
+        1.35772,
+        103.882273
       ],
       [
-        1.338216,
-        103.932283
+        1.357682,
+        103.882244
       ],
       [
-        1.338219,
-        103.932241
+        1.357646,
+        103.882209
       ],
       [
-        1.338222,
-        103.932198
+        1.357612,
+        103.882178
       ],
       [
-        1.338231,
-        103.93216
+        1.357585,
+        103.882147
       ],
       [
-        1.338234,
-        103.932125
+        1.357552,
+        103.882117
       ],
       [
-        1.338236,
-        103.932085
+        1.35752,
+        103.882084
       ],
       [
-        1.338238,
-        103.932053
+        1.357487,
+        103.882046
       ],
       [
-        1.338243,
-        103.932013
+        1.357452,
+        103.88201
       ],
       [
-        1.338246,
-        103.93197
+        1.357415,
+        103.881974
       ],
       [
-        1.338249,
-        103.93193
+        1.357371,
+        103.881939
       ],
       [
-        1.338261,
-        103.931892
+        1.357334,
+        103.881891
       ],
       [
-        1.338266,
-        103.931853
+        1.357308,
+        103.881844
       ],
       [
-        1.338273,
-        103.931813
+        1.357277,
+        103.881805
       ],
       [
-        1.338285,
-        103.93178
+        1.357241,
+        103.881772
       ],
       [
-        1.338297,
-        103.931739
+        1.357208,
+        103.881731
       ],
       [
-        1.338306,
-        103.931699
+        1.357178,
+        103.881693
       ],
       [
-        1.338316,
-        103.931657
+        1.357141,
+        103.88165
       ],
       [
-        1.338325,
-        103.931619
+        1.357103,
+        103.881606
       ],
       [
-        1.338335,
-        103.931577
+        1.357072,
+        103.881563
       ],
       [
-        1.338341,
-        103.931542
+        1.357056,
+        103.881517
       ],
       [
-        1.338355,
-        103.931511
+        1.357031,
+        103.88147
       ],
       [
-        1.338371,
-        103.931475
+        1.357001,
+        103.881435
       ],
       [
-        1.338386,
-        103.931431
+        1.356961,
+        103.8814
       ],
       [
-        1.338395,
-        103.931388
+        1.356924,
+        103.881367
       ],
       [
-        1.338405,
-        103.931347
+        1.356893,
+        103.881324
       ],
       [
-        1.338417,
-        103.931314
+        1.356856,
+        103.881277
       ],
       [
-        1.33843,
-        103.931285
+        1.356821,
+        103.881233
       ],
       [
-        1.33844,
-        103.931255
+        1.356786,
+        103.881195
       ],
       [
-        1.338456,
-        103.931215
+        1.356748,
+        103.881162
       ],
       [
-        1.338464,
-        103.931172
+        1.356715,
+        103.881126
       ],
       [
-        1.338477,
-        103.931133
+        1.356685,
+        103.881089
       ],
       [
-        1.338489,
-        103.931094
+        1.356654,
+        103.881052
       ],
       [
-        1.338498,
-        103.931058
+        1.356624,
+        103.881016
       ],
       [
-        1.338509,
-        103.931022
+        1.356588,
+        103.880985
       ],
       [
-        1.338518,
-        103.930979
+        1.356551,
+        103.88095
       ],
       [
-        1.338531,
-        103.930942
+        1.35654,
+        103.880903
       ],
       [
-        1.338544,
-        103.930902
+        1.356545,
+        103.880865
       ],
       [
-        1.338549,
-        103.930859
+        1.356513,
+        103.880834
       ],
       [
-        1.338561,
-        103.930822
+        1.356477,
+        103.880802
       ],
       [
-        1.338574,
-        103.930786
+        1.356446,
+        103.880761
       ],
       [
-        1.338584,
-        103.93075
+        1.356416,
+        103.88072
       ],
       [
-        1.338598,
-        103.930711
+        1.356379,
+        103.880686
       ],
       [
-        1.338611,
-        103.930672
+        1.356345,
+        103.880652
       ],
       [
-        1.338622,
-        103.930638
+        1.356314,
+        103.880618
       ],
       [
-        1.338639,
-        103.9306
+        1.356282,
+        103.880576
       ],
       [
-        1.338652,
-        103.930561
+        1.356257,
+        103.88054
       ],
       [
-        1.338672,
-        103.930517
+        1.356227,
+        103.880508
       ],
       [
-        1.338685,
-        103.930478
+        1.356196,
+        103.880468
       ],
       [
-        1.33869,
-        103.930439
+        1.356161,
+        103.880426
       ],
       [
-        1.338702,
-        103.930406
+        1.356121,
+        103.880385
       ],
       [
-        1.338711,
-        103.930367
+        1.356076,
+        103.88035
       ],
       [
-        1.338722,
-        103.930333
+        1.356037,
+        103.880318
       ],
       [
-        1.338739,
-        103.930295
+        1.356003,
+        103.880283
       ],
       [
-        1.338753,
-        103.930255
+        1.355966,
+        103.880246
       ],
       [
-        1.338768,
-        103.930218
+        1.355934,
+        103.880207
       ],
       [
-        1.338779,
-        103.930181
+        1.3559,
+        103.880165
       ],
       [
-        1.338793,
-        103.930143
+        1.355866,
+        103.880128
       ],
       [
-        1.338799,
-        103.930107
+        1.355831,
+        103.880091
       ],
       [
-        1.338815,
-        103.93007
+        1.355799,
+        103.880056
       ],
       [
-        1.338826,
-        103.93003
+        1.355762,
+        103.880022
       ],
       [
-        1.338839,
-        103.929999
+        1.355733,
+        103.879982
       ],
       [
-        1.338851,
-        103.929961
+        1.355704,
+        103.879938
       ],
       [
-        1.338861,
-        103.929928
+        1.355672,
+        103.879903
       ],
       [
-        1.338873,
-        103.929887
+        1.355646,
+        103.87986
       ],
       [
-        1.33889,
-        103.929843
+        1.355629,
+        103.879818
       ],
       [
-        1.3389,
-        103.929805
+        1.355598,
+        103.879778
       ],
       [
-        1.338907,
-        103.929764
+        1.355563,
+        103.879738
       ],
       [
-        1.338915,
-        103.92973
+        1.355528,
+        103.879699
       ],
       [
-        1.338927,
-        103.929693
+        1.355499,
+        103.879664
       ],
       [
-        1.338941,
-        103.92965
+        1.355467,
+        103.879624
       ],
       [
-        1.338961,
-        103.929611
+        1.355434,
+        103.879581
       ],
       [
-        1.338973,
-        103.929576
+        1.355405,
+        103.879538
       ],
       [
-        1.338991,
-        103.92954
+        1.355368,
+        103.8795
       ],
       [
-        1.339005,
-        103.929502
+        1.355319,
+        103.879491
       ],
       [
-        1.339018,
-        103.929459
+        1.355264,
+        103.879482
       ],
       [
-        1.339032,
-        103.929424
+        1.355218,
+        103.879447
       ],
       [
-        1.339038,
-        103.929389
+        1.355181,
+        103.879404
       ],
       [
-        1.339053,
-        103.929348
+        1.355145,
+        103.879364
       ],
       [
-        1.339066,
-        103.929313
+        1.355108,
+        103.879324
       ],
       [
-        1.33908,
-        103.929278
+        1.355073,
+        103.879287
       ],
       [
-        1.339093,
-        103.929245
+        1.35504,
+        103.87925
       ],
       [
-        1.339103,
-        103.92921
+        1.355009,
+        103.879205
       ],
       [
-        1.339116,
-        103.929176
+        1.354978,
+        103.879168
       ],
       [
-        1.339128,
-        103.929141
+        1.354946,
+        103.879126
       ],
       [
-        1.33914,
-        103.929103
+        1.354911,
+        103.879089
       ],
       [
-        1.339151,
-        103.929072
+        1.354876,
+        103.87905
       ],
       [
-        1.339165,
-        103.92904
+        1.354847,
+        103.879
       ],
       [
-        1.339172,
-        103.929002
+        1.354819,
+        103.878952
       ],
       [
-        1.339182,
-        103.928964
+        1.354781,
+        103.878906
       ],
       [
-        1.339195,
-        103.928923
+        1.354749,
+        103.878858
       ],
       [
-        1.339206,
-        103.928884
+        1.354723,
+        103.87881
       ],
       [
-        1.339221,
-        103.928844
+        1.3547,
+        103.878766
       ],
       [
-        1.339234,
-        103.928808
+        1.354677,
+        103.87872
       ],
       [
-        1.339247,
-        103.928768
+        1.354668,
+        103.878669
       ],
       [
-        1.339261,
-        103.928737
+        1.354648,
+        103.878619
       ],
       [
-        1.339267,
-        103.928705
+        1.35462,
+        103.878575
       ],
       [
-        1.339279,
-        103.928668
+        1.354583,
+        103.878542
       ],
       [
-        1.339289,
-        103.928633
+        1.354537,
+        103.878508
       ],
       [
-        1.339302,
-        103.928602
+        1.354493,
+        103.878471
       ],
       [
-        1.33932,
-        103.928564
+        1.354465,
+        103.878424
       ],
       [
-        1.339336,
-        103.928529
+        1.35444,
+        103.878374
       ],
       [
-        1.339352,
-        103.928496
+        1.354423,
+        103.878324
       ],
       [
-        1.339364,
-        103.928457
+        1.35442,
+        103.878277
       ],
       [
-        1.339369,
-        103.92842
+        1.3544,
+        103.878227
       ],
       [
-        1.339375,
-        103.928383
+        1.354374,
+        103.878183
       ],
       [
-        1.339386,
-        103.928345
+        1.354344,
+        103.878145
       ],
       [
-        1.339392,
-        103.92831
+        1.354313,
+        103.8781
       ],
       [
-        1.339401,
-        103.928272
+        1.354282,
+        103.878063
       ],
       [
-        1.339412,
-        103.928236
+        1.354251,
+        103.878021
       ],
       [
-        1.339417,
-        103.928198
+        1.354208,
+        103.878002
       ],
       [
-        1.339431,
-        103.928162
+        1.354163,
+        103.877988
       ],
       [
-        1.339443,
-        103.928126
+        1.35411,
+        103.877962
       ],
       [
-        1.339451,
-        103.928086
+        1.35407,
+        103.877922
       ],
       [
-        1.339458,
-        103.928052
+        1.35404,
+        103.877877
       ],
       [
-        1.339464,
-        103.928013
+        1.354006,
+        103.877829
       ],
       [
-        1.339468,
-        103.927975
+        1.353971,
+        103.877787
       ],
       [
-        1.339478,
-        103.927936
+        1.353939,
+        103.877739
       ],
       [
-        1.339483,
-        103.927903
+        1.353913,
+        103.877696
       ],
       [
-        1.339491,
-        103.927864
+        1.353881,
+        103.877661
       ],
       [
-        1.339501,
-        103.927825
+        1.353854,
+        103.877619
       ],
       [
-        1.339509,
-        103.927779
+        1.353823,
+        103.877579
       ],
       [
-        1.339518,
-        103.927743
+        1.353794,
+        103.877544
       ],
       [
-        1.339527,
-        103.927704
+        1.353748,
+        103.87751
       ],
       [
-        1.339534,
-        103.927664
+        1.353715,
+        103.877467
       ],
       [
-        1.339541,
-        103.927626
+        1.35369,
+        103.877424
       ],
       [
-        1.339544,
-        103.927588
+        1.353652,
+        103.877386
       ],
       [
-        1.33954,
-        103.927548
+        1.353617,
+        103.877352
       ],
       [
-        1.339543,
-        103.927504
+        1.353585,
+        103.877314
       ],
       [
-        1.33954,
-        103.927463
+        1.353554,
+        103.877267
       ],
       [
-        1.339532,
-        103.927424
+        1.353525,
+        103.877222
       ],
       [
-        1.339523,
-        103.927382
+        1.353499,
+        103.877178
       ],
       [
-        1.339513,
-        103.927341
+        1.353468,
+        103.877141
       ],
       [
-        1.339497,
-        103.927305
+        1.353435,
+        103.877103
       ],
       [
-        1.33948,
-        103.927273
+        1.353403,
+        103.877068
       ],
       [
-        1.339461,
-        103.927238
+        1.353379,
+        103.877033
       ],
       [
-        1.339449,
-        103.927206
+        1.353349,
+        103.876995
       ],
       [
-        1.339436,
-        103.927171
+        1.353316,
+        103.876955
       ],
       [
-        1.33942,
-        103.927135
+        1.353281,
+        103.876911
       ],
       [
-        1.339399,
-        103.927101
+        1.353248,
+        103.876869
       ],
       [
-        1.339379,
-        103.927068
+        1.353218,
+        103.876833
       ],
       [
-        1.339358,
-        103.927034
+        1.353177,
+        103.876802
       ],
       [
-        1.339335,
-        103.927001
+        1.353146,
+        103.87676
       ],
       [
-        1.33932,
-        103.926957
+        1.353121,
+        103.876722
       ],
       [
-        1.339304,
-        103.926919
+        1.353086,
+        103.876677
       ],
       [
-        1.339284,
-        103.92688
+        1.353047,
+        103.876634
       ],
       [
-        1.33927,
-        103.92684
+        1.35301,
+        103.876593
       ],
       [
-        1.339255,
-        103.926804
+        1.352975,
+        103.876554
       ],
       [
-        1.339236,
-        103.926765
+        1.352948,
+        103.876506
       ],
       [
-        1.339217,
-        103.926729
+        1.352904,
+        103.876468
       ],
       [
-        1.339195,
-        103.926697
+        1.35285,
+        103.876449
       ],
       [
-        1.339178,
-        103.926662
+        1.352808,
+        103.87645
       ],
       [
-        1.339166,
-        103.926624
+        1.35275,
+        103.876408
       ],
       [
-        1.33915,
-        103.926588
+        1.352697,
+        103.876361
       ],
       [
-        1.339131,
-        103.926557
+        1.352654,
+        103.876315
       ],
       [
-        1.339114,
-        103.926525
+        1.352605,
+        103.876271
       ],
       [
-        1.339096,
-        103.926489
+        1.352559,
+        103.876228
       ],
       [
-        1.339075,
-        103.92645
+        1.352526,
+        103.876183
       ],
       [
-        1.339053,
-        103.926415
+        1.352501,
+        103.87613
       ],
       [
-        1.339035,
-        103.926382
+        1.35246,
+        103.87608
       ],
       [
-        1.339018,
-        103.92635
+        1.352416,
+        103.876039
       ],
       [
-        1.339,
-        103.926316
+        1.352376,
+        103.875999
       ],
       [
-        1.33898,
-        103.926282
+        1.352332,
+        103.875963
       ],
       [
-        1.338958,
-        103.926245
+        1.352284,
+        103.875927
       ],
       [
-        1.338942,
-        103.926214
+        1.35224,
+        103.87589
       ],
       [
-        1.338929,
-        103.926178
+        1.352189,
+        103.875851
       ],
       [
-        1.338911,
-        103.926137
+        1.35214,
+        103.875814
       ],
       [
-        1.33889,
-        103.926097
+        1.352093,
+        103.87577
       ],
       [
-        1.338871,
-        103.926055
+        1.352042,
+        103.87572
       ],
       [
-        1.338853,
-        103.926021
+        1.351981,
+        103.875678
       ],
       [
-        1.33884,
-        103.925981
+        1.35193,
+        103.875642
       ],
       [
-        1.338823,
-        103.925946
+        1.351879,
+        103.875603
       ],
       [
-        1.33881,
-        103.925916
+        1.351829,
+        103.875566
       ],
       [
-        1.338801,
-        103.925881
+        1.351787,
+        103.875523
       ],
       [
-        1.338794,
-        103.925842
+        1.351735,
+        103.875474
       ],
       [
-        1.338787,
-        103.925803
+        1.351689,
+        103.875429
       ],
       [
-        1.338783,
-        103.92576
+        1.351642,
+        103.875383
       ],
       [
-        1.338781,
-        103.925717
+        1.351605,
+        103.875335
       ],
       [
-        1.338774,
-        103.925675
+        1.35157,
+        103.875296
       ],
       [
-        1.338777,
-        103.925648
+        1.351541,
+        103.875257
       ],
       [
-        1.33878,
-        103.92562
+        1.35151,
+        103.875211
       ],
       [
-        1.338787,
-        103.925583
+        1.351481,
+        103.875163
       ],
       [
-        1.338792,
-        103.925539
+        1.35145,
+        103.875112
       ],
       [
-        1.338801,
-        103.925493
+        1.351395,
+        103.875063
       ],
       [
-        1.338807,
-        103.925457
+        1.351344,
+        103.87502
       ],
       [
-        1.338816,
-        103.925419
+        1.3513,
+        103.874982
       ],
       [
-        1.338827,
-        103.925385
+        1.351244,
+        103.874936
       ],
       [
-        1.338829,
-        103.925349
+        1.351202,
+        103.874886
       ],
       [
-        1.338848,
-        103.925311
+        1.351165,
+        103.874833
       ],
       [
-        1.338853,
-        103.925266
+        1.351128,
+        103.874793
       ],
       [
-        1.338862,
-        103.925227
+        1.351086,
+        103.874767
       ],
       [
-        1.338867,
-        103.92519
+        1.351037,
+        103.874701
       ],
       [
-        1.338875,
-        103.925154
+        1.351004,
+        103.874661
       ],
       [
-        1.338881,
-        103.925118
+        1.350976,
+        103.874624
       ],
       [
-        1.338895,
-        103.925089
+        1.350938,
+        103.874586
       ],
       [
-        1.338908,
-        103.925048
+        1.350898,
+        103.87455
       ],
       [
-        1.338918,
-        103.925009
+        1.350859,
+        103.874513
       ],
       [
-        1.338927,
-        103.92497
+        1.35082,
+        103.874472
       ],
       [
-        1.338934,
-        103.924934
+        1.350787,
+        103.874428
       ],
       [
-        1.338944,
-        103.924898
+        1.350755,
+        103.874379
       ],
       [
-        1.338955,
-        103.924858
+        1.350717,
+        103.874336
       ],
       [
-        1.338965,
-        103.924821
+        1.350691,
+        103.87428
       ],
       [
-        1.338977,
-        103.92478
+        1.350677,
+        103.874232
       ],
       [
-        1.338985,
-        103.924738
+        1.350653,
+        103.874194
       ],
       [
-        1.338993,
-        103.924699
+        1.350621,
+        103.874162
       ],
       [
-        1.338996,
-        103.924665
+        1.350566,
+        103.874126
       ],
       [
-        1.33901,
-        103.924631
+        1.350522,
+        103.87409
       ],
       [
-        1.339021,
-        103.924595
+        1.350475,
+        103.874055
       ],
       [
-        1.339033,
-        103.92455
+        1.35044,
+        103.874019
       ],
       [
-        1.339041,
-        103.92451
+        1.350401,
+        103.873978
       ],
       [
-        1.339051,
-        103.924468
+        1.350376,
+        103.873929
       ],
       [
-        1.339058,
-        103.924427
+        1.350362,
+        103.873883
       ],
       [
-        1.339062,
-        103.924396
+        1.350315,
+        103.873857
       ],
       [
-        1.339076,
-        103.924358
+        1.350249,
+        103.873839
       ],
       [
-        1.339089,
-        103.924313
+        1.350152,
+        103.873842
       ],
       [
-        1.339098,
-        103.924277
+        1.350119,
+        103.873811
       ],
       [
-        1.339105,
-        103.924239
+        1.350076,
+        103.873779
       ],
       [
-        1.339112,
-        103.9242
+        1.35003,
+        103.873744
       ],
       [
-        1.33912,
-        103.924164
+        1.349984,
+        103.873704
       ],
       [
-        1.339133,
-        103.924119
+        1.34997,
+        103.873635
       ],
       [
-        1.339146,
-        103.924072
+        1.349987,
+        103.873596
       ],
       [
-        1.339157,
-        103.924031
+        1.350015,
+        103.873566
       ],
       [
-        1.339163,
-        103.923993
+        1.350057,
+        103.873535
       ],
       [
-        1.339174,
-        103.923956
+        1.350127,
+        103.873494
       ],
       [
-        1.339182,
-        103.923916
+        1.350195,
+        103.87345
       ],
       [
-        1.339198,
-        103.923873
+        1.350253,
+        103.873417
       ],
       [
-        1.339209,
-        103.92383
+        1.350306,
+        103.873378
       ],
       [
-        1.339216,
-        103.923781
+        1.350344,
+        103.873346
       ],
       [
-        1.339221,
-        103.923742
+        1.35038,
+        103.873299
       ],
       [
-        1.339223,
-        103.923711
+        1.350409,
+        103.873263
       ],
       [
-        1.339229,
-        103.923679
+        1.350447,
+        103.873227
       ],
       [
-        1.33924,
-        103.923643
+        1.350497,
+        103.873174
       ],
       [
-        1.339249,
-        103.923608
+        1.350549,
+        103.87313
       ],
       [
-        1.339263,
-        103.923569
-      ],
-      [
-        1.339274,
-        103.923532
-      ],
-      [
-        1.339285,
-        103.923489
-      ],
-      [
-        1.339296,
-        103.923451
-      ],
-      [
-        1.339296,
-        103.923415
-      ],
-      [
-        1.33931,
-        103.923373
-      ],
-      [
-        1.339319,
-        103.923331
-      ],
-      [
-        1.33933,
-        103.923294
-      ],
-      [
-        1.339339,
-        103.923252
-      ],
-      [
-        1.33935,
-        103.923215
-      ],
-      [
-        1.33936,
-        103.923174
-      ],
-      [
-        1.339365,
-        103.923141
-      ],
-      [
-        1.339381,
-        103.923039
-      ],
-      [
-        1.339395,
-        103.922975
-      ],
-      [
-        1.33941,
-        103.92291
-      ],
-      [
-        1.33943,
-        103.922847
-      ],
-      [
-        1.339447,
-        103.922785
-      ],
-      [
-        1.33946,
-        103.922724
-      ],
-      [
-        1.339474,
-        103.922662
-      ],
-      [
-        1.339491,
-        103.922605
-      ],
-      [
-        1.339503,
-        103.922544
-      ],
-      [
-        1.339519,
-        103.922492
-      ],
-      [
-        1.339537,
-        103.922441
-      ],
-      [
-        1.339547,
-        103.922386
-      ],
-      [
-        1.339559,
-        103.922329
-      ],
-      [
-        1.339571,
-        103.922274
-      ],
-      [
-        1.33958,
-        103.922225
-      ],
-      [
-        1.33959,
-        103.922175
-      ],
-      [
-        1.339602,
-        103.92213
-      ],
-      [
-        1.339609,
-        103.922083
-      ],
-      [
-        1.339626,
-        103.92203
-      ],
-      [
-        1.339637,
-        103.921982
-      ],
-      [
-        1.339655,
-        103.921931
-      ],
-      [
-        1.339673,
-        103.921882
-      ],
-      [
-        1.339691,
-        103.921829
-      ],
-      [
-        1.339709,
-        103.921776
-      ],
-      [
-        1.339726,
-        103.921734
-      ],
-      [
-        1.339748,
-        103.921687
-      ],
-      [
-        1.339768,
-        103.921638
-      ],
-      [
-        1.339789,
-        103.92159
-      ],
-      [
-        1.33981,
-        103.921541
-      ],
-      [
-        1.339838,
-        103.921491
-      ],
-      [
-        1.339867,
-        103.921445
-      ],
-      [
-        1.339895,
-        103.921398
-      ],
-      [
-        1.339921,
-        103.921344
-      ],
-      [
-        1.339947,
-        103.921302
-      ],
-      [
-        1.339968,
-        103.921262
-      ],
-      [
-        1.339996,
-        103.92122
-      ],
-      [
-        1.340025,
-        103.921176
-      ],
-      [
-        1.340055,
-        103.921135
-      ],
-      [
-        1.34008,
-        103.92109
-      ],
-      [
-        1.34011,
-        103.921046
-      ],
-      [
-        1.340143,
-        103.921005
-      ],
-      [
-        1.340168,
-        103.920965
-      ],
-      [
-        1.340202,
-        103.920926
-      ],
-      [
-        1.34024,
-        103.920888
-      ],
-      [
-        1.340278,
-        103.920851
-      ],
-      [
-        1.340315,
-        103.920807
-      ],
-      [
-        1.340354,
-        103.920769
-      ],
-      [
-        1.340391,
-        103.920729
-      ],
-      [
-        1.340423,
-        103.920733
-      ],
-      [
-        1.340405,
-        103.920762
-      ],
-      [
-        1.340371,
-        103.9208
-      ],
-      [
-        1.340325,
-        103.920846
-      ],
-      [
-        1.340285,
-        103.920889
-      ],
-      [
-        1.340248,
-        103.920931
-      ],
-      [
-        1.340209,
-        103.920975
-      ],
-      [
-        1.340176,
-        103.921017
-      ],
-      [
-        1.340142,
-        103.921065
-      ],
-      [
-        1.340108,
-        103.921112
-      ],
-      [
-        1.340074,
-        103.92116
-      ],
-      [
-        1.340042,
-        103.921208
-      ],
-      [
-        1.340016,
-        103.921252
-      ],
-      [
-        1.339985,
-        103.921299
-      ],
-      [
-        1.339953,
-        103.921346
-      ],
-      [
-        1.339922,
-        103.921397
-      ],
-      [
-        1.339891,
-        103.921445
-      ],
-      [
-        1.339864,
-        103.921491
-      ],
-      [
-        1.339837,
-        103.921541
-      ],
-      [
-        1.339809,
-        103.921589
-      ],
-      [
-        1.339788,
-        103.921646
-      ],
-      [
-        1.339766,
-        103.921694
-      ],
-      [
-        1.339742,
-        103.921741
-      ],
-      [
-        1.339726,
-        103.921789
-      ],
-      [
-        1.339708,
-        103.921838
-      ],
-      [
-        1.33969,
-        103.921891
-      ],
-      [
-        1.339675,
-        103.921947
-      ],
-      [
-        1.33966,
-        103.922006
-      ],
-      [
-        1.339645,
-        103.922062
-      ],
-      [
-        1.339624,
-        103.922118
-      ],
-      [
-        1.339611,
-        103.92217
-      ],
-      [
-        1.3396,
-        103.922224
-      ],
-      [
-        1.33959,
-        103.922283
-      ],
-      [
-        1.339575,
-        103.922341
-      ],
-      [
-        1.339562,
-        103.922395
-      ],
-      [
-        1.339553,
-        103.922455
-      ],
-      [
-        1.339539,
-        103.922512
-      ],
-      [
-        1.339525,
-        103.922565
-      ],
-      [
-        1.339514,
-        103.922621
-      ],
-      [
-        1.339503,
-        103.922674
-      ],
-      [
-        1.339488,
-        103.922734
-      ],
-      [
-        1.339478,
-        103.922784
-      ],
-      [
-        1.339463,
-        103.922838
-      ],
-      [
-        1.339451,
-        103.922897
-      ],
-      [
-        1.339441,
-        103.922954
-      ],
-      [
-        1.339435,
-        103.923008
-      ],
-      [
-        1.339439,
-        103.92309
+        1.35059,
+        103.873086
       ]
     ]
   }

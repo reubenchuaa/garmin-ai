@@ -1,31 +1,31 @@
-_Updated: Tuesday, 15 Dec 2026 at 07:14 PM SGT_
+_Updated: Tuesday, 15 Dec 2026 at 10:44 PM SGT_
 
-**Sub 4:00 is still provisional: Garmin's marathon prediction is 4:08 (~8 min to find), but the 8km long run on Monday shows the engine is building.**
+**Sub 4:00 is still provisional: Garmin predicts a 4:07 marathon (about 7 min to find), but the 8km on Monday and tonight's 5.5km show the base is building well.**
 
 **What your data says**
-355 days to BYD. Last 7 days: 13.0km over 2 runs; last 28 days: 36.7km over 7 runs, longest 8.0km. ACWR is 0.5 (LOW, acute 111 vs chronic 219), so there is headroom to build steadily. Resting HR has run 60-68 all week, well above your ~47 baseline, so keep every run easy and cut it short if you feel flat.
+355 days to BYD. Last 7 days: 18.5km over 3 runs; last 28 days: 42.2km over 8 runs, longest 8.0km. ACWR is 1.1 (OPTIMAL, acute 246 vs chronic 219), Training Readiness 87 and VO2max 58. Resting HR is 60-63 the last 3 days, still well above your ~47 baseline, so keep easy days truly easy. Tonight's average HR of 140 was over the 135 cap, so slow down next time.
 
 **Today's session**
-Easy run 4 km, HR cap 135 (RPE 3-4), then 10 min core. Purpose: bank aerobic volume the week after your long run came early.
+- Easy run 5.52km (avg HR 140): DONE ✅. No more running today.
+- Optional: 10 min core before bed. Purpose: trunk strength for late-marathon form.
 
 **3-Day Plan**
-- Today (Tuesday, 15 December 2026): Easy run 4 km + core
-- Tomorrow: Gym legs + glutes, balance + knee care
-- Day after: Mobility 10 min (the Thursday run is dropped because the 8km long run already came on Monday)
+- Today (Tuesday, 15 December 2026): Easy run DONE ✅; core optional
+- Tomorrow: Gym legs + glutes, then balance + knee care (step-downs, glute work)
+- Day after: Mobility 10 min only. The Thursday run is dropped because you already did your long run early and this week is at ~13.5km.
 
 **Running Build**
-- This week: 8.0km done + 4km today = 12km, then a 4km easy run Saturday for ~16km. The last 7 days were 13.0km, so this is a slightly bigger jump, justified by ACWR 0.5.
-- Next long run: 8km on Sat 26 Dec.
+- This week: 13.5km so far (8.0 + 5.52) against last week's 10.6km. That is already past the ~10% rise, so hold here and add no more midweek km.
+- Next long run: Saturday 19 Dec, 8km easy at HR ≤135 (the long run was done early on Monday).
 
 **Fuel**
-Yesterday burned 2339 kcal. Today's target is ~2400 kcal to maintain weight and fuel training, with ~100g protein and no deficit.
-- Breakfast: kaya toast set — ~450 kcal
-- Lunch: chicken rice — ~600 kcal
+Yesterday burned 2339 kcal; today's run so far 306 kcal. Eat ~2450 kcal today to maintain and fuel training (no deficit), with 90-110g protein.
+- Breakfast: kaya toast set + soy milk — ~550 kcal
+- Lunch: economy rice 1 meat 2 veg — ~600 kcal
 - Snack: banana + yogurt — ~255 kcal
-- Dinner: economy rice 1 meat 2 veg (add an egg) — ~600 kcal
-- Evening: roti prata 2pc + curry, soy milk — ~500 kcal
-
-Total ≈ 2405 kcal. Today's run burns roughly one roti prata set (~400 kcal).
+- Dinner: chicken rice — ~600 kcal
+- Evening: Milo dinosaur + soy milk — ~450 kcal
+Total ≈ 2455 kcal. Tonight's 306 kcal run is about one Milo dinosaur (350).
 
 **Coach's take**
-You ran 8km at HR 131 and your ACWR is only 0.5, so the base is there: stack easy weeks and the 4:08 prediction will move.
+A 58 VO2max, ACWR 1.1 and a Garmin HM prediction of 1:51 say the engine is there; keep the easy days easy and sub 4:00 becomes a matter of patience.
