@@ -1,9 +1,9 @@
-_Updated: Tuesday, 15 Dec 2026 at 10:44 PM SGT_
+_Updated: Tuesday, 15 Dec 2026 at 10:46 PM SGT_
 
 **Sub 4:00 is still provisional: Garmin predicts a 4:07 marathon (about 7 min to find), but the 8km on Monday and tonight's 5.5km show the base is building well.**
 
 **What your data says**
-355 days to BYD. Last 7 days: 18.5km over 3 runs; last 28 days: 42.2km over 8 runs, longest 8.0km. ACWR is 1.1 (OPTIMAL, acute 246 vs chronic 219), Training Readiness 87 and VO2max 58. Resting HR is 60-63 the last 3 days, still well above your ~47 baseline, so keep easy days truly easy. Tonight's average HR of 140 was over the 135 cap, so slow down next time.
+355 days to BYD. Last 7 days: 18.5km over 3 runs; last 28 days: 42.2km over 8 runs, longest 8.0km. ACWR is 1.1 (OPTIMAL, acute 246 vs chronic 219), Training Readiness 61 (MODERATE, down from 87 this morning) and VO2max 58. Resting HR is 60-63 the last 3 days, still well above your ~47 baseline, so keep easy days truly easy. Tonight's average HR of 140 was over the 135 cap, so slow down next time.
 
 **Today's session**
 - Easy run 5.52km (avg HR 140): DONE ✅. No more running today.
