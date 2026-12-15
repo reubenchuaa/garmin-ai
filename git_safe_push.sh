@@ -80,7 +80,7 @@ safe_pull() {
         git stash --quiet --include-untracked 2>/dev/null || true
     fi
 
-    git fetch --quiet origin 2>/dev/null || true
+    perl -e 'alarm 90; exec @ARGV' git fetch --quiet origin 2>/dev/null || true
 
     # Only integrate if the remote actually has commits we lack.
     if [ "$(git rev-list --count HEAD..origin/main 2>/dev/null || echo 0)" -gt 0 ]; then
@@ -134,7 +134,7 @@ push_if_ahead() {
             echo "  [git] In sync with origin, nothing to push"
             return 0
         fi
-        if git push --quiet 2>/dev/null; then
+        if perl -e 'alarm 120; exec @ARGV' git push --quiet 2>/dev/null; then
             echo "  [git] Push successful"
             return 0
         fi
