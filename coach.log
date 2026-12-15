@@ -928,3 +928,27 @@ No workout to push
 Using Claude coach note...
 Generating dashboard...
 Dashboard written → /Users/amandakoh/garmin-ai/docs/index.html
+Updating 61c23461..1306f9a4
+Fast-forward
+ docs/index.html               |  50 ++++++-------
+ garmin/data.json              | 161 +++++++++++++++++++++++++++++++++++++++---
+ garmin/data.json.bak          | 161 +++++++++++++++++++++++++++++++++++++++---
+ garmin/wellness_2026-12-12.md |   8 +--
+ garmin/wellness_2026-12-13.md |  22 ++++++
+ 5 files changed, 351 insertions(+), 51 deletions(-)
+ create mode 100644 garmin/wellness_2026-12-13.md
+[main b689578a] reconcile: regenerate dashboard
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Fetching data for: 2026-12-11 → 2026-12-13
+
+  Activity: activity_2026-12-11_25361605204.md
+  Wellness: wellness_2026-12-11.md
+  Wellness: wellness_2026-12-12.md
+  Wellness: wellness_2026-12-13.md
+  Training status: RECOVERY_2, ACWR: 0.4
+  Race predictions — HM: 1:52:10
+
+All data saved to garmin/data.json
+Markdown notes written: 4 files
+  [auth] Token OK — refresh token valid for 23 more days
