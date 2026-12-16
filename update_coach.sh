@@ -266,8 +266,13 @@ validate_coach_note() {
 }
 
 # --- Preflight: check Claude is logged in before attempting anything ---
-if ! "$CLAUDE" --version > /dev/null 2>&1 || perl -e 'alarm 60; exec @ARGV' "$CLAUDE" --dangerously-skip-permissions -p "ping" 2>&1 | grep -qi "not logged in\|login\|auth"; then
-  echo "  [coach] ERROR: Claude CLI not logged in — skipping coach note update entirely"
+# Real test: Claude must answer a trivial prompt (exit 0 and reply contains "pong").
+# The old check grepped for the words "login"/"auth" anywhere in the output, which gave false "not logged in".
+PING_OUT=$(perl -e 'alarm 90; exec @ARGV' "$CLAUDE" -p "Reply with the single word: pong" 2>&1)
+PING_RC=$?
+if [ $PING_RC -ne 0 ] || ! echo "$PING_OUT" | grep -qi "pong"; then
+  echo "  [coach] ERROR: Claude check failed (exit $PING_RC): $(echo "$PING_OUT" | head -2 | tr '\n' ' ' | cut -c1-200)"
+  osascript -e 'display notification "Coach note not updated: Claude check failed. Run: claude /login" with title "Garmin AI Coach"' 2>/dev/null || true
   # Do NOT re-stamp the existing note; leave it unchanged so the stale timestamp is obvious
   $PYTHON generate_dashboard.py 2>/dev/null
   /bin/bash "$REPO/git_safe_push.sh" "coach-skip: not logged in $(date '+%Y-%m-%d %H:%M')" docs/index.html 2>/dev/null
