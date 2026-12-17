@@ -1,32 +1,31 @@
-_Updated: Wednesday, 16 Dec 2026 at 11:28 PM SGT_
+_Updated: Thursday, 17 Dec 2026 at 03:07 PM SGT_
 
-**Garmin predicts 4:07:38 for the marathon: 7:38 (about 11 s/km) off sub 4:00, with 354 days to close it**
+**Garmin predicts 4:07:49 for the marathon: 7:49 (about 11 s/km) off sub 4:00, with 353 days to close it. Treat sub 4:00 as provisional until a half-marathon tune-up backs it.**
 
 **What your data says**
-354 days to BYD. You ran 18.5 km over 3 runs in the last 7 days and 42.2 km over 8 runs in the last 28, longest 8.0 km (Mon's treadmill run). ACWR is 0.9 (optimal), VO2max is 58.0, and Training Readiness is 75. Resting HR is 62. That matches your own 7-day average of 63, so it isn't a red flag, but it means the "~47" reference is out of date. Tue's easy run averaged HR 140, 5 over the cap. There's been no sleep or HRV data for a week: wear the watch overnight.
+353 days to BYD. You ran 18.5 km over 3 runs in the last 7 days and 37.0 km over 7 runs in the last 28, longest 8.0 km (Mon's treadmill run). ACWR is 0.7 (low, acute 168 vs chronic 219), VO2max 58.0, Training Readiness 79. Resting HR is 62, in line with your 7-day average of 63, so it's not a spike, but it's 15 above the ~47 reference: keep today truly easy. Tue's run averaged HR 140, over the cap. Still no sleep data: wear the watch overnight.
 
 **Today's session**
-Gym: legs + glutes. Goblet squat, leg press, RDL and split squat, 3x8-10 at RPE 7, plus single-leg step-downs and Copenhagen plank for balance and knee care. Purpose: build muscle, protect the medial knee.
+Easy run 3 km at HR ≤135 (walk breaks are fine to hold it), then Mobility 10 min for hips, calves and ankles. Purpose: aerobic volume without adding to a week that's already up.
 
 **3-Day Plan**
-- Today (Wednesday, 16 December 2026): Gym: legs + glutes, then Balance + knee care
-- Tomorrow: Easy run 3 km at HR ≤135, then Mobility 10 min
-- Day after: Rest day
+- Today (Thursday, 17 December 2026): Easy run 3 km at HR ≤135, then Mobility 10 min
+- Tomorrow: Rest day
+- Day after: Core + Mobility 10 min (no second long run, Mon's 8 km covered it)
 
 **Running Build**
-- This week (Mon–Sun): 13.5 km done, ~16.5 km after Thu. Last week was 10.6 km, so this week is already well past +10%. Mon's 8 km was this week's long run, so Saturday becomes core + mobility, not another long run.
-- Next long run: Sat 26 Dec, 8 km at HR ≤135. Hold until the jump settles.
+- This week (Mon–Sun): 13.5 km done, ~16.5 km after today, against 10.6 km last week. That's well past +10%, so no more running until Tuesday.
+- Next long run: Sat 26 Dec, 8 km at HR ≤135. Low ACWR means you can resume building next week once this jump settles.
 
 **Fuel**
-Yesterday you burned 2,715 kcal (927 active). Today's target is about 2,600 kcal with ~110 g protein, protein-forward for legs day. No deficit.
-- Breakfast: kaya toast set + kopi — ~565 kcal
-- Lunch: chicken rice, extra chicken + soy milk — ~750 kcal
+Yesterday you burned 1,995 kcal. Today is a run day, so target ~2,450 kcal to maintain and fuel training, with ~100 g protein.
+- Breakfast: kaya toast set + soy milk — ~550 kcal
+- Lunch: chicken rice, extra chicken — ~700 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice, 2 meat + 1 veg — ~700 kcal
-- Evening: yogurt + soy milk + banana — ~355 kcal
-- Total ≈ 2,625 kcal
+- Dinner: economy rice 1-meat-2-veg + tofu — ~700 kcal
+- Evening: soy milk + 2 boiled eggs — ~250 kcal
 
-Yesterday's 927 active kcal ≈ 1½ plates of chicken rice.
+Total ≈ 2,455 kcal. Today's 3 km burns about one kopi plus a banana (~220 kcal).
 
 **Coach's take**
-A VO2max of 58 and a 1:51:50 half prediction say sub 4:00 is realistic. What's missing is aerobic durability, so keep the easy runs truly easy and let consistency close the 7½ minutes.
+A 58.0 VO2max already has Garmin within 8 minutes of sub 4:00. Twelve months of patient, capped easy miles is how you close that gap.
