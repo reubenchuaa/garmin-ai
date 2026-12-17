@@ -1,12 +1,12 @@
-_Updated: Thursday, 17 Dec 2026 at 03:56 PM SGT_
+_Updated: Thursday, 17 Dec 2026 at 04:27 PM SGT_
 
 **Garmin predicts 4:07:49 for the marathon: 7:49 (about 11 s/km) off sub 4:00, with 353 days to close it**
 
 **What your data says**
-353 days to BYD. You ran 18.5 km over 3 runs in the last 7 days and 37.0 km over 7 runs in the last 28, longest 8.0 km (Mon's treadmill run). ACWR is 0.7 (low; acute 168 vs chronic 219), VO2max 58.0, Training Readiness 79, body battery 79. Resting HR is 62, 15 bpm above the ~47 reference: steady for weeks (60–68), so it looks like a baseline shift rather than a spike, but it breaks the +5 rule, so everything stays easy.
+353 days to BYD. You ran 18.5 km over 3 runs in the last 7 days and 37.0 km over 7 runs in the last 28, longest 8.0 km (Mon's treadmill run). ACWR is 0.7 (low; acute 168 vs chronic 219), VO2max 58.0, Training Readiness 79. Resting HR is 62, 15 bpm above the ~47 reference: steady at 60–68 for a week, so it looks like a baseline shift rather than a spike, but it breaks the +5 rule, so everything stays easy.
 
 **Today's session**
-Easy run 3 km outdoors at HR ≤135, then Mobility 10 min. Tue's run averaged HR 140, so take walk breaks to hold the cap. Purpose: aerobic base and heat exposure (acclimation 72% and falling) without piling onto a week that's already up.
+Easy run 3 km outdoors at HR ≤135, then Mobility 10 min. Tue's run averaged HR 140, so walk briefly whenever you drift over the cap. Purpose: aerobic base and heat exposure (acclimation 72% and falling) without piling onto a week that's already up.
 
 **3-Day Plan**
 - Today (Thursday, 17 December 2026): Easy run 3 km at HR ≤135, then Mobility 10 min
@@ -18,7 +18,7 @@ Easy run 3 km outdoors at HR ≤135, then Mobility 10 min. Tue's run averaged HR
 - Next long run: Sat 26 Dec, 8 km at HR ≤135.
 
 **Fuel**
-Yesterday you burned 1,995 kcal (207 active, BMR 1,788). Today's target is about 2,350 kcal with ~100 g protein. Maintenance, no deficit.
+Yesterday you burned 1,995 kcal (207 active, BMR 1,788). Today's target is about 2,350 kcal with ~100 g protein: maintenance, no deficit.
 - Breakfast: kaya toast set + kopi — ~565 kcal
 - Lunch: chicken rice + soy milk — ~700 kcal
 - Snack: yogurt + banana — ~255 kcal
