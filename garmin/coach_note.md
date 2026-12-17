@@ -1,9 +1,9 @@
-_Updated: Thursday, 17 Dec 2026 at 08:27 PM SGT_
+_Updated: Thursday, 17 Dec 2026 at 08:58 PM SGT_
 
 **Garmin predicts 4:07:31 for the marathon: 7:31 (~11 s/km) off sub 4:00, with 353 days to close it**
 
 **What your data says**
-353 days to BYD. 23.5 km over 4 runs in the last 7 days, 42.0 km over 8 runs in 28, longest 8.0 km (Mon treadmill). ACWR 0.8 (optimal; acute 189 vs chronic 219), VO2max 58.0, Training Readiness 76–79 today. Resting HR has sat at 60–68 all week (62 today), well above the ~47 reference; stable, but it breaks the +5 rule, so everything stays easy.
+353 days to BYD. 23.5 km over 4 runs in the last 7 days, 42.0 km over 8 runs in 28, longest 8.0 km (Mon treadmill). ACWR 0.8 (optimal; acute 189 vs chronic 219), VO2max 58.0, Training Readiness 76–79 today. Resting HR has sat at 60–68 all week (62 today, 7-day avg 63), well above the ~47 reference: stable, but it breaks the +5 rule, so everything stays easy.
 
 **Today's session**
 DONE ✅ Treadmill easy run: 5.0 km in 30.1 min, avg HR 117. Textbook easy, far under the 135 cap. Still to do: Mobility 10 min (hips, calves, ankles). No more running today.
@@ -29,4 +29,4 @@ Yesterday you burned 1,995 kcal (207 active, BMR 1,788); today's run added 192 k
 Today's 192 kcal run ≈ half a plate of wanton mee.
 
 **Coach's take**
-Garmin already puts your half at 1:51:46 off just 42 km a month. Bank patient easy kilometres and sub 4:00 is a realistic target, not a stretch.
+VO2max 58 and a 1:51:46 half prediction say the engine is already there; bank the easy kilometres patiently and sub 4:00 becomes a durability question, not a fitness one.
