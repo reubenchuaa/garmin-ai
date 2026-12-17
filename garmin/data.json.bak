@@ -46855,14 +46855,14 @@
       "qualifyingDive": false,
       "activityUUID": "17fc1f05-7cd7-4206-9bca-6557fb96015a",
       "pr": false,
-      "decoDive": false,
-      "elevationCorrected": false,
-      "atpActivity": false,
+      "favorite": false,
       "purposeful": false,
+      "parent": false,
+      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
-      "favorite": false,
-      "parent": false
+      "elevationCorrected": false,
+      "atpActivity": false
     }
   ],
   "wellness": [
@@ -702606,20 +702606,20 @@
     {
       "date": "2026-12-17",
       "wellness": {
-        "totalSteps": 6646,
-        "totalDistanceMeters": 5158,
-        "averageStressLevel": 31,
+        "totalSteps": 13977,
+        "totalDistanceMeters": 11787,
+        "averageStressLevel": 33,
         "maxStressLevel": 88,
         "bodyBatteryHighestValue": 94,
-        "bodyBatteryLowestValue": 57,
-        "floorsAscended": 10,
+        "bodyBatteryLowestValue": 45,
+        "floorsAscended": 11,
         "restingHeartRate": 62,
-        "maxAvgHeartRate": 107,
+        "maxAvgHeartRate": 123,
         "minAvgHeartRate": 58,
-        "moderateIntensityMinutes": 0,
+        "moderateIntensityMinutes": 29,
         "vigorousIntensityMinutes": 0,
-        "activeKilocalories": 138,
-        "totalKilocalories": 1356
+        "activeKilocalories": 355,
+        "totalKilocalories": 1918
       },
       "sleep": {
         "dailySleepDTO": {
@@ -706273,7 +706273,7 @@
       "race_pred_10k": "49:14",
       "race_pred_hm": "1:51:46",
       "race_pred_marathon": "4:07:31",
-      "avg_respiration": 12.0,
+      "avg_respiration": 13.0,
       "sleep_respiration": null,
       "avg_spo2": null
     }
