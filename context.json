@@ -21,7 +21,8 @@
     "Gym: Snap Fitness Buangkok (across the road) — available for squats, leg press, core, cable work.",
     "Shoe rotation: ASICS GEL-KAYANO 31 for easy runs; DYNAFISH XIAONIAN (lightweight) for intervals/time trial and time trials. Xiaonian is already broken in.",
     "Watch: Garmin logs strength_training / hiit / cardio activities — use them (reps/duration/load) for strength-session tracking. IGNORE walking activities (company project, not training).",
-    "PLANNED: 27km very slow long run on Fri 1 Jan 2027 (his choice; longest recent run 8km on 14 Dec, Sep peak 18km). Build up: long run 10-11km on Sat 19 Dec, 13-14km on Sat 26 Dec, keep all other runs easy (HR<=135) and no hard sessions 29-31 Dec (rest or 3-4km shakeout on 31 Dec). Race-style plan for the day: run/walk 9 min run + 1 min walk from the start, HR<=135 (~7:15-7:45/km, ~3:20-3:40h), start ~6am, carb breakfast 2h before, 30-60g carbs/hr from 45 min, electrolytes, Kayano 31. Bail-out at 20km if anything feels off; any knee pain = stop. After: 3-4 easy/rest days, no hard work until ~6 Jan. Remind him of fuel/kit prep in the days before."
+    "PLANNED: 27km very slow long run on Fri 1 Jan 2027 (his choice; longest recent run 8km on 14 Dec, Sep peak 18km). Build up: long run 10-11km on Sat 19 Dec, 13-14km on Sat 26 Dec, keep all other runs easy (HR<=135) and no hard sessions 29-31 Dec (rest or 3-4km shakeout on 31 Dec). Race-style plan for the day: run/walk 9 min run + 1 min walk from the start, HR<=135 (~7:15-7:45/km, ~3:20-3:40h), start ~6am, carb breakfast 2h before, 30-60g carbs/hr from 45 min, electrolytes, Kayano 31. Bail-out at 20km if anything feels off; any knee pain = stop. After: 3-4 easy/rest days, no hard work until ~6 Jan. Remind him of fuel/kit prep in the days before.",
+    "GOAL TRACKING: train toward sub 4:00 using marathon.checkpoints in this file. In the note, say plainly whether he is on track for the next checkpoint; if behind, adjust without cramming (10% rule still applies). Never promise sub 4:00; buffers are estimates."
   ],
   "training_phases": [
     {
@@ -171,6 +172,12 @@
   "marathon": {
     "event": "BYD Singapore International Marathon 2027",
     "date_note": "5 Dec 2027 is an ESTIMATE (first Sunday of December). Not announced - confirm when published.",
-    "goal": "sub 4:00 = 5:41/km. Provisional: re-check with a half-marathon tune-up around Jul/Aug and an Oct long run."
+    "goal": "Sub 4:00 (5:41/km). Fallback 4:10 (5:55/km). Decide race pace after the half-marathon tune-up.",
+    "checkpoints": [
+      "Long run: 16km by end Mar, 20km by mid Jun, 28-32km x2-3 in Oct-Nov.",
+      "Half-marathon tune-up Jul/Aug 2027: target 1:49 or faster (x2.2 = 4:00). Around 1:55 means switch to the 4:10 fallback.",
+      "Garmin marathon prediction: about 3:46 or better by Oct 2027 (3:46 +6% conservative buffer = 4:00). Was 4:07 on 18 Dec 2026, 3:49 in Oct 2026.",
+      "Marathon-pace runs (5:41/km) from Jun: up to 16-20km continuous at MP by Oct, HR settling under ~160."
+    ]
   }
 }
