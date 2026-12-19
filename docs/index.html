@@ -78,8 +78,8 @@ tr:last-child td{border-bottom:none}
   <h1>🏃 Reuben · Training Dashboard</h1>
   <div class="sub">BYD Singapore International Marathon (date estimated) · Sub 4:00 (5:41/km)</div>
   <div class="pills">
-    <span class="pill pill-blue">🏃 352 days to BYD Marathon (est. 5 Dec 2027)</span>
-    <span class="pill pill-green">Synced 19 Dec 2026 04:21 AM SGT</span>
+    <span class="pill pill-blue">🏃 351 days to BYD Marathon (est. 5 Dec 2027)</span>
+    <span class="pill pill-green">Synced 19 Dec 2026 08:02 AM SGT</span>
   </div>
 </div>
 </div>
@@ -279,12 +279,12 @@ wk.innerHTML=h;
 </div>
 
 <script>
-const LB=["12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18"];
+const LB=["12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19"];
 const opt=(ymin,ymax)=>({"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"min":ymin,"max":ymax}}});
-new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[81,81,91,87,63,84,91,75,93,93,90,89,94,91],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[21,46,26,22,18,36,24,36,38,37,27,31,45,47],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
-new Chart(document.getElementById('tr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Readiness","data":[90,94,52,75,81,85,67,77,87,76,61,75,76,79],"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
-new Chart(document.getElementById('rhr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"RHR","data":[62,66,65,67,67,61,68,65,60,62,63,62,62,63],"borderColor":"#ef4444","backgroundColor":"rgba(239,68,68,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
-new Chart(document.getElementById('stress'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Stress","data":[41,37,42,41,36,28,44,36,26,35,38,34,33,35],"borderColor":"#a855f7","backgroundColor":"rgba(168,85,247,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[81,91,87,63,84,91,75,93,93,90,89,94,91,null],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[46,26,22,18,36,24,36,38,37,27,31,45,47,null],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('tr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Readiness","data":[94,52,75,81,85,67,77,87,76,61,75,76,79,null],"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('rhr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"RHR","data":[66,65,67,67,61,68,65,60,62,63,62,62,63,null],"borderColor":"#ef4444","backgroundColor":"rgba(239,68,68,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
+new Chart(document.getElementById('stress'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Stress","data":[37,42,41,36,28,44,36,26,35,38,34,33,35,null],"borderColor":"#a855f7","backgroundColor":"rgba(168,85,247,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
 new Chart(document.getElementById('sleep'),{"type":"bar","data":{"labels":LB,"datasets":[{"label":"Deep","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#1e40af"},{"label":"Light","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#60a5fa"},{"label":"REM","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#a78bfa"},{"label":"Awake","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#f87171"}]},"options":{"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},"scales":{"x":{"stacked":true,"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"stacked":true,"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"beginAtZero":true}}}});
 new Chart(document.getElementById('hrv'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"HRV","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"borderColor":"#14b8a6","backgroundColor":"rgba(20,184,166,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
 new Chart(document.getElementById('mileage'),{"type":"bar","data":{"labels":["Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26"],"datasets":[{"label":"km","data":[153.3, 50.7, 78.4, 8.0, 28.3, 34.9],"backgroundColor":"rgba(59,130,246,.6)","borderColor":"#3b82f6","borderWidth":1,"borderRadius":4}]},"options":{"responsive":true,"plugins":{"legend":{"display":false}},"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"beginAtZero":true}}}});
