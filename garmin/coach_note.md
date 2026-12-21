@@ -1,4 +1,4 @@
-_Updated: Monday, 21 Dec 2026 at 02:32 PM SGT_
+_Updated: Monday, 21 Dec 2026 at 03:03 PM SGT_
 
 **Garmin predicts 4:07:06, ~7 min (~10 s/km) off sub 4:00, with 349 days to go. The engine is there. The base isn't built yet.**
 
