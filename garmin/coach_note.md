@@ -1,12 +1,12 @@
-_Updated: Monday, 21 Dec 2026 at 12:49 PM SGT_
+_Updated: Monday, 21 Dec 2026 at 01:52 PM SGT_
 
-**Garmin predicts 4:07:06, so you're 6 min (~9 s/km) off sub 4:00 with 349 days to go. The engine is there; the base isn't built yet.**
+**Garmin predicts 4:07:06, so you're ~7 min (~10 s/km) off sub 4:00 with 349 days to go. The engine is there; the base isn't built yet.**
 
 **What your data says**
-349 days to BYD. 18.7 km over 3 runs in the last 7 days, 50.2 km over 9 runs in 28 days, longest run 8.2 km (Sat treadmill, avg HR 119, nicely controlled). ACWR is 0.5 (LOW, acute 116 vs chronic 219) and VO2max is 58.0. Training Readiness is 86 today. Resting HR is 65, and it has sat at 60–67 for 6 weeks, well above the old ~47 baseline. We'll treat that as your new baseline, but **any jump above ~70 means easy or rest.** Heat acclimation has dropped to 40%, so get some outdoor runs in.
+349 days to BYD. 18.7 km over 3 runs in the last 7 days, 50.2 km over 9 runs in 28 days, longest run 8.2 km (Sat treadmill, avg HR 119, well controlled). ACWR is 0.5 (LOW, acute 116 vs chronic 219), VO2max 58.0, Training Readiness 86. Resting HR is 63 and has sat at 61–66 all week (60–67 for two months), so that's your working baseline: **a jump above ~70 means easy or rest.** Heat acclimation is down to 40%, so take runs outdoors.
 
 **Today's session**
-Gym: upper body. Rows, presses, pull-downs, 3x8–10 at RPE 6–7 with no failure sets. Finish with 2x10 step-downs per leg. Purpose: build muscle and upper-body posture for late-race form.
+Gym: upper body. Rows, presses, pull-downs, 3x8–10 at RPE 6–7, no failure sets. Finish with 2x10 step-downs per leg. Purpose: muscle and posture to hold form late in the race.
 
 **3-Day Plan**
 - Today (Monday, 21 December 2026): Gym: upper body + 2x10 step-downs
@@ -14,8 +14,8 @@ Gym: upper body. Rows, presses, pull-downs, 3x8–10 at RPE 6–7 with no failur
 - Day after: Gym: legs + glutes + Balance/knee care
 
 **Running Build**
-- This week: target ~17–19 km (Tue 4.5 + Thu 3.5 + Sat 9). Last week (Mon–Sun) jumped to 26.7 km from 10.6 km, so we consolidate here rather than add more.
-- Next long run: **9 km on Sat 26 Dec**, easy, HR ≤135. That's about 10% over the 8.2 km run.
+- This week: target ~17–19 km (Tue 4.5 + Thu 3.5 + Sat 9). Last week (Mon–Sun) jumped to 26.7 km from 10.6 km, so we consolidate rather than add more.
+- Next long run: **9 km on Sat 26 Dec**, easy, HR ≤135. That's ~10% over the 8.2 km run.
 
 **Fuel**
 You burned 1,962 kcal yesterday (rest day). Today is a lifting day, so eat **~2,300 kcal with 100–110 g protein**: a small surplus to build muscle.
@@ -28,4 +28,4 @@ Total ≈ 2,305 kcal
 Yesterday's 174 active kcal is about half a Milo dinosaur.
 
 **Coach's take**
-Your 1:51:24 HM prediction is already in the same range as sub 4:00. Stack steady easy weeks and two gym sessions, and that 6-minute gap is very closable by December.
+Your 1:51:24 HM prediction already sits in sub-4:00 territory. Stack steady easy weeks plus two gym sessions and that 7-minute gap is very closable by December.
