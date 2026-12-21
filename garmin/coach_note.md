@@ -1,31 +1,31 @@
-_Updated: Saturday, 19 Dec 2026 at 09:34 AM SGT_
+_Updated: Monday, 21 Dec 2026 at 11:30 AM SGT_
 
-**Long run DONE ✅. Garmin predicts 4:07:24 for the marathon, 7.4 min off sub 4:00, with 351 days to go. The engine is ahead of the mileage; sub 4:00 stays provisional until a half-marathon tune-up backs it.**
+**Garmin predicts 4:07:06 for the marathon, 7.1 min off sub 4:00, with 349 days to go. The engine is there but the mileage isn't yet, so sub 4:00 stays provisional until a half-marathon tune-up backs it.**
 
 **What your data says**
-BYD is 351 days out. Runs: 26.7 km (4) in 7 days, 50.2 km (9) in 28, longest 8.2 km (today). ACWR is 0.8 (OPTIMAL, bottom of the zone), VO2max 58.0, Training Readiness 71. Resting HR reads 66, well over 5 bpm above ~47, and heat acclimation is 57% and falling, so everything stays easy until RHR comes down.
+BYD is 349 days away. You ran 18.7 km (3 runs) in the last 7 days and 50.2 km (9 runs) in the last 28, longest 8.2 km. ACWR has dropped to 0.5 (LOW) after two days off, VO2max is 58.0 and Training Readiness is 86. Resting HR is 65, though, and has sat at 61–66 all week, more than 5 bpm above ~47. Heat acclimation is down to 40% and falling. **All runs stay easy until RHR comes down.**
 
 **Today's session**
-DONE ✅ Long run: 8.17 km treadmill, 60.5 min (~7:24/km), avg HR 119. Well under the 135 cap: exactly the aerobic work this phase needs. No more running today; 10 min of hip/calf mobility is optional.
+Gym: upper body, about 45 min at RPE 6–7, no sets to failure. Do 3×8–10 each of push-ups, rows, overhead press, pull-downs and a plank. Finish with 2×10 single-leg step-downs per leg. Purpose: muscle and running posture without tiring your legs.
 
 **3-Day Plan**
-- Today (Saturday, 19 December 2026): Long run 8.17 km DONE ✅.
-- Tomorrow: Rest day + mobility 10 min (hips, calves, glutes)
-- Day after: Gym: upper body (moderate load, no failure sets)
+- Today (Monday, 21 December 2026): Gym: upper body + step-downs
+- Tomorrow: Easy run 4–5 km, HR ≤135, + Core
+- Day after: Gym: legs + glutes + Balance/knee care (moderate load)
 
 **Running Build**
-- This week: 26.7 km (8.0 + 5.5 + 5.0 + 8.2), up from 10.6 km last week. That's far past the +10% guide. Treat next week as the lighter week: about 17–18 km (4–5 + 3–4 + long run).
-- Next long run: 9–10 km on Sat 26 Dec at HR ≤135. Be honest about 1 Jan: 27 km is more than 3x your longest run. Keep the 20 km bail-out firm.
+- This week's target is about 18 km (4–5 + 3–4 + long run). It holds steady after last week's 26.7 km so RHR can settle.
+- Next long run: 10–11 km on Sat 26 Dec at HR ≤135. To be honest about 1 Jan: 27 km is more than 3× your longest run. Run/walk it from the start and stick to the 20 km bail-out.
 
 **Fuel**
-You burned 2,033 kcal yesterday and 356 kcal on today's run. It's a long-run day, so aim a little over maintenance at **~2,450 kcal** with 95–110 g protein.
+Yesterday you burned 1,962 kcal. Today is a lifting day, so aim for **~2,150 kcal** (maintenance, no deficit) with 100–110 g protein.
 - Breakfast: kaya toast set + kopi — ~565 kcal
-- Lunch: chicken rice + soy milk — ~700 kcal
+- Lunch: economy rice 1-meat-2-veg (chicken + tofu) — ~600 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice, 2 meat 1 veg (fish + egg), extra rice — ~720 kcal
-- Evening: soy milk + banana — ~205 kcal
-Total ≈ 2,445 kcal
-Today's 356 kcal run is about one Milo dinosaur (~350 kcal).
+- Dinner: bak chor mee + soy milk — ~600 kcal
+- Evening: yogurt — ~150 kcal
+Total ≈ 2,170 kcal
+Yesterday's 174 kcal of active burn is about half a Milo dinosaur.
 
 **Coach's take**
-You ran 8 km at HR 119 with a VO2max of 58. The aerobic base is real. Stack patient, consistent weeks and 4:07 will start dropping toward 4:00.
+Your 8.2 km run at HR 119 shows a VO2max-58 engine waiting on the mileage. Stack calm, consistent weeks and 4:07 will start falling toward 4:00.
