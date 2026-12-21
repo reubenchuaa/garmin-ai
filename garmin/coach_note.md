@@ -1,32 +1,32 @@
-_Updated: Monday, 21 Dec 2026 at 10:58 PM SGT_
+_Updated: Tuesday, 22 Dec 2026 at 12:09 AM SGT_
 
-**Garmin predicts 4:07:06, ~7 min (~10 s/km) off sub 4:00 with 349 days to go. The engine is ahead of the legs, so durability is the job.**
+**Garmin predicts 4:07:06, about 7 min off sub 4:00 with 348 days to go. The aerobic engine is there; what's missing is time on legs.**
 
 **What your data says**
-349 days to BYD. 18.7 km over 3 runs in the last 7 days, 50.2 km over 9 runs in 28 days, longest 8.2 km (Sat, avg HR 119). ACWR 0.5 (LOW: acute 116 vs chronic 219), VO2max 58.0, Training Readiness 86. Resting HR is 63, 16 bpm above the ~47 reference but steady at 61–66 all week, so everything stays easy. Heat acclimation is 40% and falling, so get outdoors.
+348 days to BYD. 13.2 km over 2 runs in the last 7 days, 50.2 km over 9 runs in 28 days, longest 8.2 km (Sat 19 Dec, avg HR 119). ACWR isn't reported today (last reading 0.5, low), and Training Readiness was 86 yesterday. Resting HR has sat at 61–66 all week, more than 5 bpm above the ~47 reference, so everything stays easy until it settles.
 
 **Today's session**
-Gym: upper body. Seated row, DB press, cable pull-downs 3x8–10 at RPE 6–7 with no reps to failure, then 2x10 step-downs per leg. Purpose: build muscle and late-race posture without adding fatigue.
+Easy run 4–5 km outdoors at HR ≤135 (walk the hills if it drifts), then core 10–15 min (dead bugs, side planks, bird dogs). Purpose: easy aerobic volume and heat exposure without adding fatigue.
 
 **3-Day Plan**
-- Today (Monday, 21 December 2026): Gym: upper body + 2x10 step-downs
-- Tomorrow: Easy run 4–5 km outdoors at HR ≤135, plus Core 10–15 min
-- Day after: Gym: legs + glutes (moderate, no failure), plus Balance + knee care
+- Today (Tuesday, 22 December 2026): Easy run 4–5 km at HR ≤135 + Core
+- Tomorrow: Gym: legs + glutes (moderate, no reps to failure) + balance/step-downs for the knee
+- Day after: Easy run 3–4 km at HR ≤135 + Mobility 10 min
 
 **Running Build**
-- This week: target ~17 km (Tue 4.5 + Thu 3.5 + Sat 9) vs 26.7 km last week. It's a deliberate lighter week before 1 Jan.
-- Next long run: **9 km on Sat 26 Dec** at HR ≤135, practising carbs + electrolytes. Honest gap: 27 km on 1 Jan is more than 3x your longest run. Run/walk 9:1, bail at 20 km if anything feels off, and stop at any knee pain.
+- This week's target is ~18 km (Tue 4.5 + Thu 3.5 + Sat 10), within 10% of last week's 18.7 km. You're on track for the 16 km long-run checkpoint by end of March.
+- Next long run: **10 km on Sat 26 Dec** at HR ≤135. Practise the 1 Jan setup on it: 9:1 run/walk, carbs from 45 min, electrolytes, Kayano 31. Get gels and kit sorted this week.
 
 **Fuel**
-Yesterday you burned 1,962 kcal (active 174, BMR 1,788). It's a lifting day, so eat **~2,250 kcal**: maintenance plus a small surplus, ~100 g protein, protein-forward.
-- Breakfast: kaya toast set + soy milk — ~550 kcal
+Yesterday you burned 1,775 kcal (active 202, BMR 1,573). It's a run day, so eat **~2,300 kcal**. That's maintenance plus a small surplus, with ~95–100 g protein.
+- Breakfast: kaya toast set + kopi — ~565 kcal
 - Lunch: chicken rice + extra egg — ~680 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice, 2 meat + 1 veg — ~650 kcal
-- Evening: soy milk — ~100 kcal
-- Total ≈ 2,235 kcal
+- Dinner: economy rice, 1 meat 2 veg — ~600 kcal
+- Evening: soy milk + banana — ~205 kcal
+- Total ≈ 2,305 kcal
 
-Yesterday's 174 active kcal ≈ half a Milo dinosaur.
+Today's ~300 kcal easy run ≈ three-quarters of a 2-piece prata set.
 
 **Coach's take**
-A 58 VO2max and an 8 km run at HR 119 say the engine is already marathon-ready. Stack patient easy kilometres and sub 4:00 becomes a legs problem you can solve.
+A 1:51 half prediction from base training alone shows the speed is already close. Patient, easy kilometres are what turn it into a sub-4 marathon.
