@@ -1,4 +1,4 @@
-_Updated: Tuesday, 22 Dec 2026 at 03:01 PM SGT_
+_Updated: Tuesday, 22 Dec 2026 at 03:32 PM SGT_
 
 **Garmin predicts 4:07:11, about 7 min off sub 4:00 with 348 days to go. What's missing is long-run durability, not speed.**
 
@@ -6,7 +6,7 @@ _Updated: Tuesday, 22 Dec 2026 at 03:01 PM SGT_
 348 days to BYD. You ran 13.2 km over 2 runs in the last 7 days and 50.2 km over 9 runs in 28 days, longest 8.2 km (Sat 19 Dec, avg HR 119). ACWR is 0.4 (LOW, acute 91 vs chronic 219), a recovery dip rather than overload. Readiness is 90, but resting HR is 62, about 15 bpm above the ~47 reference (61–66 all week): everything stays easy until it drops.
 
 **Today's session**
-Easy run 4–5 km at HR ≤135, then 10–15 min core (dead bugs, side planks, bird dogs). Purpose: aerobic volume without adding fatigue while resting HR is high.
+Easy run 4–5 km at HR ≤135, then 10–15 min core (dead bugs, side planks, bird dogs). Purpose: aerobic volume without fatigue while RHR is high.
 
 **3-Day Plan**
 - Today (Tuesday, 22 December 2026): Easy run 4–5 km at HR ≤135 + Core
@@ -15,7 +15,7 @@ Easy run 4–5 km at HR ≤135, then 10–15 min core (dead bugs, side planks, b
 
 **Running Build**
 - This week's target is ~18 km (Tue 4.5 + Thu 3.5 + Sat 10), lighter than last week's 26.7 km. On track for 16 km by end of March.
-- Next long run: **10 km on Sat 26 Dec** at HR ≤135. Treat it as the 1 Jan rehearsal: 9:1 run/walk, carbs from 45 min, electrolytes, Kayano 31. Going from 10 km to 27 km is a big jump, so the 20 km bail-out stays.
+- Next long run: **10 km on Sat 26 Dec** at HR ≤135. Treat it as the 1 Jan rehearsal: 9:1 run/walk, carbs from 45 min, electrolytes, Kayano 31. 10 km to 27 km is a big jump: the 20 km bail-out stays.
 
 **Fuel**
 Yesterday you burned 1,990 kcal (active 202, BMR 1,788). Today is a run day, so eat **~2,400 kcal**: maintenance plus a small surplus, with ~100 g protein.
