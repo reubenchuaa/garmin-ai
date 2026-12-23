@@ -79,7 +79,7 @@ tr:last-child td{border-bottom:none}
   <div class="sub">BYD Singapore International Marathon (date estimated) · Sub 4:00 (5:41/km)</div>
   <div class="pills">
     <span class="pill pill-blue">🏃 347 days to BYD Marathon (est. 5 Dec 2027)</span>
-    <span class="pill pill-green">Synced 23 Dec 2026 09:00 AM SGT</span>
+    <span class="pill pill-green">Synced 23 Dec 2026 04:29 PM SGT</span>
   </div>
 </div>
 </div>
@@ -90,21 +90,21 @@ tr:last-child td{border-bottom:none}
 <div class="tr-wrap">
   <div class="tr-card">
     <div class="lbl">Readiness</div>
-    <div class="score">82</div>
+    <div class="score">90</div>
     <div class="level">HIGH</div>
   </div>
   <div class="cards" style="margin:0">
-    <div class="card"><div class="lbl">Resting HR</div><div class="val">62</div><div class="sub2">bpm</div></div>
-    <div class="card"><div class="lbl">Body Battery</div><div class="val">91</div><div class="sub2">peak · 33 low</div></div>
-    <div class="card"><div class="lbl">Stress</div><div class="val">34</div><div class="sub2">avg</div></div>
-    <div class="card"><div class="lbl">Steps</div><div class="val" style="font-size:1.1rem">14,294</div><div class="sub2">today</div></div>
-    <div class="card"><div class="lbl">Intensity</div><div class="val">30</div><div class="sub2">min (mod+vig)</div></div>
-    <div class="card"><div class="lbl">Active Cal</div><div class="val">354</div><div class="sub2">kcal</div></div>
+    <div class="card"><div class="lbl">Resting HR</div><div class="val">64</div><div class="sub2">bpm</div></div>
+    <div class="card"><div class="lbl">Body Battery</div><div class="val">92</div><div class="sub2">peak · 57 low</div></div>
+    <div class="card"><div class="lbl">Stress</div><div class="val">32</div><div class="sub2">avg</div></div>
+    <div class="card"><div class="lbl">Steps</div><div class="val" style="font-size:1.1rem">7,144</div><div class="sub2">today</div></div>
+    <div class="card"><div class="lbl">Intensity</div><div class="val">—</div><div class="sub2">min (mod+vig)</div></div>
+    <div class="card"><div class="lbl">Active Cal</div><div class="val">157</div><div class="sub2">kcal</div></div>
     <div class="card"><div class="lbl">Distance</div><div class="val">—</div><div class="sub2">km run today</div></div>
     <div class="card"><div class="lbl">Floors</div><div class="val">4</div><div class="sub2">ascended</div></div>
-    <div class="card"><div class="lbl">Training Load</div><div class="val" style="font-size:1.1rem;color:#10b981">0.50</div><div class="sub2">ACWR · Low</div></div>
+    <div class="card"><div class="lbl">Training Load</div><div class="val" style="font-size:1.1rem;color:#10b981">0.40</div><div class="sub2">ACWR · Low</div></div>
     <div class="card"><div class="lbl">VO2 Max</div><div class="val">58.0</div><div class="sub2">ml/kg/min</div></div>
-    <div class="card"><div class="lbl">Heat Adapt</div><div class="val">32%</div><div class="sub2">acclimatised</div></div>
+    <div class="card"><div class="lbl">Heat Adapt</div><div class="val">24%</div><div class="sub2">acclimatised</div></div>
     <div class="card"><div class="lbl">Status</div><div class="val" style="font-size:0.85rem;padding-top:4px">Recovery</div><div class="sub2">Garmin</div></div>
   </div>
 </div>
@@ -281,10 +281,10 @@ wk.innerHTML=h;
 <script>
 const LB=["12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23"];
 const opt=(ymin,ymax)=>({"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"min":ymin,"max":ymax}}});
-new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[84,91,75,93,93,90,89,94,91,88,82,89,91,null],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[36,24,36,38,37,27,31,45,47,22,25,24,33,null],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
-new Chart(document.getElementById('tr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Readiness","data":[85,67,77,87,76,61,75,76,79,75,81,86,82,null],"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
-new Chart(document.getElementById('rhr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"RHR","data":[61,68,65,60,62,63,62,62,63,66,61,63,62,null],"borderColor":"#ef4444","backgroundColor":"rgba(239,68,68,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
-new Chart(document.getElementById('stress'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Stress","data":[28,44,36,26,35,38,34,33,35,42,40,41,34,-1],"borderColor":"#a855f7","backgroundColor":"rgba(168,85,247,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[84,91,75,93,93,90,89,94,91,88,82,89,91,92],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[36,24,36,38,37,27,31,45,47,22,25,24,33,57],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('tr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Readiness","data":[85,67,77,87,76,61,75,76,79,75,81,86,82,90],"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('rhr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"RHR","data":[61,68,65,60,62,63,62,62,63,66,61,63,62,64],"borderColor":"#ef4444","backgroundColor":"rgba(239,68,68,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
+new Chart(document.getElementById('stress'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Stress","data":[28,44,36,26,35,38,34,33,35,42,40,41,34,32],"borderColor":"#a855f7","backgroundColor":"rgba(168,85,247,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
 new Chart(document.getElementById('sleep'),{"type":"bar","data":{"labels":LB,"datasets":[{"label":"Deep","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#1e40af"},{"label":"Light","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#60a5fa"},{"label":"REM","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#a78bfa"},{"label":"Awake","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"backgroundColor":"#f87171"}]},"options":{"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},"scales":{"x":{"stacked":true,"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"stacked":true,"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"beginAtZero":true}}}});
 new Chart(document.getElementById('hrv'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"HRV","data":[null,null,null,null,null,null,null,null,null,null,null,null,null,null],"borderColor":"#14b8a6","backgroundColor":"rgba(20,184,166,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
 new Chart(document.getElementById('mileage'),{"type":"bar","data":{"labels":["Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26"],"datasets":[{"label":"km","data":[153.3, 50.7, 78.4, 8.0, 28.3, 48.0],"backgroundColor":"rgba(59,130,246,.6)","borderColor":"#3b82f6","borderWidth":1,"borderRadius":4}]},"options":{"responsive":true,"plugins":{"legend":{"display":false}},"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"beginAtZero":true}}}});
