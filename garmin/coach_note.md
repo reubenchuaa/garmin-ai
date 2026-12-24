@@ -1,4 +1,4 @@
-_Updated: Thursday, 24 Dec 2026 at 12:27 AM SGT_
+_Updated: Thursday, 24 Dec 2026 at 07:09 AM SGT_
 
 **Garmin's marathon prediction is 4:06:59, about 7 min off a provisional sub 4:00 with 346 days to go. What's missing is long-run durability.**
 
