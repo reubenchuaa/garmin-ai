@@ -1,32 +1,32 @@
-_Updated: Thursday, 24 Dec 2026 at 07:09 AM SGT_
+_Updated: Saturday, 26 Dec 2026 at 11:18 AM SGT_
 
-**Garmin's marathon prediction is 4:06:59, about 7 min off a provisional sub 4:00 with 346 days to go. What's missing is long-run durability.**
+**Garmin's marathon prediction is 4:07:18, about 7 min off a provisional sub 4:00 with 344 days to go. Your engine is ready (VO2max 58.0). What's missing is consistent volume and long-run durability.**
 
 **What your data says**
-346 days to BYD. 13.2 km over 2 runs in the last 7 days, 55.2 km over 10 runs in 28 days, longest run 8.2 km. ACWR is 0.4 (acute 89 vs chronic 219). Readiness has been 75–90 and VO2max is 58.0, but resting HR has been 61–66 all week, well above ~47. Heat acclimation is down to 24%.
+344 days to BYD. 5.0 km over 1 run in the last 7 days, 55.2 km over 10 runs in 28 days, longest run 8.2 km. ACWR is 0.1 (acute 30 vs chronic 219) after a quiet week (Thursday's run didn't happen). Readiness is 94, but resting HR has been 62–64 all week, well above ~47. That keeps today strictly easy. Heat acclimation is down to 8%.
 
 **Today's session**
-Easy run, 3.5 km, HR ≤135 outdoors, in the Kayano 31s. Then 10 min of mobility: hips, calves, and 2×10 step-downs per leg. Purpose: aerobic volume and heat exposure with fresh legs for Saturday.
+Long run, 8 km, HR ≤135, in the Kayano 31s. Use 9:1 run/walk if the heat pushes your HR up. Take 30 g carbs at 45 min. Purpose: get back to your longest recent distance before you build.
 
 **3-Day Plan**
-- Today (Thursday, 24 December 2026): Easy run 3.5 km, HR ≤135, plus Mobility 10 min
-- Tomorrow: Rest day (Christmas). Eat carb-rich meals to fuel Saturday
-- Day after: Long run 10 km, HR ≤135, 9:1 run/walk if the heat pushes your HR up. Take 30 g carbs at 45 min
+- Today (Saturday, 26 December 2026): Long run 8 km, HR ≤135, run/walk allowed
+- Tomorrow: Rest day, plus Mobility 10 min (hips, calves, 2×10 step-downs per leg)
+- Day after: Gym: upper body. Compound lifts at RPE 7 (incline DB press, seated row, rig pull-ups, shoulder press)
 
 **Running Build**
-- This week: 5.0 km done (Tue), so 18.5 km if you run Thu 3.5 + Sat 10. A planned lighter week after 26.7 km.
-- Next long run: **10 km on Sat 26 Dec**. To be honest about the 1 Jan plan: 27 km would be more than 3× your longest recent run while your resting HR is up. I'd cap it at 12–14 km run/walk. Only go longer if Saturday feels easy and your resting HR drops toward the low 50s.
+- This week: 5.0 km done, so 13 km after today. That's a lighter week after 26.7 km last week. Next week's target is ~18 km: Tue 4–5, Thu 3–4, Sat long run.
+- Next long run: **9–10 km on Sat 2 Jan**, but only if your resting HR is trending down and today felt easy. Otherwise repeat 8 km.
 
 **Fuel**
-Yesterday you burned 1,923 kcal (active 169, BMR 1,754). Today is a run day, so eat **~2,350 kcal**, a small surplus, with ~100 g protein.
+Yesterday you burned 1,988 kcal (active 200, BMR 1,788). It's a long-run day, so eat **~2,450 kcal**, slightly over maintenance, with ~100 g protein.
 - Breakfast: kaya toast set + kopi — ~565 kcal
 - Lunch: chicken rice — ~600 kcal
 - Snack: yogurt + banana — ~255 kcal
-- Dinner: economy rice, 1 meat 2 veg + extra meat — ~700 kcal
-- Evening: soy milk + banana — ~205 kcal
-- Total ≈ 2,325 kcal
+- Dinner: economy rice, 1 meat 2 veg + extra meat — ~750 kcal
+- Evening: soy milk + banana + Milo — ~280 kcal
+- Total ≈ 2,450 kcal
 
-Yesterday's 169 kcal of active burn is about one yogurt.
+Your last 8 km burned about 356 kcal, roughly one Milo dinosaur.
 
 **Coach's take**
-A 58.0 VO2max and a 1:51 half-marathon prediction mean the speed for sub 4:00 is already there. Patient long runs will turn it into marathon endurance.
+A 58.0 VO2max with a 4:07 prediction means the gap is in the mileage, not your talent. Stack steady, easy weeks and sub 4:00 is realistic.
