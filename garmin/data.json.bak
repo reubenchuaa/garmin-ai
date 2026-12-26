@@ -704344,20 +704344,20 @@
     {
       "date": "2026-12-26",
       "wellness": {
-        "totalSteps": 11544,
-        "totalDistanceMeters": 9851,
-        "averageStressLevel": 23,
-        "maxStressLevel": 68,
+        "totalSteps": 21188,
+        "totalDistanceMeters": 17342,
+        "averageStressLevel": 36,
+        "maxStressLevel": 78,
         "bodyBatteryHighestValue": 90,
-        "bodyBatteryLowestValue": 69,
+        "bodyBatteryLowestValue": 51,
         "floorsAscended": 11,
         "restingHeartRate": 63,
         "maxAvgHeartRate": 152,
         "minAvgHeartRate": 59,
         "moderateIntensityMinutes": 8,
         "vigorousIntensityMinutes": 55,
-        "activeKilocalories": 476,
-        "totalKilocalories": 1422
+        "activeKilocalories": 751,
+        "totalKilocalories": 1995
       },
       "sleep": {
         "dailySleepDTO": {
@@ -704420,6 +704420,37 @@
       },
       "hrv": {},
       "training_readiness": [
+        {
+          "userProfilePK": 9515677,
+          "calendarDate": "2026-12-26",
+          "timestamp": "2026-12-26T10:43:42.0",
+          "timestampLocal": "2026-12-26T18:43:42.0",
+          "deviceId": 3436655159,
+          "level": "HIGH",
+          "feedbackLong": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
+          "feedbackShort": "WELL_RECOVERED",
+          "score": 75,
+          "sleepScore": null,
+          "sleepScoreFactorPercent": 0,
+          "sleepScoreFactorFeedback": "NONE",
+          "recoveryTime": 1147,
+          "recoveryTimeFactorPercent": 69,
+          "recoveryTimeFactorFeedback": "MODERATE",
+          "acwrFactorPercent": 100,
+          "acwrFactorFeedback": "VERY_GOOD",
+          "acuteLoad": 125,
+          "stressHistoryFactorPercent": 0,
+          "stressHistoryFactorFeedback": "NONE",
+          "hrvFactorPercent": 0,
+          "hrvFactorFeedback": "NONE",
+          "hrvWeeklyAverage": 511,
+          "sleepHistoryFactorPercent": 0,
+          "sleepHistoryFactorFeedback": "NONE",
+          "validSleep": false,
+          "inputContext": "UPDATE_REALTIME_VARIABLES",
+          "primaryActivityTracker": true,
+          "recoveryTimeChangePhrase": null
+        },
         {
           "userProfilePK": 9515677,
           "calendarDate": "2026-12-26",
@@ -708200,7 +708231,7 @@
       "race_pred_10k": "49:05",
       "race_pred_hm": "1:51:30",
       "race_pred_marathon": "4:07:18",
-      "avg_respiration": 12.0,
+      "avg_respiration": 13.0,
       "sleep_respiration": null,
       "avg_spo2": null
     }
