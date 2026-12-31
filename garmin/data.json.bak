@@ -704966,19 +704966,20 @@
     {
       "date": "2026-12-31",
       "wellness": {
-        "totalSteps": 232,
-        "totalDistanceMeters": 178,
-        "averageStressLevel": -1,
-        "maxStressLevel": null,
+        "totalSteps": 3186,
+        "totalDistanceMeters": 2479,
+        "averageStressLevel": 43,
+        "maxStressLevel": 83,
         "bodyBatteryHighestValue": 74,
         "bodyBatteryLowestValue": 31,
-        "floorsAscended": 0,
-        "maxAvgHeartRate": 93,
-        "minAvgHeartRate": 64,
-        "moderateIntensityMinutes": 0,
-        "vigorousIntensityMinutes": 0,
-        "activeKilocalories": 5,
-        "totalKilocalories": 952
+        "floorsAscended": 1,
+        "restingHeartRate": 65,
+        "maxAvgHeartRate": 167,
+        "minAvgHeartRate": 61,
+        "moderateIntensityMinutes": 3,
+        "vigorousIntensityMinutes": 19,
+        "activeKilocalories": 212,
+        "totalKilocalories": 1581
       },
       "sleep": {
         "dailySleepDTO": {
@@ -708895,7 +708896,7 @@
       "race_pred_10k": "49:25",
       "race_pred_hm": "1:52:12",
       "race_pred_marathon": "4:08:27",
-      "avg_respiration": 18.0,
+      "avg_respiration": 15.0,
       "sleep_respiration": null,
       "avg_spo2": null
     }
