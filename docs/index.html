@@ -79,7 +79,7 @@ tr:last-child td{border-bottom:none}
   <div class="sub">BYD Singapore International Marathon (date estimated) · Sub 4:00 (5:41/km)</div>
   <div class="pills">
     <span class="pill pill-blue">🏃 339 days to BYD Marathon (est. 5 Dec 2027)</span>
-    <span class="pill pill-green">Synced 31 Dec 2026 12:35 PM SGT</span>
+    <span class="pill pill-green">Synced 31 Dec 2026 04:44 PM SGT</span>
   </div>
 </div>
 </div>
@@ -281,7 +281,7 @@ wk.innerHTML=h;
 <script>
 const LB=["12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31"];
 const opt=(ymin,ymax)=>({"responsive":true,"plugins":{"legend":{"labels":{"color":"#64748b","font":{"size":10}}}},"scales":{"x":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#1e293b"}},"y":{"ticks":{"color":"#475569","font":{"size":10}},"grid":{"color":"#334155"},"min":ymin,"max":ymax}}});
-new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[91,88,82,89,91,92,45,78,90,92,94,98,72,31],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[47,22,25,24,33,53,38,35,49,36,43,43,37,31],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
+new Chart(document.getElementById('bb'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Peak","data":[91,88,82,89,91,92,45,78,90,92,94,98,72,74],"borderColor":"#10b981","backgroundColor":"rgba(16,185,129,.1)","fill":true,"tension":.35,"pointRadius":3},{"label":"Low","data":[47,22,25,24,33,53,38,35,49,36,43,43,37,31],"borderColor":"#f59e0b","backgroundColor":"rgba(245,158,11,.05)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
 new Chart(document.getElementById('tr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Readiness","data":[79,75,81,86,82,90,94,94,75,85,92,94,94,94],"borderColor":"#3b82f6","backgroundColor":"rgba(59,130,246,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
 new Chart(document.getElementById('rhr'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"RHR","data":[63,66,61,63,62,64,64,62,63,59,59,60,64,null],"borderColor":"#ef4444","backgroundColor":"rgba(239,68,68,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt()});
 new Chart(document.getElementById('stress'),{"type":"line","data":{"labels":LB,"datasets":[{"label":"Stress","data":[35,42,40,41,34,33,26,34,37,32,26,29,37,-1],"borderColor":"#a855f7","backgroundColor":"rgba(168,85,247,.1)","fill":true,"tension":.35,"pointRadius":3}]},"options":opt(0,100)});
