@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reuben · Road to BYD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9eeeb;--card:#fff;--ink:#14231d;--mute:#56665e;--line:#d3dcd7;--grid:#e4eae7;--accent:#cf3f12;--mark:#f05a28;--soft:#fbe5dc;--bar:#9fb0a7;--hero:#14342a;--heroink:#f2f7f4;--heromute:#a9c2b7;--good:#0a7d1b;--warn:#8a5a00}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1512;--card:#17201c;--ink:#e8efeb;--mute:#9aaba2;--line:#2b3731;--grid:#232e29;--accent:#ff8a61;--mark:#f2683a;--soft:#3a2219;--bar:#5d6f66;--hero:#1b4035;--good:#4fcf63;--warn:#f0b541}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1512;--card:#17201c;--ink:#e8efeb;--mute:#9aaba2;--line:#2b3731;--grid:#232e29;--accent:#ff8a61;--mark:#f2683a;--soft:#3a2219;--bar:#5d6f66;--hero:#1b4035;--good:#4fcf63;--warn:#f0b541}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+h1,h2,.num{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05}
+h1{font-size:1.9rem}h2{font-size:1.45rem;margin-bottom:4px}
+.sub{color:var(--mute);font-size:.9rem}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+header .days{text-align:right;white-space:nowrap}header .days .num{font-size:1.9rem;font-weight:700}
+.grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.alert{background:var(--soft);color:var(--ink);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:.93rem}
+.hero{background:var(--hero);color:var(--heroink);border:0}.hero .sub{color:var(--heromute)}.hero{display:flex;flex-direction:column}.tmr{margin-top:auto;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}.tmr b{font-weight:600}
+.task{padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}.sub+.task{border:0}
+.task .num{font-size:1.7rem}.task.minor .num{font-size:1.25rem}
+.task .done{font:600 .8rem Barlow,sans-serif;background:rgba(255,255,255,.16);padding:2px 9px;border-radius:99px;vertical-align:middle;margin-left:8px;white-space:nowrap}
+summary{cursor:pointer;padding:8px 0;font-weight:500}summary:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.hero summary{color:var(--heromute);font-size:.93rem}.hero ol{padding-left:20px;font-size:.93rem}.hero li{margin:5px 0}
+.stat{display:grid;grid-template-columns:5.2rem 1fr;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}h2+.stat,.sub+.stat{border:0}
+.stat .num{font-size:2rem;font-variant-numeric:tabular-nums}.stat b{font-weight:600;display:block;line-height:1.3}
+.coach .lead{font-size:1.14rem;font-weight:500;line-height:1.42;margin:4px 0 14px;max-width:68ch}
+.coach h3{font-size:1rem;font-weight:600;margin:16px 0 3px}.coach p,.coach li{max-width:70ch}.coach p+p{margin-top:6px}.coach ul{padding-left:19px}.coach li{margin:4px 0}
+.coach details{border-top:1px solid var(--line);margin-top:12px}.coach details+details{margin-top:0}.coach details[open]{padding-bottom:12px}
+.day{display:grid;grid-template-columns:4.6rem 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.day:first-child{border:0}
+.day .num{font-size:1.15rem}.day.run .num{color:var(--accent)}.day .t{font-weight:500}.day .sub{line-height:1.4}
+.figs{display:flex;flex-wrap:wrap;gap:6px 26px;margin:10px 0 4px}.figs .num{font-size:1.9rem;font-variant-numeric:tabular-nums}#estfigs{display:grid;grid-template-columns:repeat(2,auto);justify-content:start}@media(min-width:520px){#estfigs{grid-template-columns:repeat(4,auto)}}.figs .k{font-size:.86rem;color:var(--mute)}
+.chart{position:relative;margin-top:10px;touch-action:pan-y}.chart svg{display:block;width:100%;overflow:visible}
+svg text{font:500 12px Barlow,sans-serif;fill:var(--mute)}svg .strong{fill:var(--ink);font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--card);font-size:.82rem;line-height:1.4;padding:6px 10px;border-radius:7px;white-space:nowrap;display:none;z-index:3}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.94rem}
+th{text-align:right;color:var(--mute);font-weight:500;font-size:.84rem;padding:4px 8px;white-space:nowrap}td{text-align:right;padding:8px;border-top:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left;padding-left:0}
+.over{color:var(--warn);font-weight:600}
+.trends{display:grid;gap:18px 28px;grid-template-columns:minmax(0,1fr)}.trends h3{font-size:.95rem;font-weight:600;display:flex;justify-content:space-between}
+.ph{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:9px 0 9px 14px;border-left:3px solid var(--line)}.ph.now{border-color:var(--mark)}.ph.past{color:var(--mute)}.ph.away{border-left-style:dashed}
+.ph b{font-weight:600}.ph .sub{grid-column:1/-1;line-height:1.4}
+footer{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:22px;color:var(--mute);font-size:.88rem}footer a{color:var(--accent)}
+button{font:500 .88rem Barlow,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer}
+@media(min-width:800px){.wrap{padding-top:28px}.card{padding:22px}.two{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}.trends{grid-template-columns:1fr 1fr}h1,header .days .num{font-size:2.3rem}}
+</style>
+</head>
+<body><div class="wrap">
+<header><div><h1 id="goal"></h1><div class="sub" id="race"></div></div><div class="days"><div class="num" id="dleft"></div><div class="sub">days to go</div></div></header>
+<div id="alerts"></div>
+<main class="grid">
+  <div class="grid two"><section class="card hero" id="today"></section><section class="card" id="ready"></section></div>
+  <section class="card" id="road"><h2>Long-run progress</h2><p class="sub" id="roadsub"></p><div class="chart" id="ruler"></div></section>
+  <div class="grid two"><section class="card coach" id="coach"></section><section class="card"><h2>Next 7 days</h2><div id="week"></div></section></div>
+  <section class="card"><h2>Marathon estimate</h2><p class="sub" id="estsub"></p><div class="figs" id="estfigs"></div><div class="chart" id="est"></div></section>
+  <div class="grid two"><section class="card"><h2>Weekly running</h2><p class="sub" id="wksub"></p><div class="chart" id="weeks"></div></section><section class="card" id="last"></section></div>
+  <section class="card"><h2>Recent runs</h2><p class="sub" id="runsub"></p><div class="scroll"><table id="runs"></table></div></section>
+  <section class="card"><h2>Recovery, last 30 days</h2><p class="sub" id="recsub"></p><div class="trends" id="trends" style="margin-top:14px"></div></section>
+  <section class="card"><h2>Season plan</h2><div id="season" style="margin-top:10px"></div></section>
+</main>
+<footer><span id="sync"></span><a href="classic.html">Original dashboard</a><button id="theme" type="button">Switch theme</button></footer>
+</div>
+<script>
+const D=__DATA__;
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const DAY=864e5,sg=o=>new Date(Date.now()+288e5+o*DAY).toISOString().slice(0,10),today=sg(0);
+const ms=d=>Date.parse(d+'T00:00:00Z'),gap=(a,b)=>Math.round((ms(b)-ms(a))/DAY);
+const fd=(d,o)=>new Date(ms(d)).toLocaleDateString('en-GB',{timeZone:'UTC',...o}),dm=d=>fd(d,{day:'numeric',month:'short'}),wd=d=>fd(d,{weekday:'short'});
+const hm=m=>{m=Math.round(m);return Math.floor(m/60)+':'+String(m%60).padStart(2,'0')},pace=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const num=v=>v==null?'–':Math.round(v);
+
+/* header */
+$('goal').textContent='Marathon in under '+hm(D.goal);
+$('race').textContent=D.race.name+', about '+fd(D.race.date,{day:'numeric',month:'long',year:'numeric'})+' (date not announced)';
+$('dleft').textContent=Math.max(0,gap(today,D.race.date));
+const ago=iso=>{const h=(Date.now()-Date.parse(iso))/36e5;return h<1?'less than an hour ago':h<24?Math.round(h)+' h ago':Math.round(h/24)+' day'+(Math.round(h/24)>1?'s':'')+' ago'};
+$('sync').textContent='Page built '+ago(D.built);
+const al=[];
+if(D.note.updated&&Date.now()-Date.parse(D.note.updated)>26*36e5)al.push('The coach note was last written '+ago(D.note.updated)+'. If your Mac has been on, run <b>claude /login</b> in Terminal.');
+if(Date.now()-Date.parse(D.built)>14*36e5)al.push('Garmin data was last refreshed '+ago(D.built)+'.');
+$('alerts').innerHTML=al.map(a=>'<div class="alert" role="status">'+a+'</div>').join('');
+
+/* today */
+const T=D.days[today]||{phase:'',tasks:[]};
+$('today').innerHTML='<div class="sub">'+fd(today,{weekday:'long',day:'numeric',month:'long'})+(T.phase?', '+esc(T.phase):'')+'</div>'+(T.tasks.length?T.tasks.map((t,i)=>'<div class="task'+(i?' minor':'')+'"><div class="num">'+esc(t.label)+(t.done?'<span class="done">✓ Done</span>':'')+'</div><div class="sub">'+esc(t.detail)+'</div>'+(t.steps.length?'<details><summary>How to do it</summary><ol>'+t.steps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol></details>':'')+'</div>').join(''):'<div class="task"><div class="num">Nothing planned</div></div>')+(D.days[sg(1)]?.tasks.length?'<div class="tmr"><span class="sub">Tomorrow</span><br><b>'+D.days[sg(1)].tasks.map(t=>esc(t.label)).join(', ')+'</b></div>':'');
+
+/* readiness */
+const L=D.latest,P=D.perf,night=L.hrv!=null||L.sleep!=null,nights=D.rec.filter(r=>r.hrv!=null||r.sleep!=null).length;
+const word=(v,a)=>{for(const[x,w]of a)if(v>=x)return w};
+const row=(n,t,s)=>'<div class="stat"><div class="num">'+n+'</div><div><b>'+t+'</b><span class="sub">'+s+'</span></div></div>';
+$('ready').innerHTML='<h2>Recovery</h2>'+(L.d!==today?'<p class="sub">From '+dm(L.d)+', the latest data</p>':'')
++row(num(L.ready),'Readiness'+(L.ready==null?'':': '+word(L.ready,[[75,'good'],[50,'moderate'],[0,'low, go easy']])),night?'Garmin, out of 100':'Less reliable without sleep data')
++row(num(L.rhr),'Resting heart rate',L.rhr==null?'No reading':night?(L.rhr>54?'Above your usual 47–49. Go easy':'Normal for you (47–49)'):'Daytime reading. Not comparable with your usual 47–49 overnight')
++row(P.acwr==null?'–':P.acwr.toFixed(1),'Training load'+(P.acwr==null?'':': '+(P.acwr>1.3?'high':P.acwr>=.8?'in range':'low')),'Last 7 days against your norm. Aim for 0.8–1.3')
++row(num(L.bb),'Body battery','Peak today, out of 100');
+
+/* coach */
+const open=/today|data says|running build/i,N=D.note;
+$('coach').innerHTML='<h2>Coach</h2>'+(N.updated?'<p class="sub">Written '+ago(N.updated)+'</p>':'')+'<p class="lead">'+N.headline+'</p>'
++N.sections.filter(s=>!s.title||open.test(s.title)).map(s=>(s.title?'<h3>'+s.title+'</h3>':'')+s.html).join('')
++N.sections.filter(s=>s.title&&!open.test(s.title)).map(s=>'<details><summary>'+s.title+'</summary>'+s.html+'</details>').join('');
+
+/* week */
+let h='';for(let o=1;o<=7;o++){const d=sg(o),p=D.days[d];if(!p)continue;const run=p.tasks.some(t=>/run|tempo|interval/.test(t.id));
+h+='<div class="day'+(run?' run':'')+'"><div class="num">'+wd(d)+' '+fd(d,{day:'numeric'})+'</div><div>'+(p.tasks.map((t,i)=>'<div class="t">'+esc(t.label)+'</div>'+(t.detail?'<div class="sub">'+esc(t.detail)+'</div>':'')).join('')||'<div class="sub">'+esc(p.phase||'Nothing planned')+'</div>')+'</div></div>'}
+$('week').innerHTML=h;
+
+/* charts */
+const draws=[];
+function plot(el,H,fn){const go=()=>{const W=el.clientWidth;if(!W)return;const r=fn(W,H);el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" height="'+H+'" role="img" aria-label="'+esc(r.label)+'">'+r.svg+'</svg>'+(r.hit?'<div class="tip"></div>':'');
+if(!r.hit)return;const tip=el.querySelector('.tip'),cur=el.querySelector('.cur');
+el.onpointermove=e=>{const x=e.clientX-el.getBoundingClientRect().left,q=r.hit(x);if(!q)return;tip.innerHTML=q.html;tip.style.display='block';tip.style.left=Math.max(0,Math.min(W-tip.offsetWidth,q.x-tip.offsetWidth/2))+'px';tip.style.top=Math.max(-20,(q.y??20)-tip.offsetHeight-10)+'px';if(cur){cur.setAttribute('x1',q.x);cur.setAttribute('x2',q.x);cur.style.opacity=1}};
+el.onpointerleave=()=>{tip.style.display='none';if(cur)cur.style.opacity=0}};draws.push(go);go()}
+const txt=(x,y,s,a='start',c='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" class="'+c+'">'+s+'</text>';
+const ln=(x1,y1,x2,y2,c='var(--grid)',e='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" '+e+'/>';
+const path=(p)=>{let s='',pen=0;p.forEach(q=>{if(!q){pen=0;return}s+=(pen?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1);pen=1});return s};
+const CUR='<line class="cur" y1="0" y2="100%" stroke="var(--mute)" style="opacity:0"/>';
+
+/* road ruler */
+const next=D.targets.find(t=>t.by>=today&&t.km>D.longest);
+$('roadsub').textContent='Longest run in the last 8 weeks: '+D.longest+' km.'+(next?' Next target: '+next.km+' km by '+dm(next.by)+'.':'');
+plot($('ruler'),104,(W,H)=>{const x=k=>6+k/D.race.km*(W-12),y=52;let s=ln(x(0),y,x(D.race.km),y,'var(--line)','stroke-width="10" stroke-linecap="round"')+ln(x(0),y,x(Math.max(.3,D.longest)),y,'var(--mark)','stroke-width="10" stroke-linecap="round"');
+s+=txt(Math.max(x(D.longest),20),y-18,D.longest+' km now',D.longest<4?'start':'middle','strong');
+D.targets.forEach(t=>{s+='<circle cx="'+x(t.km)+'" cy="'+y+'" r="5" fill="var(--card)" stroke="'+(D.longest>=t.km?'var(--mark)':'var(--mute)')+'" stroke-width="2"/>'+txt(x(t.km),y+26,t.km,'middle','strong')+txt(x(t.km),y+42,fd(t.by,{month:'short'}),'middle')});
+s+='<circle cx="'+x(D.race.km)+'" cy="'+y+'" r="6" fill="var(--ink)"/>'+txt(W,y+26,'42.2','end','strong')+txt(W,y+42,fd(D.race.date,{month:'short'}),'end');
+return{svg:s,label:'Longest recent run '+D.longest+' km out of 42.2 km'}});
+
+/* estimate */
+if(D.est.length){const E=D.est,cur=E[E.length-1][1],g=Math.round(cur*D.real-D.goal);
+$('estsub').textContent=(g>0?'Realistic is '+g+' min outside your goal.':'Realistic is inside your goal.')+' The realistic and conservative figures add '+Math.round((D.real-1)*100)+'% and '+Math.round((D.cons-1)*100)+'% to Garmin’s. Those margins are judgement calls and shrink once you run 21 km, then 29 km.';
+$('estfigs').innerHTML=[['Garmin, optimistic',cur],['Realistic',cur*D.real],['Conservative',cur*D.cons],['Goal',D.goal]].map(([k,v])=>'<div><div class="num">'+hm(v)+'</div><div class="k">'+k+'</div></div>').join('');
+plot($('est'),230,(W,H)=>{const l=40,r=W<520?8:96,t=10,b=24,t0=ms(E[0][0]),t1=ms(E[E.length-1][0]),vs=E.map(e=>e[1]),lo=Math.min(D.goal,...vs)-4,hi=Math.max(...vs)*D.cons+4;
+const x=d=>l+(ms(d)-t0)/(t1-t0||1)*(W-l-r),y=v=>t+(hi-v)/(hi-lo)*(H-t-b);let s='';
+for(let v=Math.ceil(lo/20)*20;v<=hi;v+=20)s+=ln(l,y(v),W-r,y(v))+txt(l-8,y(v)+4,hm(v),'end');
+const up=E.map(e=>[x(e[0]),y(e[1]*D.cons)]),dn=E.map(e=>[x(e[0]),y(e[1])]);
+s+='<path d="'+path(up)+'L'+path(dn.slice().reverse()).slice(1)+'Z" fill="var(--mark)" opacity=".13"/><path d="'+path(dn)+'" fill="none" stroke="var(--bar)" stroke-width="2"/><path d="'+path(E.map(e=>[x(e[0]),y(e[1]*D.real)]))+'" fill="none" stroke="var(--mark)" stroke-width="2.5" stroke-linejoin="round"/>';
+s+=ln(l,y(D.goal),W-r,y(D.goal),'var(--ink)','stroke-width="1.5" stroke-dasharray="5 4"');
+if(r>50){s+=txt(W-r+8,y(cur*D.cons)+4,'Conservative')+txt(W-r+8,y(cur*D.real)+4,'Realistic','start','strong')+txt(W-r+8,y(cur)+(y(D.goal)-y(cur)<16?-2:4),'Garmin')+txt(W-r+8,y(D.goal)+(y(D.goal)-y(cur)<16?12:4),'Goal 4:00','start','strong')}
+else s+=txt(W-r,y(D.goal)+15,'Goal 4:00','end','strong');
+[0,.5,1].forEach((f,i)=>{const e=E[Math.round(f*(E.length-1))];s+=txt(x(e[0]),H-4,dm(e[0]),['start','middle','end'][i])});
+return{svg:s+CUR,label:'Marathon estimate over time. Now '+hm(cur)+' by Garmin, '+hm(cur*D.real)+' realistic',hit:px=>{const e=E.reduce((a,c)=>Math.abs(x(c[0])-px)<Math.abs(x(a[0])-px)?c:a);return{x:x(e[0]),y:y(e[1]*D.cons),html:dm(e[0])+'<br>Garmin '+hm(e[1])+'<br>Realistic '+hm(e[1]*D.real)+'<br>Conservative '+hm(e[1]*D.cons)}}}})}
+
+/* weeks */
+const K=D.weeks,lastW=K[K.length-1],full=K.slice(-5,-1),avg=full.reduce((a,w)=>a+w.km,0)/full.length;
+$('wksub').textContent=lastW.km+' km so far this week. Average of the last 4 full weeks: '+avg.toFixed(1)+' km.';
+plot($('weeks'),190,(W,H)=>{const t=18,b=22,mx=Math.max(10,...K.map(w=>w.km)),st=W/K.length,bw=Math.min(30,st-4),y=v=>t+(1-v/mx)*(H-t-b);let s=ln(0,H-b,W,H-b,'var(--line)');
+K.forEach((w,i)=>{const x=i*st+(st-bw)/2,now=i===K.length-1,hh=H-b-y(w.km);if(w.km){const q=Math.min(4,hh);s+='<path d="M'+x+' '+(H-b)+'v'+-(hh-q)+'q0 '+-q+' '+q+' '+-q+'h'+(bw-2*q)+'q'+q+' 0 '+q+' '+q+'v'+(hh-q)+'z" fill="'+(now?'var(--mark)':'var(--bar)')+'"/>'}
+if(now||w.km===mx)s+=txt(x+bw/2,y(w.km)-5,w.km,'middle','strong');if(i%5===0)s+=txt(i?x+bw/2:x,H-5,dm(w.d),i>12?'end':i?'middle':'start')});
+return{svg:s,label:'Weekly running distance over 16 weeks',hit:px=>{const i=Math.max(0,Math.min(K.length-1,Math.floor(px/st))),w=K[i];return{x:i*st+st/2,y:y(w.km),html:'Week of '+dm(w.d)+'<br>'+w.km+' km, '+w.n+' run'+(w.n===1?'':'s')+(w.n?'<br>Longest '+w.long+' km':'')}}}});
+
+/* last run */
+const R=D.runs[0];
+if(R){const tot=R.z.reduce((a,b)=>a+b,0),ez=tot?Math.round((R.z[0]+R.z[1])/tot*100):null,pt=D.route.d===R.d?D.route.pts:[];let svg='';
+if(pt.length>2){const k=Math.cos(pt[0][0]*Math.PI/180),xs=pt.map(p=>p[1]*k),ys=pt.map(p=>-p[0]),x0=Math.min(...xs),y0=Math.min(...ys),w=Math.max(...xs)-x0,hh=Math.max(...ys)-y0,f=Math.min(280/(w||1e-6),130/(hh||1e-6)),q=pt.map((p,i)=>[10+(xs[i]-x0)*f+(280-w*f)/2,10+(ys[i]-y0)*f+(130-hh*f)/2]);
+svg='<svg viewBox="0 0 300 150" style="width:100%;max-height:150px;margin-top:10px" role="img" aria-label="Shape of the route"><path d="'+path(q)+'" fill="none" stroke="var(--mark)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="'+q[0][0]+'" cy="'+q[0][1]+'" r="4.5" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/></svg>'}
+$('last').innerHTML='<h2>Last run</h2><p class="sub">'+fd(R.d,{weekday:'long',day:'numeric',month:'long'})+'</p><div class="figs">'+[[R.km.toFixed(1),'km'],[pace(R.pace),'per km'],[num(R.hr),'average HR']].map(a=>'<div><div class="num">'+a[0]+'</div><div class="k">'+a[1]+'</div></div>').join('')+'</div>'+(ez==null?'':'<p class="sub">'+ez+'% of the time in Garmin heart-rate zones 1–2</p>')+svg;
+$('runsub').textContent='Easy runs should average '+D.hrCap+' bpm or lower.';
+$('runs').innerHTML='<thead><tr><th>Date</th><th>Distance</th><th>Pace</th><th>Time</th><th>Avg HR</th></tr></thead><tbody>'+D.runs.map(r=>'<tr><td>'+wd(r.d)+' '+dm(r.d)+'</td><td>'+r.km.toFixed(1)+' km</td><td>'+pace(r.pace)+'</td><td>'+(r.min>=60?hm(r.min)+' h':Math.round(r.min)+' min')+'</td><td'+(r.hr>D.hrCap?' class="over">↑ ':'>')+num(r.hr)+'</td></tr>').join('')+'</tbody>'}
+else $('last').innerHTML='<h2>Last run</h2><p class="sub">No runs yet</p>';
+
+/* recovery trends */
+$('recsub').textContent=nights<15?'The watch recorded '+nights+' of the last 30 nights. Wear it to bed to get sleep, HRV and a true resting heart rate.':'';
+[['ready','Readiness',''],['rhr',nights<15?'Resting heart rate (mostly daytime)':'Resting heart rate',' bpm'],['bb','Body battery peak',''],['stress','Average stress',''],['sleep','Sleep',' h'],['hrv','Overnight HRV',' ms']].forEach(([k,name,u])=>{const S=D.rec.filter(r=>r[k]!=null);if(S.length<3)return;
+const box=document.createElement('div');box.innerHTML='<h3><span>'+name+'</span><span>'+S[S.length-1][k]+u+'</span></h3><div class="chart"></div>';$('trends').append(box);
+plot(box.lastChild,96,(W,H)=>{const l=30,v=S.map(r=>r[k]),a=Math.min(...v),b=Math.max(...v),pd=(b-a||2)*.15,x=i=>l+i/29*(W-l-6),y=q=>8+(b+pd-q)/(b-a+2*pd)*(H-28);let s=ln(l,y(b),W,y(b))+ln(l,y(a),W,y(a))+txt(l-6,y(b)+4,b,'end')+(a!==b?txt(l-6,y(a)+4,a,'end'):'');
+const q=D.rec.map((r,i)=>r[k]==null?null:[x(i),y(r[k])]),z=q.map((p,i)=>p&&!q[i-1]&&!q[i+1]?'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="2.5" fill="var(--mark)"/>':'').join(''),e=q.filter(Boolean).pop();
+s+='<path d="'+path(q)+'" fill="none" stroke="var(--mark)" stroke-width="2" stroke-linejoin="round"/>'+z+'<circle cx="'+e[0]+'" cy="'+e[1]+'" r="4" fill="var(--mark)" stroke="var(--card)" stroke-width="2"/>'+txt(l,H-2,dm(D.rec[0].d))+txt(W,H-2,dm(D.rec[29].d),'end');
+return{svg:s+CUR,label:name+', latest '+S[S.length-1][k]+u,hit:px=>{const i=Math.max(0,Math.min(29,Math.round((px-l)/(W-l-6)*29))),r=D.rec[i];return{x:x(i),y:r[k]==null?30:y(r[k]),html:dm(r.d)+': '+(r[k]==null?'no data':r[k]+u)}}}})});
+
+/* season */
+$('season').innerHTML=D.phases.map(p=>{const now=p.start<=today&&today<=p.end,aw=D.away.some(a=>a.start===p.start);return'<div class="ph'+(now?' now':p.end<today?' past':'')+(aw?' away':'')+'"><b>'+esc(p.name)+(now?' (now)':'')+'</b><span class="sub" style="grid-column:auto">'+(p.start===p.end?dm(p.start):dm(p.start)+' – '+dm(p.end))+'</span><div class="sub">'+esc(p.focus)+'</div></div>'}).join('');
+
+/* theme + resize */
+const root=document.documentElement;try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
+$('theme').onclick=()=>{const d=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;root.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
+let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;draws.forEach(f=>f())}});
+document.fonts&&document.fonts.ready.then(()=>draws.forEach(f=>f()));
+</script>
+</body></html>

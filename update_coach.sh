@@ -275,7 +275,7 @@ if [ $PING_RC -ne 0 ] || ! echo "$PING_OUT" | grep -qi "pong"; then
   osascript -e 'display notification "Coach note not updated: Claude check failed. Run: claude /login" with title "Garmin AI Coach"' 2>/dev/null || true
   # Do NOT re-stamp the existing note; leave it unchanged so the stale timestamp is obvious
   $PYTHON generate_dashboard.py 2>/dev/null
-  /bin/bash "$REPO/git_safe_push.sh" "coach-skip: not logged in $(date '+%Y-%m-%d %H:%M')" docs/index.html 2>/dev/null
+  /bin/bash "$REPO/git_safe_push.sh" "coach-skip: not logged in $(date '+%Y-%m-%d %H:%M')" docs/ 2>/dev/null
   exit 0
 fi
 
@@ -335,4 +335,4 @@ $PYTHON push_workout.py 2>/dev/null || echo "  [workout] Push skipped or failed"
 $PYTHON generate_dashboard.py 2>/dev/null
 
 # --- Commit and push (with locking, conflict resolution, retries) ---
-/bin/bash "$REPO/git_safe_push.sh" "coach: $(date '+%Y-%m-%d %H:%M')" garmin/coach_note.md docs/index.html garmin/data.json context.json garmin/adaptive_plan.json
+/bin/bash "$REPO/git_safe_push.sh" "coach: $(date '+%Y-%m-%d %H:%M')" garmin/coach_note.md docs/ garmin/data.json context.json garmin/adaptive_plan.json

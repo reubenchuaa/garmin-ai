@@ -863,5 +863,14 @@ if __name__ == "__main__":
         coaching = get_coaching(data, context)
     print("Generating dashboard...")
     html = generate_html(data, context, coaching)
+    # The original page is always kept at docs/classic.html.
+    # context.json "dashboard": "new" puts the redesign on index.html; "classic" puts the original back.
+    (DOCS_DIR / "classic.html").write_text(html)
+    if context.get("dashboard") == "new":
+        try:
+            import dashboard_new
+            html = dashboard_new.generate(data, context, coaching)
+        except Exception as e:
+            print(f"New dashboard failed ({e!r}), using the original")
     OUTPUT_FILE.write_text(html)
     print(f"Dashboard written → {OUTPUT_FILE}")

@@ -98,7 +98,7 @@ safe_pull() {
         fi
         # Dashboard is generated — rebuild from merged data so it's never stale.
         if python3 generate_dashboard.py >/dev/null 2>&1; then
-            git add docs/index.html 2>/dev/null || true
+            git add docs/ 2>/dev/null || true
             git diff --cached --quiet 2>/dev/null || \
                 git commit --no-edit -m "reconcile: regenerate dashboard" 2>/dev/null || true
         fi
