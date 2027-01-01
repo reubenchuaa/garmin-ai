@@ -1,99 +1,10 @@
-{
- "generated": "2027-01-01",
- "days": {
-  "2027-01-01": [
-   {
-    "id": "easy_run",
-    "label": "Easy run 5 km",
-    "detail": "5.06 km, 28.6 min, avg HR 137",
-    "done": true
-   },
-   {
-    "id": "mobility",
-    "label": "Mobility 10 min",
-    "detail": "Optional, hips/calves",
-    "done": false
-   }
-  ],
-  "2027-01-02": [
-   {
-    "id": "rest",
-    "label": "Rest day",
-    "detail": "Swapped with Sunday to avoid back-to-back runs; RHR elevated",
-    "done": false
-   },
-   {
-    "id": "mobility",
-    "label": "Mobility 10 min",
-    "detail": "Light hips/calves",
-    "done": false
-   }
-  ],
-  "2027-01-03": [
-   {
-    "id": "long_run",
-    "label": "Long run 7-12 km",
-    "detail": "8 km HR<=135, 9:1 run/walk ok; 6 km if morning RHR >60",
-    "done": false
-   }
-  ],
-  "2027-01-04": [
-   {
-    "id": "upper_gym",
-    "label": "Gym: upper body",
-    "detail": "Moderate, protein-forward day",
-    "done": false
-   }
-  ],
-  "2027-01-05": [
-   {
-    "id": "easy_run",
-    "label": "Easy run 4-5 km",
-    "detail": "HR<=135",
-    "done": false
-   },
-   {
-    "id": "core",
-    "label": "Core",
-    "detail": "10-15 min",
-    "done": false
-   }
-  ],
-  "2027-01-06": [
-   {
-    "id": "legs_gym",
-    "label": "Gym: legs + glutes",
-    "detail": "RPE 6-7",
-    "done": false
-   },
-   {
-    "id": "balance",
-    "label": "Balance + knee care",
-    "detail": "Step-downs 2x10/leg, single-leg balance",
-    "done": false
-   }
-  ],
-  "2027-01-07": [
-   {
-    "id": "easy_run",
-    "label": "Easy run 3-4 km",
-    "detail": "HR<=135",
-    "done": false
-   },
-   {
-    "id": "mobility",
-    "label": "Mobility 10 min",
-    "detail": "Hips/calves",
-    "done": false
-   }
-  ],
-  "2027-01-08": [
-   {
-    "id": "rest",
-    "label": "Rest day",
-    "detail": "Full rest",
-    "done": false
-   }
-  ]
- }
-}
+{"generated":"2027-01-01","days":{
+"2027-01-01":[{"id":"easy_run","label":"Easy run 5 km","detail":"5.06 km, 28.6 min, avg HR 137","done":true},{"id":"mobility","label":"Mobility 10 min","detail":"Optional, hips/calves","done":false}],
+"2027-01-02":[{"id":"rest","label":"Rest day","detail":"Swapped with Sunday to avoid back-to-back runs; RHR elevated","done":false},{"id":"mobility","label":"Mobility 10 min","detail":"Light hips/calves","done":false}],
+"2027-01-03":[{"id":"long_run","label":"Long run 7-12 km","detail":"8 km HR<=135, 9:1 run/walk ok; 6 km if morning RHR >60","done":false}],
+"2027-01-04":[{"id":"upper_gym","label":"Gym: upper body","detail":"Compound push/pull, progressive overload","done":false}],
+"2027-01-05":[{"id":"easy_run","label":"Easy run 4-5 km","detail":"HR<=135, Kayano 31","done":false},{"id":"core","label":"Core","detail":"10-15 min","done":false}],
+"2027-01-06":[{"id":"legs_gym","label":"Gym: legs + glutes","detail":"Squat/leg press, glute machine; moderate load","done":false},{"id":"balance","label":"Balance + knee care","detail":"Single-leg step-downs, glute work","done":false}],
+"2027-01-07":[{"id":"easy_run","label":"Easy run 3-4 km","detail":"HR<=135","done":false},{"id":"mobility","label":"Mobility 10 min","detail":"Hips/calves","done":false}],
+"2027-01-08":[{"id":"rest","label":"Rest day","detail":"Full rest","done":false}]
+}}
