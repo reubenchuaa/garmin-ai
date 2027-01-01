@@ -872,5 +872,10 @@ if __name__ == "__main__":
             html = dashboard_new.generate(data, context, coaching)
         except Exception as e:
             print(f"New dashboard failed ({e!r}), using the original")
+    try:   # feed for the iPhone widget
+        import dashboard_new
+        (DOCS_DIR / "widget.json").write_text(json.dumps(dashboard_new.widget_feed(data, context, coaching), ensure_ascii=False))
+    except Exception as e:
+        print(f"Widget feed failed ({e!r})")
     OUTPUT_FILE.write_text(html)
     print(f"Dashboard written → {OUTPUT_FILE}")

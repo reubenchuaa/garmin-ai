@@ -150,3 +150,31 @@ def build(data, ctx, note, now=None):
 def generate(data, ctx, note):
     blob = json.dumps(build(data, ctx, note), ensure_ascii=False).replace("</", "<\\/")
     return (HERE / "dashboard_new.html").read_text().replace("__DATA__", blob)
+
+
+def _short(detail, most=30):
+    """First whole phrase that fits the widget; '' if none does."""
+    first = re.split(r"[.;:(](?:\s|$)|\s\(", detail)[0].strip()
+    while len(first) > most and "," in first:
+        first = first.rsplit(",", 1)[0].strip()
+    return first if len(first) <= most else ""
+
+
+def widget_feed(data, ctx, note):
+    """Small JSON for the iPhone widget (docs/widget.json). Only facts that are already on the public page."""
+    b = build(data, ctx, note)
+    days = []
+    for d, v in sorted(b["days"].items()):
+        ts = []
+        for t in v["tasks"]:
+            label, detail = t["label"], t["detail"].replace("<=", "\u2264").replace(">=", "\u2265")
+            # "Long run 7-12 km" + "8 km HR..." -> "Long run 8 km" + "HR..."
+            m = re.match(r"(\d+(?:\.\d+)?) km\b[,;:\s]*", detail)
+            if m and re.search(r"\d+-\d+ km", label):
+                label, detail = re.sub(r"\d+-\d+ km", m.group(1) + " km", label), detail[m.end():]
+            ts.append({"label": label[:40], "detail": _short(detail), "done": t["done"], "id": t["id"]})
+        days.append({"d": d, "tasks": ts[:3]})
+    now = b["est"][-1][1] if b["est"] else None
+    return {"built": b["built"], "race": b["race"]["date"], "longest": b["longest"], "targets": b["targets"],
+            "days": days, "weeks": [{"d": w["d"], "km": w["km"]} for w in b["weeks"][-8:]],
+            "est": {"garmin": round(now), "realistic": round(now * b["real"])} if now else None}
